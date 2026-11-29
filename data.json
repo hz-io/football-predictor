@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:08:05.518540+00:00",
+  "updatedAt": "2026-11-29T06:27:33.306485+00:00",
   "dateRange": {
     "from": "2026-11-26",
     "to": "2026-12-29"
@@ -8,13 +8,13 @@
     "57": {
       "id": "57",
       "name": "Arsenal",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 7,
-      "leaguePoints": 11,
-      "played": 5,
-      "gfAvg": 1.8,
-      "gaAvg": 0.8,
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 1,
+      "leaguePoints": 28,
+      "played": 11,
+      "gfAvg": 1.55,
+      "gaAvg": 0.64,
       "last5": [
         "W",
         "W",
@@ -60,13 +60,13 @@
     "65": {
       "id": "65",
       "name": "Man City",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 8,
-      "leaguePoints": 10,
-      "played": 5,
-      "gfAvg": 2.8,
-      "gaAvg": 1.8,
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 3,
+      "leaguePoints": 22,
+      "played": 11,
+      "gfAvg": 2.0,
+      "gaAvg": 1.27,
       "last5": [
         "L",
         "W",
@@ -86,13 +86,13 @@
     "64": {
       "id": "64",
       "name": "Liverpool",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 5,
-      "leaguePoints": 12,
-      "played": 5,
-      "gfAvg": 3.4,
-      "gaAvg": 2.0,
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 4,
+      "leaguePoints": 21,
+      "played": 11,
+      "gfAvg": 1.64,
+      "gaAvg": 0.91,
       "last5": [
         "L",
         "L",
@@ -268,13 +268,13 @@
     "58": {
       "id": "58",
       "name": "Aston Villa",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
       "leagueRank": 11,
-      "leaguePoints": 9,
-      "played": 5,
-      "gfAvg": 2.4,
-      "gaAvg": 1.4,
+      "leaguePoints": 15,
+      "played": 12,
+      "gfAvg": 1.33,
+      "gaAvg": 1.58,
       "last5": [
         "L",
         "D",
@@ -476,13 +476,13 @@
     "66": {
       "id": "66",
       "name": "Man United",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
       "leagueRank": 19,
-      "leaguePoints": 7,
-      "played": 5,
-      "gfAvg": 2.0,
-      "gaAvg": 2.0,
+      "leaguePoints": 8,
+      "played": 12,
+      "gfAvg": 1.17,
+      "gaAvg": 2.25,
       "last5": [
         "W",
         "D",
@@ -525,84 +525,6 @@
       "injuries": [],
       "suspensions": []
     },
-    "86": {
-      "id": "86",
-      "name": "Real Madrid",
-      "leagueCode": "PD",
-      "leagueName": "Primera Division",
-      "leagueRank": 3,
-      "leaguePoints": 33,
-      "played": 14,
-      "gfAvg": 2.43,
-      "gaAvg": 0.93,
-      "last5": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Real Sociedad",
-        "comp": "Primera Division",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "524": {
-      "id": "524",
-      "name": "PSG",
-      "leagueCode": "FL1",
-      "leagueName": "Ligue 1",
-      "leagueRank": 1,
-      "leaguePoints": 29,
-      "played": 12,
-      "gfAvg": 2.25,
-      "gaAvg": 1.0,
-      "last5": [
-        "W",
-        "W",
-        "W",
-        "D",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-04",
-        "opponent": "Toulouse",
-        "comp": "Ligue 1",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "7397": {
-      "id": "7397",
-      "name": "Como 1907",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 5,
-      "leaguePoints": 26,
-      "played": 12,
-      "gfAvg": 1.67,
-      "gaAvg": 0.83,
-      "last5": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Juventus",
-        "comp": "Serie A",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
     "81": {
       "id": "81",
       "name": "Barça",
@@ -624,236 +546,6 @@
         "date": "2026-11-29",
         "opponent": "Deportivo",
         "comp": "Primera Division",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "90": {
-      "id": "90",
-      "name": "Real Betis",
-      "leagueCode": "PD",
-      "leagueName": "Primera Division",
-      "leagueRank": 4,
-      "leaguePoints": 27,
-      "played": 14,
-      "gfAvg": 1.5,
-      "gaAvg": 1.21,
-      "last5": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-06",
-        "opponent": "Atleti",
-        "comp": "Primera Division",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "498": {
-      "id": "498",
-      "name": "Sporting CP",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 9,
-      "leaguePoints": 10,
-      "played": 5,
-      "gfAvg": 2.0,
-      "gaAvg": 1.2,
-      "last5": [
-        "W",
-        "L",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Roma",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "4": {
-      "id": "4",
-      "name": "Dortmund",
-      "leagueCode": "BL1",
-      "leagueName": "Bundesliga",
-      "leagueRank": 1,
-      "leaguePoints": 24,
-      "played": 10,
-      "gfAvg": 1.7,
-      "gaAvg": 0.7,
-      "last5": [
-        "D",
-        "W",
-        "W",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Leverkusen",
-        "comp": "Bundesliga",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "108": {
-      "id": "108",
-      "name": "Inter",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 2,
-      "leaguePoints": 32,
-      "played": 13,
-      "gfAvg": 2.77,
-      "gaAvg": 1.31,
-      "last5": [
-        "W",
-        "W",
-        "D",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-05",
-        "opponent": "Frosinone",
-        "comp": "Serie A",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "851": {
-      "id": "851",
-      "name": "Club Brugge",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 13,
-      "leaguePoints": 9,
-      "played": 5,
-      "gfAvg": 2.2,
-      "gaAvg": 2.0,
-      "last5": [
-        "W",
-        "W",
-        "W",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Napoli",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "610": {
-      "id": "610",
-      "name": "Galatasaray",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 14,
-      "leaguePoints": 9,
-      "played": 5,
-      "gfAvg": 1.8,
-      "gaAvg": 1.8,
-      "last5": [
-        "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "PAE AEK",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "5": {
-      "id": "5",
-      "name": "Bayern",
-      "leagueCode": "BL1",
-      "leagueName": "Bundesliga",
-      "leagueRank": 2,
-      "leaguePoints": 23,
-      "played": 11,
-      "gfAvg": 2.73,
-      "gaAvg": 0.91,
-      "last5": [
-        "W",
-        "W",
-        "D",
-        "L",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-04",
-        "opponent": "SC Paderborn",
-        "comp": "Bundesliga",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "613": {
-      "id": "613",
-      "name": "Fenerbahçe",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 16,
-      "leaguePoints": 8,
-      "played": 5,
-      "gfAvg": 1.4,
-      "gaAvg": 2.2,
-      "last5": [
-        "L",
-        "D",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-09",
-        "opponent": "LASK",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "10": {
-      "id": "10",
-      "name": "Stuttgart",
-      "leagueCode": "BL1",
-      "leagueName": "Bundesliga",
-      "leagueRank": 8,
-      "leaguePoints": 14,
-      "played": 11,
-      "gfAvg": 1.55,
-      "gaAvg": 1.55,
-      "last5": [
-        "L",
-        "W",
-        "D",
-        "L",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-06",
-        "opponent": "Elversberg",
-        "comp": "Bundesliga",
         "venue": "Away"
       },
       "injuries": [],
@@ -885,433 +577,54 @@
       "injuries": [],
       "suspensions": []
     },
-    "5721": {
-      "id": "5721",
-      "name": "Bodø/Glimt",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 20,
-      "leaguePoints": 7,
-      "played": 5,
-      "gfAvg": 1.0,
-      "gaAvg": 1.8,
+    "86": {
+      "id": "86",
+      "name": "Real Madrid",
+      "leagueCode": "PD",
+      "leagueName": "Primera Division",
+      "leagueRank": 3,
+      "leaguePoints": 33,
+      "played": 14,
+      "gfAvg": 2.43,
+      "gaAvg": 0.93,
       "last5": [
         "W",
-        "L",
-        "D",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-09",
-        "opponent": "RC Lens",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "2016": {
-      "id": "2016",
-      "name": "LASK",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 21,
-      "leaguePoints": 6,
-      "played": 5,
-      "gfAvg": 2.0,
-      "gaAvg": 2.0,
-      "last5": [
-        "L",
+        "W",
         "W",
         "W",
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-09",
-        "opponent": "Fenerbahçe",
-        "comp": "UEFA Champions League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "503": {
-      "id": "503",
-      "name": "Porto",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 22,
-      "leaguePoints": 6,
-      "played": 5,
-      "gfAvg": 1.4,
-      "gaAvg": 1.4,
-      "last5": [
-        "L",
-        "L",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-09",
-        "opponent": "Liverpool",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "721": {
-      "id": "721",
-      "name": "RB Leipzig",
-      "leagueCode": "BL1",
-      "leagueName": "Bundesliga",
-      "leagueRank": 4,
-      "leaguePoints": 21,
-      "played": 10,
-      "gfAvg": 3.2,
-      "gaAvg": 1.4,
-      "last5": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Freiburg",
-        "comp": "Bundesliga",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "94": {
-      "id": "94",
-      "name": "Villarreal",
-      "leagueCode": "PD",
-      "leagueName": "Primera Division",
-      "leagueRank": 10,
-      "leaguePoints": 15,
-      "played": 13,
-      "gfAvg": 1.46,
-      "gaAvg": 1.38,
-      "last5": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Celta",
+        "date": "2026-12-02",
+        "opponent": "Real Sociedad",
         "comp": "Primera Division",
         "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
     },
-    "100": {
-      "id": "100",
-      "name": "Roma",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 3,
-      "leaguePoints": 30,
-      "played": 12,
-      "gfAvg": 3.0,
-      "gaAvg": 0.92,
-      "last5": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Monza",
-        "comp": "Serie A",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "1887": {
-      "id": "1887",
-      "name": "Shaktar",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 26,
-      "leaguePoints": 4,
-      "played": 5,
-      "gfAvg": 0.8,
-      "gaAvg": 1.0,
-      "last5": [
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-09",
-        "opponent": "Sl. Bratislava",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "5720": {
-      "id": "5720",
-      "name": "Viking",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 27,
-      "leaguePoints": 4,
-      "played": 5,
-      "gfAvg": 1.8,
-      "gaAvg": 2.4,
-      "last5": [
-        "D",
-        "L",
-        "W",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Feyenoord",
-        "comp": "UEFA Champions League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "113": {
-      "id": "113",
-      "name": "Napoli",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 9,
-      "leaguePoints": 18,
-      "played": 12,
-      "gfAvg": 1.58,
-      "gaAvg": 1.17,
-      "last5": [
-        "L",
-        "L",
-        "D",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Sassuolo",
-        "comp": "Serie A",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "521": {
-      "id": "521",
-      "name": "Lille",
-      "leagueCode": "FL1",
-      "leagueName": "Ligue 1",
+    "90": {
+      "id": "90",
+      "name": "Real Betis",
+      "leagueCode": "PD",
+      "leagueName": "Primera Division",
       "leagueRank": 4,
-      "leaguePoints": 21,
-      "played": 12,
-      "gfAvg": 1.25,
-      "gaAvg": 0.83,
+      "leaguePoints": 27,
+      "played": 14,
+      "gfAvg": 1.5,
+      "gaAvg": 1.21,
       "last5": [
+        "L",
+        "W",
         "D",
         "W",
-        "L",
-        "W",
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-05",
-        "opponent": "Auxerre",
-        "comp": "Ligue 1",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "674": {
-      "id": "674",
-      "name": "PSV",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 30,
-      "leaguePoints": 4,
-      "played": 5,
-      "gfAvg": 0.8,
-      "gaAvg": 1.8,
-      "last5": [
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-09",
+        "date": "2026-12-06",
         "opponent": "Atleti",
-        "comp": "UEFA Champions League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "1899": {
-      "id": "1899",
-      "name": "PAE AEK",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 31,
-      "leaguePoints": 3,
-      "played": 5,
-      "gfAvg": 1.0,
-      "gaAvg": 2.4,
-      "last5": [
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Galatasaray",
-        "comp": "UEFA Champions League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "675": {
-      "id": "675",
-      "name": "Feyenoord",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 32,
-      "leaguePoints": 3,
-      "played": 5,
-      "gfAvg": 0.8,
-      "gaAvg": 2.4,
-      "last5": [
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Viking",
-        "comp": "UEFA Champions League",
+        "comp": "Primera Division",
         "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "10233": {
-      "id": "10233",
-      "name": "Sabah FK",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 33,
-      "leaguePoints": 3,
-      "played": 5,
-      "gfAvg": 1.0,
-      "gaAvg": 2.8,
-      "last5": [
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Villarreal",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "546": {
-      "id": "546",
-      "name": "RC Lens",
-      "leagueCode": "FL1",
-      "leagueName": "Ligue 1",
-      "leagueRank": 8,
-      "leaguePoints": 17,
-      "played": 12,
-      "gfAvg": 1.92,
-      "gaAvg": 1.5,
-      "last5": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-05",
-        "opponent": "Le Havre",
-        "comp": "Ligue 1",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "930": {
-      "id": "930",
-      "name": "Slavia Praha",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 35,
-      "leaguePoints": 1,
-      "played": 5,
-      "gfAvg": 1.0,
-      "gaAvg": 2.0,
-      "last5": [
-        "L",
-        "D",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Bayern",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "7509": {
-      "id": "7509",
-      "name": "Sl. Bratislava",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": 36,
-      "leaguePoints": 0,
-      "played": 5,
-      "gfAvg": 0.2,
-      "gaAvg": 3.8,
-      "last5": [
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-09",
-        "opponent": "Shaktar",
-        "comp": "UEFA Champions League",
-        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -1440,6 +753,32 @@
       "nextMatch": {
         "date": "2026-11-29",
         "opponent": "Real Sociedad",
+        "comp": "Primera Division",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "94": {
+      "id": "94",
+      "name": "Villarreal",
+      "leagueCode": "PD",
+      "leagueName": "Primera Division",
+      "leagueRank": 10,
+      "leaguePoints": 15,
+      "played": 13,
+      "gfAvg": 1.46,
+      "gaAvg": 1.38,
+      "last5": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-11-29",
+        "opponent": "Celta",
         "comp": "Primera Division",
         "venue": "Away"
       },
@@ -1706,6 +1045,58 @@
       "injuries": [],
       "suspensions": []
     },
+    "4": {
+      "id": "4",
+      "name": "Dortmund",
+      "leagueCode": "BL1",
+      "leagueName": "Bundesliga",
+      "leagueRank": 1,
+      "leaguePoints": 24,
+      "played": 10,
+      "gfAvg": 1.7,
+      "gaAvg": 0.7,
+      "last5": [
+        "D",
+        "W",
+        "W",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-11-29",
+        "opponent": "Leverkusen",
+        "comp": "Bundesliga",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "5": {
+      "id": "5",
+      "name": "Bayern",
+      "leagueCode": "BL1",
+      "leagueName": "Bundesliga",
+      "leagueRank": 2,
+      "leaguePoints": 23,
+      "played": 11,
+      "gfAvg": 2.73,
+      "gaAvg": 0.91,
+      "last5": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-04",
+        "opponent": "SC Paderborn",
+        "comp": "Bundesliga",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "17": {
       "id": "17",
       "name": "Freiburg",
@@ -1728,6 +1119,32 @@
         "opponent": "RB Leipzig",
         "comp": "Bundesliga",
         "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "721": {
+      "id": "721",
+      "name": "RB Leipzig",
+      "leagueCode": "BL1",
+      "leagueName": "Bundesliga",
+      "leagueRank": 4,
+      "leaguePoints": 21,
+      "played": 10,
+      "gfAvg": 3.2,
+      "gaAvg": 1.4,
+      "last5": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-11-29",
+        "opponent": "Freiburg",
+        "comp": "Bundesliga",
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -1806,6 +1223,32 @@
         "opponent": "Bremen",
         "comp": "Bundesliga",
         "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "10": {
+      "id": "10",
+      "name": "Stuttgart",
+      "leagueCode": "BL1",
+      "leagueName": "Bundesliga",
+      "leagueRank": 8,
+      "leaguePoints": 14,
+      "played": 11,
+      "gfAvg": 1.55,
+      "gaAvg": 1.55,
+      "last5": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-06",
+        "opponent": "Elversberg",
+        "comp": "Bundesliga",
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -2096,6 +1539,58 @@
       "injuries": [],
       "suspensions": []
     },
+    "108": {
+      "id": "108",
+      "name": "Inter",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 2,
+      "leaguePoints": 32,
+      "played": 13,
+      "gfAvg": 2.77,
+      "gaAvg": 1.31,
+      "last5": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-05",
+        "opponent": "Frosinone",
+        "comp": "Serie A",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "100": {
+      "id": "100",
+      "name": "Roma",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 3,
+      "leaguePoints": 30,
+      "played": 12,
+      "gfAvg": 3.0,
+      "gaAvg": 0.92,
+      "last5": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-11-29",
+        "opponent": "Monza",
+        "comp": "Serie A",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "98": {
       "id": "98",
       "name": "Milan",
@@ -2118,6 +1613,32 @@
         "opponent": "Cagliari",
         "comp": "Serie A",
         "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "7397": {
+      "id": "7397",
+      "name": "Como 1907",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 5,
+      "leaguePoints": 26,
+      "played": 12,
+      "gfAvg": 1.67,
+      "gaAvg": 0.83,
+      "last5": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-11-29",
+        "opponent": "Juventus",
+        "comp": "Serie A",
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -2196,6 +1717,32 @@
         "opponent": "Roma",
         "comp": "Serie A",
         "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "113": {
+      "id": "113",
+      "name": "Napoli",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 9,
+      "leaguePoints": 18,
+      "played": 12,
+      "gfAvg": 1.58,
+      "gaAvg": 1.17,
+      "last5": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-11-29",
+        "opponent": "Sassuolo",
+        "comp": "Serie A",
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -2486,6 +2033,32 @@
       "injuries": [],
       "suspensions": []
     },
+    "524": {
+      "id": "524",
+      "name": "PSG",
+      "leagueCode": "FL1",
+      "leagueName": "Ligue 1",
+      "leagueRank": 1,
+      "leaguePoints": 29,
+      "played": 12,
+      "gfAvg": 2.25,
+      "gaAvg": 1.0,
+      "last5": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-04",
+        "opponent": "Toulouse",
+        "comp": "Ligue 1",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "1045": {
       "id": "1045",
       "name": "Paris FC",
@@ -2534,6 +2107,32 @@
         "opponent": "Stade Rennais",
         "comp": "Ligue 1",
         "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "521": {
+      "id": "521",
+      "name": "Lille",
+      "leagueCode": "FL1",
+      "leagueName": "Ligue 1",
+      "leagueRank": 4,
+      "leaguePoints": 21,
+      "played": 12,
+      "gfAvg": 1.25,
+      "gaAvg": 0.83,
+      "last5": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-05",
+        "opponent": "Auxerre",
+        "comp": "Ligue 1",
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -2612,6 +2211,32 @@
         "opponent": "Auxerre",
         "comp": "Ligue 1",
         "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "546": {
+      "id": "546",
+      "name": "RC Lens",
+      "leagueCode": "FL1",
+      "leagueName": "Ligue 1",
+      "leagueRank": 8,
+      "leaguePoints": 17,
+      "played": 12,
+      "gfAvg": 1.92,
+      "gaAvg": 1.5,
+      "last5": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-05",
+        "opponent": "Le Havre",
+        "comp": "Ligue 1",
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -2872,6 +2497,381 @@
         "opponent": "RC Lens",
         "comp": "Ligue 1",
         "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "498": {
+      "id": "498",
+      "name": "Sporting CP",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "W",
+        "L",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Roma",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "10233": {
+      "id": "10233",
+      "name": "Sabah FK",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Villarreal",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "930": {
+      "id": "930",
+      "name": "Slavia Praha",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Bayern",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "851": {
+      "id": "851",
+      "name": "Club Brugge",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Napoli",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "610": {
+      "id": "610",
+      "name": "Galatasaray",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "PAE AEK",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "5720": {
+      "id": "5720",
+      "name": "Viking",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Feyenoord",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "674": {
+      "id": "674",
+      "name": "PSV",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "Atleti",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "2016": {
+      "id": "2016",
+      "name": "LASK",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "Fenerbahçe",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "675": {
+      "id": "675",
+      "name": "Feyenoord",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Viking",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "5721": {
+      "id": "5721",
+      "name": "Bodø/Glimt",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "W",
+        "L",
+        "D",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "RC Lens",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "613": {
+      "id": "613",
+      "name": "Fenerbahçe",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "D",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "LASK",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "503": {
+      "id": "503",
+      "name": "Porto",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "Liverpool",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "1887": {
+      "id": "1887",
+      "name": "Shaktar",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "Sl. Bratislava",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "1899": {
+      "id": "1899",
+      "name": "PAE AEK",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-08",
+        "opponent": "Galatasaray",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "7509": {
+      "id": "7509",
+      "name": "Sl. Bratislava",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": "-",
+      "leaguePoints": "-",
+      "played": 1,
+      "gfAvg": 1.45,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-09",
+        "opponent": "Shaktar",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []

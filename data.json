@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:14:31.842182+00:00",
+  "updatedAt": "2026-11-29T11:21:17.753741+00:00",
   "dateRange": {
     "from": "2026-11-26",
     "to": "2026-12-29"
@@ -1526,8 +1526,8 @@
       "last5": [
         "W",
         "W",
-        "D",
         "W",
+        "D",
         "W"
       ],
       "nextMatch": {
@@ -1550,10 +1550,10 @@
       "gfAvg": 2.77,
       "gaAvg": 1.31,
       "last5": [
+        "L",
         "W",
         "W",
         "D",
-        "W",
         "W"
       ],
       "nextMatch": {
@@ -1654,11 +1654,11 @@
       "gfAvg": 2.15,
       "gaAvg": 1.54,
       "last5": [
+        "D",
         "W",
         "W",
         "L",
-        "L",
-        "W"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1760,9 +1760,9 @@
       "last5": [
         "W",
         "W",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -1836,10 +1836,10 @@
       "gfAvg": 1.23,
       "gaAvg": 1.54,
       "last5": [
+        "W",
         "L",
         "L",
         "D",
-        "L",
         "L"
       ],
       "nextMatch": {
@@ -1966,9 +1966,9 @@
       "gfAvg": 0.77,
       "gaAvg": 1.92,
       "last5": [
+        "L",
         "D",
         "W",
-        "L",
         "L",
         "L"
       ],
@@ -2977,7 +2977,7 @@
     {
       "id": "558513",
       "utcDate": "2026-11-28T14:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -2986,8 +2986,8 @@
       "awayId": "112",
       "away": "Parma",
       "score": {
-        "home": 3,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -3121,7 +3121,7 @@
     {
       "id": "558514",
       "utcDate": "2026-11-28T17:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3130,8 +3130,8 @@
       "awayId": "110",
       "away": "Lazio",
       "score": {
-        "home": 1,
-        "away": 2
+        "home": null,
+        "away": null
       }
     },
     {
@@ -3185,7 +3185,7 @@
     {
       "id": "558518",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3194,8 +3194,8 @@
       "awayId": "107",
       "away": "Genoa",
       "score": {
-        "home": 4,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {

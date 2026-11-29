@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:21:17.753741+00:00",
+  "updatedAt": "2026-11-29T12:41:42.599112+00:00",
   "dateRange": {
     "from": "2026-11-26",
     "to": "2026-12-29"
@@ -89,10 +89,10 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 4,
-      "leaguePoints": 21,
-      "played": 11,
-      "gfAvg": 1.64,
-      "gaAvg": 0.91,
+      "leaguePoints": 22,
+      "played": 12,
+      "gfAvg": 1.58,
+      "gaAvg": 0.92,
       "last5": [
         "L",
         "L",
@@ -101,10 +101,10 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Everton",
+        "date": "2026-12-02",
+        "opponent": "Sunderland",
         "comp": "Premier League",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -187,12 +187,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "62": {
+      "id": "62",
+      "name": "Everton",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 8,
+      "leaguePoints": 17,
+      "played": 12,
+      "gfAvg": 1.08,
+      "gaAvg": 1.25,
+      "last5": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-02",
+        "opponent": "Aston Villa",
+        "comp": "Premier League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "61": {
       "id": "61",
       "name": "Chelsea",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 8,
+      "leagueRank": 9,
       "leaguePoints": 16,
       "played": 12,
       "gfAvg": 1.83,
@@ -207,32 +233,6 @@
       "nextMatch": {
         "date": "2026-12-02",
         "opponent": "Crystal Palace",
-        "comp": "Premier League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "62": {
-      "id": "62",
-      "name": "Everton",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 9,
-      "leaguePoints": 16,
-      "played": 11,
-      "gfAvg": 1.09,
-      "gaAvg": 1.27,
-      "last5": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Liverpool",
         "comp": "Premier League",
         "venue": "Home"
       },
@@ -1082,11 +1082,11 @@
       "gfAvg": 2.73,
       "gaAvg": 0.91,
       "last5": [
+        "D",
         "W",
         "W",
         "D",
-        "L",
-        "D"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-04",
@@ -1212,11 +1212,11 @@
       "gfAvg": 1.64,
       "gaAvg": 2.0,
       "last5": [
+        "W",
         "L",
         "W",
         "D",
-        "W",
-        "D"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1238,11 +1238,11 @@
       "gfAvg": 1.55,
       "gaAvg": 1.55,
       "last5": [
+        "W",
         "L",
         "W",
         "D",
-        "L",
-        "D"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -1264,11 +1264,11 @@
       "gfAvg": 1.45,
       "gaAvg": 1.36,
       "last5": [
+        "L",
         "D",
         "D",
         "L",
-        "D",
-        "W"
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1290,11 +1290,11 @@
       "gfAvg": 1.45,
       "gaAvg": 1.45,
       "last5": [
+        "D",
         "W",
         "D",
         "D",
-        "L",
-        "W"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-04",
@@ -1316,11 +1316,11 @@
       "gfAvg": 1.91,
       "gaAvg": 2.09,
       "last5": [
+        "W",
         "L",
         "L",
         "L",
-        "L",
-        "W"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1342,9 +1342,9 @@
       "gfAvg": 1.55,
       "gaAvg": 2.18,
       "last5": [
-        "L",
         "W",
         "L",
+        "W",
         "L",
         "L"
       ],
@@ -1368,11 +1368,11 @@
       "gfAvg": 0.91,
       "gaAvg": 2.18,
       "last5": [
+        "W",
         "L",
         "L",
         "W",
-        "L",
-        "D"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1446,11 +1446,11 @@
       "gfAvg": 0.55,
       "gaAvg": 1.73,
       "last5": [
+        "L",
         "D",
         "L",
         "L",
-        "D",
-        "L"
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -1474,7 +1474,7 @@
       "last5": [
         "D",
         "D",
-        "L",
+        "D",
         "L",
         "L"
       ],
@@ -1526,8 +1526,8 @@
       "last5": [
         "W",
         "W",
-        "W",
         "D",
+        "W",
         "W"
       ],
       "nextMatch": {
@@ -1550,10 +1550,10 @@
       "gfAvg": 2.77,
       "gaAvg": 1.31,
       "last5": [
-        "L",
         "W",
         "W",
         "D",
+        "W",
         "W"
       ],
       "nextMatch": {
@@ -1654,11 +1654,11 @@
       "gfAvg": 2.15,
       "gaAvg": 1.54,
       "last5": [
-        "D",
         "W",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1760,9 +1760,9 @@
       "last5": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -1836,10 +1836,10 @@
       "gfAvg": 1.23,
       "gaAvg": 1.54,
       "last5": [
-        "W",
         "L",
         "L",
         "D",
+        "L",
         "L"
       ],
       "nextMatch": {
@@ -1910,9 +1910,9 @@
       "leagueName": "Serie A",
       "leagueRank": 16,
       "leaguePoints": 9,
-      "played": 12,
-      "gfAvg": 1.42,
-      "gaAvg": 2.33,
+      "played": 13,
+      "gfAvg": 1.31,
+      "gaAvg": 2.23,
       "last5": [
         "L",
         "D",
@@ -1921,8 +1921,34 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Udinese",
+        "date": "2026-12-07",
+        "opponent": "Cagliari",
+        "comp": "Serie A",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "115": {
+      "id": "115",
+      "name": "Udinese",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 17,
+      "leaguePoints": 9,
+      "played": 13,
+      "gfAvg": 1.08,
+      "gaAvg": 2.0,
+      "last5": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-06",
+        "opponent": "Juventus",
         "comp": "Serie A",
         "venue": "Away"
       },
@@ -1934,7 +1960,7 @@
       "name": "Sassuolo",
       "leagueCode": "SA",
       "leagueName": "Serie A",
-      "leagueRank": 17,
+      "leagueRank": 18,
       "leaguePoints": 8,
       "played": 12,
       "gfAvg": 1.33,
@@ -1960,15 +1986,15 @@
       "name": "Parma",
       "leagueCode": "SA",
       "leagueName": "Serie A",
-      "leagueRank": 18,
+      "leagueRank": 19,
       "leaguePoints": 8,
       "played": 13,
       "gfAvg": 0.77,
       "gaAvg": 1.92,
       "last5": [
-        "L",
         "D",
         "W",
+        "L",
         "L",
         "L"
       ],
@@ -1986,7 +2012,7 @@
       "name": "Venezia FC",
       "leagueCode": "SA",
       "leagueName": "Serie A",
-      "leagueRank": 19,
+      "leagueRank": 20,
       "leaguePoints": 7,
       "played": 13,
       "gfAvg": 0.62,
@@ -2007,32 +2033,6 @@
       "injuries": [],
       "suspensions": []
     },
-    "115": {
-      "id": "115",
-      "name": "Udinese",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 20,
-      "leaguePoints": 6,
-      "played": 12,
-      "gfAvg": 1.08,
-      "gaAvg": 2.17,
-      "last5": [
-        "L",
-        "D",
-        "L",
-        "L",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-11-29",
-        "opponent": "Fiorentina",
-        "comp": "Serie A",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
     "524": {
       "id": "524",
       "name": "PSG",
@@ -2047,8 +2047,8 @@
         "W",
         "W",
         "W",
-        "D",
-        "W"
+        "W",
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-04",
@@ -2122,11 +2122,11 @@
       "gfAvg": 1.25,
       "gaAvg": 0.83,
       "last5": [
+        "W",
         "D",
         "W",
         "L",
-        "W",
-        "L"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2174,11 +2174,11 @@
       "gfAvg": 1.75,
       "gaAvg": 1.33,
       "last5": [
-        "W",
-        "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "W",
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -2228,9 +2228,9 @@
       "last5": [
         "L",
         "L",
-        "D",
         "L",
-        "W"
+        "D",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2304,11 +2304,11 @@
       "gfAvg": 0.83,
       "gaAvg": 0.92,
       "last5": [
+        "W",
         "D",
         "L",
         "W",
-        "D",
-        "L"
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2356,10 +2356,10 @@
       "gfAvg": 1.42,
       "gaAvg": 1.83,
       "last5": [
+        "L",
         "D",
         "L",
         "D",
-        "W",
         "W"
       ],
       "nextMatch": {
@@ -2383,10 +2383,10 @@
       "gaAvg": 2.0,
       "last5": [
         "L",
+        "L",
         "W",
         "L",
-        "L",
-        "W"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2434,11 +2434,11 @@
       "gfAvg": 0.92,
       "gaAvg": 1.83,
       "last5": [
+        "L",
         "D",
         "W",
         "L",
-        "W",
-        "L"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -2460,8 +2460,8 @@
       "gfAvg": 0.92,
       "gaAvg": 2.33,
       "last5": [
-        "D",
         "L",
+        "D",
         "L",
         "L",
         "L"
@@ -2977,7 +2977,7 @@
     {
       "id": "558513",
       "utcDate": "2026-11-28T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -2986,14 +2986,14 @@
       "awayId": "112",
       "away": "Parma",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     },
     {
       "id": "565866",
       "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -3002,14 +3002,14 @@
       "awayId": "719",
       "away": "Elversberg",
       "score": {
-        "home": 5,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "565867",
       "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -3018,14 +3018,14 @@
       "awayId": "28",
       "away": "Union Berlin",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "565868",
       "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -3034,14 +3034,14 @@
       "awayId": "6",
       "away": "Schalke",
       "score": {
-        "home": 8,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "565874",
       "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -3050,8 +3050,8 @@
       "awayId": "5",
       "away": "Bayern",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -3105,7 +3105,7 @@
     {
       "id": "559612",
       "utcDate": "2026-11-28T16:15:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3114,14 +3114,14 @@
       "awayId": "546",
       "away": "RC Lens",
       "score": {
-        "home": 2,
-        "away": 5
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "558514",
       "utcDate": "2026-11-28T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3130,8 +3130,8 @@
       "awayId": "110",
       "away": "Lazio",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     },
     {
@@ -3169,7 +3169,7 @@
     {
       "id": "565870",
       "utcDate": "2026-11-28T17:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -3178,14 +3178,14 @@
       "awayId": "19",
       "away": "Frankfurt",
       "score": {
-        "home": 2,
-        "away": 2
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "558518",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3194,14 +3194,14 @@
       "awayId": "107",
       "away": "Genoa",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       }
     },
     {
       "id": "559617",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3210,14 +3210,14 @@
       "awayId": "521",
       "away": "Lille",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "559620",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3226,14 +3226,14 @@
       "awayId": "531",
       "away": "Troyes",
       "score": {
-        "home": 4,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "559613",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3242,14 +3242,14 @@
       "awayId": "576",
       "away": "Strasbourg",
       "score": {
-        "home": 1,
-        "away": 3
+        "home": null,
+        "away": null
       }
     },
     {
       "id": "559614",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3258,8 +3258,8 @@
       "awayId": "525",
       "away": "Lorient",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -3281,7 +3281,7 @@
     {
       "id": "558517",
       "utcDate": "2026-11-29T11:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3290,14 +3290,14 @@
       "awayId": "99",
       "away": "Fiorentina",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
       "id": "560656",
       "utcDate": "2026-11-29T12:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3306,8 +3306,8 @@
       "awayId": "64",
       "away": "Liverpool",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {

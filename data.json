@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:56:54.876543+00:00",
+  "updatedAt": "2026-11-29T11:14:31.842182+00:00",
   "dateRange": {
     "from": "2026-11-26",
     "to": "2026-12-29"
@@ -2047,8 +2047,8 @@
         "W",
         "W",
         "W",
-        "W",
-        "D"
+        "D",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-04",
@@ -2122,11 +2122,11 @@
       "gfAvg": 1.25,
       "gaAvg": 0.83,
       "last5": [
-        "W",
         "D",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2174,11 +2174,11 @@
       "gfAvg": 1.75,
       "gaAvg": 1.33,
       "last5": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
-        "L"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -2228,9 +2228,9 @@
       "last5": [
         "L",
         "L",
-        "L",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2304,11 +2304,11 @@
       "gfAvg": 0.83,
       "gaAvg": 0.92,
       "last5": [
-        "W",
         "D",
         "L",
         "W",
-        "D"
+        "D",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2356,10 +2356,10 @@
       "gfAvg": 1.42,
       "gaAvg": 1.83,
       "last5": [
-        "L",
         "D",
         "L",
         "D",
+        "W",
         "W"
       ],
       "nextMatch": {
@@ -2383,10 +2383,10 @@
       "gaAvg": 2.0,
       "last5": [
         "L",
-        "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -2434,11 +2434,11 @@
       "gfAvg": 0.92,
       "gaAvg": 1.83,
       "last5": [
-        "L",
         "D",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -2460,8 +2460,8 @@
       "gfAvg": 0.92,
       "gaAvg": 2.33,
       "last5": [
-        "L",
         "D",
+        "L",
         "L",
         "L",
         "L"
@@ -3105,7 +3105,7 @@
     {
       "id": "559612",
       "utcDate": "2026-11-28T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3114,8 +3114,8 @@
       "awayId": "546",
       "away": "RC Lens",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 5
       }
     },
     {
@@ -3201,7 +3201,7 @@
     {
       "id": "559617",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3210,14 +3210,14 @@
       "awayId": "521",
       "away": "Lille",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
       "id": "559620",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3226,14 +3226,14 @@
       "awayId": "531",
       "away": "Troyes",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 1
       }
     },
     {
       "id": "559613",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3242,14 +3242,14 @@
       "awayId": "576",
       "away": "Strasbourg",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       }
     },
     {
       "id": "559614",
       "utcDate": "2026-11-28T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3258,8 +3258,8 @@
       "awayId": "525",
       "away": "Lorient",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {

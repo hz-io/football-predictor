@@ -11,7 +11,10 @@ AF_API_KEY = os.environ.get("API_FOOTBALL_KEY", "").strip()
 FD_BASE = "https://api.football-data.org/v4"
 AF_BASE = "https://v3.football.api-sports.io"
 
-COMPETITIONS = ["PL", "CL", "PD", "BL1", "SA", "FL1"]
+# Domestic leagues first so leagueRank/points always reflect domestic table
+DOMESTIC_LEAGUES = ["PL", "PD", "BL1", "SA", "FL1"]
+EXTRA_COMPETITIONS = ["CL"]
+ALL_COMPETITIONS = DOMESTIC_LEAGUES + EXTRA_COMPETITIONS
 
 
 def parse_iso_dt(val: str) -> datetime:
@@ -113,7 +116,7 @@ def fetch_injuries_and_bans_from_api_football(teams_by_norm: dict):
 
 def main():
     now = datetime.now(timezone.utc)
-    past_from = (now - timedelta(days=60)).strftime("%Y-%m-%d")
+    past_from = (now - timedelta(days=75)).strftime("%Y-%m-%d")
     future_to = (now + timedelta(days=30)).strftime("%Y-%m-%d")
     today_str = now.strftime("%Y-%m-%d")
 
@@ -123,9 +126,11 @@ def main():
     team_schedule = {}
     team_finished_results = {}  # tid -> dict of match_id -> (dt_obj, W/D/L)
 
-    for code in COMPETITIONS:
+    # 1. Load domestic league standings first so every domestic team gets accurate domestic rank/points
+    for code in DOMESTIC_LEAGUES:
         standings_data = fd_get(f"/competitions/{code}/standings")
         if standings_data and "standings" in standings_data:
+            comp_name = standings_data.get("competition", {}).get("name", code)
             for st in standings_data["standings"]:
                 if st.get("type") == "TOTAL":
                     for row in st.get("table", []):
@@ -140,7 +145,7 @@ def main():
                             "id": tid,
                             "name": t.get("shortName") or t.get("name") or "Unknown",
                             "leagueCode": code,
-                            "leagueName": standings_data.get("competition", {}).get("name", code),
+                            "leagueName": comp_name,
                             "leagueRank": row.get("position", 0),
                             "leaguePoints": row.get("points", 0),
                             "played": played,
@@ -152,6 +157,8 @@ def main():
                             "suspensions": []
                         }
 
+    # 2. Fetch matches for all competitions (domestic + CL) to build true Last 5 and fixtures
+    for code in ALL_COMPETITIONS:
         matches_data = fd_get(f"/competitions/{code}/matches?dateFrom={past_from}&dateTo={future_to}")
         if matches_data and "matches" in matches_data:
             comp_name = matches_data.get("competition", {}).get("name", code)
@@ -168,6 +175,25 @@ def main():
                 ft = m.get("score", {}).get("fullTime", {})
                 hg = ft.get("home")
                 ag = ft.get("away")
+
+                # Ensure non-domestic teams (e.g. CL teams outside top 5 leagues) still exist in teams_map
+                for t_obj_raw, tid_str in [(home, hid), (away, aid)]:
+                    if tid_str and tid_str not in teams_map:
+                        teams_map[tid_str] = {
+                            "id": tid_str,
+                            "name": t_obj_raw.get("shortName") or t_obj_raw.get("name") or "Team",
+                            "leagueCode": code,
+                            "leagueName": comp_name,
+                            "leagueRank": "-",
+                            "leaguePoints": "-",
+                            "played": 1,
+                            "gfAvg": 1.45,
+                            "gaAvg": 1.25,
+                            "last5": [],
+                            "nextMatch": None,
+                            "injuries": [],
+                            "suspensions": []
+                        }
 
                 item = {
                     "id": mid,

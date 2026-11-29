@@ -11,10 +11,12 @@ AF_API_KEY = os.environ.get("API_FOOTBALL_KEY", "").strip()
 FD_BASE = "https://api.football-data.org/v4"
 AF_BASE = "https://v3.football.api-sports.io"
 
-# Domestic leagues first so leagueRank/points always reflect domestic table
 DOMESTIC_LEAGUES = ["PL", "PD", "BL1", "SA", "FL1"]
 EXTRA_COMPETITIONS = ["CL"]
 ALL_COMPETITIONS = DOMESTIC_LEAGUES + EXTRA_COMPETITIONS
+
+# API-Football major league IDs: EPL=39, UCL=2, LaLiga=140, Bundesliga=78, SerieA=135, Ligue1=61
+AF_LEAGUES = [39, 2, 140, 78, 135, 61]
 
 
 def parse_iso_dt(val: str) -> datetime:
@@ -29,12 +31,15 @@ def parse_iso_dt(val: str) -> datetime:
         return datetime.min.replace(tzinfo=timezone.utc)
 
 
-def http_get_json(url: str, headers: dict, retries: int = 2):
+def http_get_json(url: str, headers: dict, sleep_sec: float = 0.0, retries: int = 2):
     for attempt in range(retries + 1):
         req = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=25) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+                data = json.loads(resp.read().decode("utf-8"))
+                if sleep_sec > 0:
+                    time.sleep(sleep_sec)
+                return data
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < retries:
                 time.sleep(12)
@@ -48,31 +53,47 @@ def http_get_json(url: str, headers: dict, retries: int = 2):
 
 
 def fd_get(path: str):
-    headers = {"X-Auth-Token": FD_API_KEY} if FD_API_KEY else {}
-    res = http_get_json(f"{FD_BASE}{path}", headers)
-    time.sleep(6.5)
-    return res
+    if not FD_API_KEY:
+        return None
+    headers = {"X-Auth-Token": FD_API_KEY}
+    return http_get_json(f"{FD_BASE}{path}", headers, sleep_sec=6.5)
 
 
 def af_get(path: str):
     if not AF_API_KEY:
         return None
     headers = {"x-apisports-key": AF_API_KEY}
-    return http_get_json(f"{AF_BASE}{path}", headers)
+    return http_get_json(f"{AF_BASE}{path}", headers, sleep_sec=0.4)
 
 
 def normalize_name(name: str) -> str:
-    return "".join(ch.lower() for ch in (name or "") if ch.isalnum())
+    s = (name or "").lower()
+    for word in ["fc", "cf", "afc", "sc", "cd", "ud", "rc", "rcd", "ac", "as", "ssc", "us", "bv", "vfb", "fsv", "1", "05", "04", "united", "city", "albion", "athletic", "atletico", "real", "inter", "sporting", "club"]:
+        s = s.replace(word, "")
+    return "".join(ch for ch in s if ch.isalnum())
 
 
-def fetch_injuries_and_bans_from_api_football(teams_by_norm: dict):
+def find_team_match(name: str, teams_map: dict):
+    norm = normalize_name(name)
+    if not norm:
+        return None
+    for t in teams_map.values():
+        t_norm = normalize_name(t.get("name", ""))
+        if t_norm and (norm == t_norm or norm in t_norm or t_norm in norm):
+            return t
+    return None
+
+
+def enrich_with_api_football(teams_map: dict, all_matches: list, now: datetime):
     if not AF_API_KEY:
+        print("API_FOOTBALL_KEY not set; skipping API-Football enrichment.")
         return
 
-    af_leagues = [39, 2, 140, 78, 135, 61]
-    season = datetime.now(timezone.utc).year
+    season = now.year if now.month >= 7 else now.year - 1
+    af_team_ids_to_check = set()
 
-    for lid in af_leagues:
+    # 1. Fetch injuries & suspensions per league
+    for lid in AF_LEAGUES:
         data = af_get(f"/injuries?league={lid}&season={season}")
         if not data or not isinstance(data.get("response"), list):
             continue
@@ -81,23 +102,18 @@ def fetch_injuries_and_bans_from_api_football(teams_by_norm: dict):
             team_info = item.get("team") or {}
             player_info = item.get("player") or {}
             t_name = team_info.get("name", "")
+            af_tid = team_info.get("id")
             p_name = player_info.get("name", "")
             reason = (player_info.get("reason") or "").lower()
             p_type = (player_info.get("type") or "").lower()
 
-            if not t_name or not p_name:
+            matched = find_team_match(t_name, teams_map)
+            if not matched or not p_name:
                 continue
 
-            norm = normalize_name(t_name)
-            matched_team = teams_by_norm.get(norm)
-            if not matched_team:
-                for k, v in teams_by_norm.items():
-                    if norm and (norm in k or k in norm):
-                        matched_team = v
-                        break
-
-            if not matched_team:
-                continue
+            if af_tid:
+                matched["_af_id"] = af_tid
+                af_team_ids_to_check.add((matched["id"], af_tid))
 
             is_ban = ("suspend" in reason) or ("ban" in reason) or ("card" in reason) or ("suspend" in p_type)
             entry = {
@@ -107,11 +123,76 @@ def fetch_injuries_and_bans_from_api_football(teams_by_norm: dict):
             }
 
             if is_ban:
-                if not any(x.get("name") == p_name for x in matched_team["suspensions"]):
-                    matched_team["suspensions"].append(entry)
+                if not any(x.get("name") == p_name for x in matched["suspensions"]):
+                    matched["suspensions"].append(entry)
             else:
-                if not any(x.get("name") == p_name for x in matched_team["injuries"]):
-                    matched_team["injuries"].append(entry)
+                if not any(x.get("name") == p_name for x in matched["injuries"]):
+                    matched["injuries"].append(entry)
+
+    # 2. Also map remaining teams via API-Football teams endpoint for exact Last 5 across all competitions (including cups)
+    for lid in AF_LEAGUES:
+        tdata = af_get(f"/teams?league={lid}&season={season}")
+        if not tdata or not isinstance(tdata.get("response"), list):
+            continue
+        for row in tdata["response"]:
+            t_info = row.get("team") or {}
+            t_name = t_info.get("name", "")
+            af_tid = t_info.get("id")
+            matched = find_team_match(t_name, teams_map)
+            if matched and af_tid:
+                matched["_af_id"] = af_tid
+                af_team_ids_to_check.add((matched["id"], af_tid))
+
+    # 3. For teams that appear in upcoming displayed matches, fetch true last 5 across ALL competitions
+    displayed_team_ids = set()
+    for m in all_matches:
+        if m.get("homeId"):
+            displayed_team_ids.add(str(m["homeId"]))
+        if m.get("awayId"):
+            displayed_team_ids.add(str(m["awayId"]))
+
+    api_calls_used = 0
+    for tid, af_tid in sorted(af_team_ids_to_check):
+        if tid not in displayed_team_ids:
+            continue
+        if api_calls_used >= 65:
+            break
+        fdata = af_get(f"/fixtures?team={af_tid}&last=5")
+        api_calls_used += 1
+        if not fdata or not isinstance(fdata.get("response"), list):
+            continue
+
+        fixtures_sorted = sorted(
+            fdata["response"],
+            key=lambda x: parse_iso_dt(((x.get("fixture") or {}).get("date")) or "")
+        )
+        form_seq = []
+        for fx in fixtures_sorted:
+            status_short = (((fx.get("fixture") or {}).get("status") or {}).get("short")) or ""
+            if status_short not in ("FT", "AET", "PEN"):
+                continue
+            teams_fx = fx.get("teams") or {}
+            goals_fx = fx.get("goals") or {}
+            h_fx = teams_fx.get("home") or {}
+            a_fx = teams_fx.get("away") or {}
+            hg = goals_fx.get("home")
+            ag = goals_fx.get("away")
+            if hg is None or ag is None:
+                continue
+
+            is_home = (h_fx.get("id") == af_tid)
+            my_goals = hg if is_home else ag
+            opp_goals = ag if is_home else hg
+
+            if my_goals > opp_goals:
+                form_seq.append("W")
+            elif my_goals < opp_goals:
+                form_seq.append("L")
+            else:
+                form_seq.append("D")
+
+        if len(form_seq) >= 1 and tid in teams_map:
+            teams_map[tid]["last5"] = form_seq[-5:]
 
 
 def main():
@@ -124,9 +205,8 @@ def main():
     all_matches = []
     seen_match_ids = set()
     team_schedule = {}
-    team_finished_results = {}  # tid -> dict of match_id -> (dt_obj, W/D/L)
+    team_finished_results = {}
 
-    # 1. Load domestic league standings first so every domestic team gets accurate domestic rank/points
     for code in DOMESTIC_LEAGUES:
         standings_data = fd_get(f"/competitions/{code}/standings")
         if standings_data and "standings" in standings_data:
@@ -157,7 +237,6 @@ def main():
                             "suspensions": []
                         }
 
-    # 2. Fetch matches for all competitions (domestic + CL) to build true Last 5 and fixtures
     for code in ALL_COMPETITIONS:
         matches_data = fd_get(f"/competitions/{code}/matches?dateFrom={past_from}&dateTo={future_to}")
         if matches_data and "matches" in matches_data:
@@ -176,7 +255,6 @@ def main():
                 hg = ft.get("home")
                 ag = ft.get("away")
 
-                # Ensure non-domestic teams (e.g. CL teams outside top 5 leagues) still exist in teams_map
                 for t_obj_raw, tid_str in [(home, hid), (away, aid)]:
                     if tid_str and tid_str not in teams_map:
                         teams_map[tid_str] = {
@@ -244,14 +322,14 @@ def main():
                 "venue": nxt[5]
             }
 
-    teams_by_norm = {}
-    for t_obj in teams_map.values():
-        teams_by_norm[normalize_name(t_obj["name"])] = t_obj
-    fetch_injuries_and_bans_from_api_football(teams_by_norm)
-
     display_from = (now - timedelta(days=3)).strftime("%Y-%m-%d")
     display_matches = [m for m in all_matches if (m.get("utcDate") or "")[:10] >= display_from]
     display_matches.sort(key=lambda x: parse_iso_dt(x.get("utcDate", "")))
+
+    enrich_with_api_football(teams_map, display_matches, now)
+
+    for t_obj in teams_map.values():
+        t_obj.pop("_af_id", None)
 
     output = {
         "updatedAt": now.isoformat(),

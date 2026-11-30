@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:48:44.778463+00:00",
+  "updatedAt": "2026-11-30T18:47:45.642511+00:00",
   "dateRange": {
     "from": "2026-11-27",
     "to": "2026-12-30"
@@ -1747,12 +1747,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "102": {
+      "id": "102",
+      "name": "Atalanta",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 10,
+      "leaguePoints": 18,
+      "played": 13,
+      "gfAvg": 1.77,
+      "gaAvg": 1.92,
+      "last5": [
+        "D",
+        "D",
+        "L",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-06",
+        "opponent": "Lazio",
+        "comp": "Serie A",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "107": {
       "id": "107",
       "name": "Genoa",
       "leagueCode": "SA",
       "leagueName": "Serie A",
-      "leagueRank": 10,
+      "leagueRank": 11,
       "leaguePoints": 16,
       "played": 13,
       "gfAvg": 1.0,
@@ -1778,7 +1804,7 @@
       "name": "Cagliari",
       "leagueCode": "SA",
       "leagueName": "Serie A",
-      "leagueRank": 11,
+      "leagueRank": 12,
       "leaguePoints": 16,
       "played": 12,
       "gfAvg": 0.83,
@@ -1795,32 +1821,6 @@
         "opponent": "Milan",
         "comp": "Serie A",
         "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "102": {
-      "id": "102",
-      "name": "Atalanta",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 12,
-      "leaguePoints": 15,
-      "played": 12,
-      "gfAvg": 1.75,
-      "gaAvg": 2.0,
-      "last5": [
-        "D",
-        "D",
-        "L",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-11-30",
-        "opponent": "Lecce",
-        "comp": "Serie A",
-        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -1884,7 +1884,7 @@
       "leagueName": "Serie A",
       "leagueRank": 15,
       "leaguePoints": 10,
-      "played": 12,
+      "played": 13,
       "gfAvg": 1.0,
       "gaAvg": 2.08,
       "last5": [
@@ -1895,10 +1895,10 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-11-30",
-        "opponent": "Atalanta",
+        "date": "2026-12-05",
+        "opponent": "Napoli",
         "comp": "Serie A",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -3601,7 +3601,7 @@
     {
       "id": "558516",
       "utcDate": "2026-11-30T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3610,8 +3610,8 @@
       "awayId": "102",
       "away": "Atalanta",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     },
     {
@@ -5743,6 +5743,22 @@
       }
     },
     {
+      "id": "564797",
+      "utcDate": "2026-12-19T13:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "559",
+      "home": "Sevilla FC",
+      "awayId": "5335",
+      "away": "Santander",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
       "id": "558480",
       "utcDate": "2026-12-19T14:00:00Z",
       "status": "TIMED",
@@ -5871,6 +5887,22 @@
       }
     },
     {
+      "id": "564791",
+      "utcDate": "2026-12-19T15:15:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "95",
+      "home": "Valencia",
+      "awayId": "80",
+      "away": "Espanyol",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
       "id": "558479",
       "utcDate": "2026-12-19T17:00:00Z",
       "status": "TIMED",
@@ -5897,6 +5929,22 @@
       "home": "Liverpool",
       "awayId": "73",
       "away": "Tottenham",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "564792",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "79",
+      "home": "Osasuna",
+      "awayId": "94",
+      "away": "Villarreal",
       "score": {
         "home": null,
         "away": null
@@ -5935,16 +5983,16 @@
       }
     },
     {
-      "id": "564788",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
+      "id": "564793",
+      "utcDate": "2026-12-19T20:00:00Z",
+      "status": "TIMED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
-      "homeId": "77",
-      "home": "Athletic",
-      "awayId": "90",
-      "away": "Real Betis",
+      "homeId": "81",
+      "home": "Barça",
+      "awayId": "92",
+      "away": "Real Sociedad",
       "score": {
         "home": null,
         "away": null
@@ -5967,134 +6015,6 @@
       }
     },
     {
-      "id": "564790",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "263",
-      "home": "Alavés",
-      "awayId": "285",
-      "away": "Elche",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564791",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "95",
-      "home": "Valencia",
-      "awayId": "80",
-      "away": "Espanyol",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564792",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "79",
-      "home": "Osasuna",
-      "awayId": "94",
-      "away": "Villarreal",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564793",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "81",
-      "home": "Barça",
-      "awayId": "92",
-      "away": "Real Sociedad",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564794",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "558",
-      "home": "Celta",
-      "awayId": "78",
-      "away": "Atleti",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564795",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "87",
-      "home": "Rayo Vallecano",
-      "awayId": "84",
-      "away": "Málaga",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564796",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "560",
-      "home": "Deportivo",
-      "awayId": "86",
-      "away": "Real Madrid",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": "564797",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "559",
-      "home": "Sevilla FC",
-      "awayId": "5335",
-      "away": "Santander",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
       "id": "558484",
       "utcDate": "2026-12-20T11:30:00Z",
       "status": "TIMED",
@@ -6105,6 +6025,22 @@
       "home": "Fiorentina",
       "awayId": "103",
       "away": "Bologna",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "564795",
+      "utcDate": "2026-12-20T13:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "87",
+      "home": "Rayo Vallecano",
+      "awayId": "84",
+      "away": "Málaga",
       "score": {
         "home": null,
         "away": null
@@ -6207,6 +6143,22 @@
       }
     },
     {
+      "id": "564794",
+      "utcDate": "2026-12-20T15:15:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "558",
+      "home": "Celta",
+      "awayId": "78",
+      "away": "Atleti",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
       "id": "560699",
       "utcDate": "2026-12-20T16:30:00Z",
       "status": "TIMED",
@@ -6255,6 +6207,22 @@
       }
     },
     {
+      "id": "564790",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "263",
+      "home": "Alavés",
+      "awayId": "285",
+      "away": "Elche",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
       "id": "565893",
       "utcDate": "2026-12-20T18:30:00Z",
       "status": "TIMED",
@@ -6287,6 +6255,22 @@
       }
     },
     {
+      "id": "564796",
+      "utcDate": "2026-12-20T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "560",
+      "home": "Deportivo",
+      "awayId": "86",
+      "away": "Real Madrid",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
       "id": "560701",
       "utcDate": "2026-12-21T20:00:00Z",
       "status": "TIMED",
@@ -6297,6 +6281,22 @@
       "home": "Chelsea",
       "awayId": "58",
       "away": "Aston Villa",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "564788",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "77",
+      "home": "Athletic",
+      "awayId": "90",
+      "away": "Real Betis",
       "score": {
         "home": null,
         "away": null

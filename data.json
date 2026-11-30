@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:35:02.447578+00:00",
+  "updatedAt": "2026-11-30T07:01:46.832677+00:00",
   "dateRange": {
     "from": "2026-11-27",
     "to": "2026-12-30"
@@ -562,9 +562,9 @@
       "gfAvg": 2.07,
       "gaAvg": 0.86,
       "last5": [
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "W",
         "W"
       ],
@@ -592,7 +592,7 @@
         "W",
         "W",
         "W",
-        "W"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-02",
@@ -614,11 +614,11 @@
       "gfAvg": 1.5,
       "gaAvg": 1.21,
       "last5": [
-        "W",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -718,11 +718,11 @@
       "gfAvg": 1.46,
       "gaAvg": 1.15,
       "last5": [
-        "L",
         "W",
         "W",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -744,10 +744,10 @@
       "gfAvg": 1.43,
       "gaAvg": 1.36,
       "last5": [
-        "L",
         "D",
         "L",
         "D",
+        "W",
         "W"
       ],
       "nextMatch": {
@@ -874,11 +874,11 @@
       "gfAvg": 1.23,
       "gaAvg": 1.69,
       "last5": [
-        "D",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-05",
@@ -1004,11 +1004,11 @@
       "gfAvg": 1.21,
       "gaAvg": 1.71,
       "last5": [
-        "D",
         "W",
         "L",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -1030,8 +1030,8 @@
       "gfAvg": 0.86,
       "gaAvg": 2.0,
       "last5": [
-        "L",
         "D",
+        "L",
         "L",
         "L",
         "L"
@@ -2961,7 +2961,7 @@
     {
       "id": "564760",
       "utcDate": "2026-11-28T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -2970,8 +2970,8 @@
       "awayId": "87",
       "away": "Rayo Vallecano",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -3089,7 +3089,7 @@
     {
       "id": "564767",
       "utcDate": "2026-11-28T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -3098,8 +3098,8 @@
       "awayId": "77",
       "away": "Athletic",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 4
       }
     },
     {
@@ -3153,7 +3153,7 @@
     {
       "id": "564759",
       "utcDate": "2026-11-28T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -3162,8 +3162,8 @@
       "awayId": "78",
       "away": "Atleti",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 3
       }
     },
     {
@@ -3265,7 +3265,7 @@
     {
       "id": "564762",
       "utcDate": "2026-11-28T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -3274,8 +3274,8 @@
       "awayId": "263",
       "away": "Alavés",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     },
     {

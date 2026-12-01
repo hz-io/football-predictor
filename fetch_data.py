@@ -18,6 +18,8 @@ AF_BASE = "https://v3.football.api-sports.io"
 # from football-data.org when the token has access to them.
 PREFERRED_COMPETITIONS = ["PL", "PD", "BL1", "SA", "FL1", "CL"]
 FD_MAX_COMPETITIONS = max(1, int(os.environ.get("FD_MAX_COMPETITIONS", "12")))
+H2H_CACHE_DAYS = max(1, int(os.environ.get("H2H_CACHE_DAYS", "7")))
+H2H_MAX_REQUESTS = max(0, int(os.environ.get("H2H_MAX_REQUESTS_PER_RUN", "8")))
 FD_HISTORY_DAYS = max(30, int(os.environ.get("FD_HISTORY_DAYS", "120")))
 FD_FUTURE_DAYS = max(7, int(os.environ.get("FD_FUTURE_DAYS", "30")))
 
@@ -105,31 +107,47 @@ def af_get(path):
 
 
 def normalize_team_name(name):
-    """Conservative normalization: remove punctuation and common club suffixes only."""
-    value = (name or "").lower()
-    value = value.replace("&", " and ")
+    """Normalize spelling conservatively and apply only explicit, reviewed aliases."""
+    value = (name or "").lower().replace("&", " and ")
     value = re.sub(r"\b(fc|cf|afc|sc|club)\b", " ", value)
-    return re.sub(r"[^a-z0-9]", "", value)
+    value = re.sub(r"[^a-z0-9]", "", value)
+    aliases = {
+        "mancity": "manchestercity",
+        "manutd": "manchesterunited",
+        "manunited": "manchesterunited",
+        "spurs": "tottenhamhotspur",
+        "wolves": "wolverhamptonwanderers",
+        "psg": "parissaintgermain",
+        "inter": "intermilan",
+        "acmilan": "milan",
+        "atletico": "atleticodemadrid",
+        "athleticbilbao": "athleticclub",
+        "sportingcp": "sportingclubdeportugal",
+        "bayern": "bayernmunich",
+        "rbleipzig": "rasenballsportleipzig",
+        "monchengladbach": "borussiamonchengladbach",
+    }
+    return aliases.get(value, value)
 
 
 def build_team_name_index(teams_map):
     index = {}
     for team in teams_map.values():
-        key = normalize_team_name(team.get("name"))
-        if key:
-            index.setdefault(key, []).append(team)
+        for candidate in (team.get("name"), team.get("shortName")):
+            key = normalize_team_name(candidate)
+            if key:
+                index.setdefault(key, []).append(team)
     return index
 
 
 def find_team_match(name, teams_map, name_index=None):
-    """Only accept a unique exact normalized-name match; never fuzzy-match City/United."""
+    """Only accept a unique exact/explicit-alias match; ambiguous names are rejected."""
     key = normalize_team_name(name)
     if not key:
         return None
     index = name_index if name_index is not None else build_team_name_index(teams_map)
-    matches = index.get(key, [])
-    return matches[0] if len(matches) == 1 else None
-
+    matches = {str(x["id"]): x for x in index.get(key, [])}
+    return next(iter(matches.values())) if len(matches) == 1 else None
 
 def empty_team(team_id, name, competition_code="", competition_name=""):
     return {
@@ -148,11 +166,15 @@ def empty_team(team_id, name, competition_code="", competition_name=""):
         "nextMatch": None,
         "injuries": [],
         "suspensions": [],
+        "injuryLookup": "not_checked",
+        "injuryCheckedAt": None,
         "dataCoverage": {
             "standings": False,
             "recentResults": False,
             "homeAwayForm": False,
             "injuries": False,
+            "injuriesChecked": False,
+            "h2h": False,
         },
     }
 
@@ -331,7 +353,7 @@ def collect_matches(competitions, teams_map, now):
     return matches, start_date, end_date
 
 
-def enrich_with_api_football(teams_map, matches, now):
+def enrich_with_api_football(teams_map, matches, now, previous_data=None):
     if not AF_API_KEY or AF_MAX_REQUESTS <= 0:
         print("API-Football enrichment disabled (missing key or zero request budget).")
         return
@@ -339,85 +361,153 @@ def enrich_with_api_football(teams_map, matches, now):
     season = now.year if now.month >= 7 else now.year - 1
     name_index = build_team_name_index(teams_map)
     af_team_map = {}
-    af_injury_leagues = set()
+    af_team_leagues = {}
+    league_team_ids = {}
+    previous_matches = {
+        str(m.get("id")): m for m in (previous_data or {}).get("matches", [])
+        if m.get("id")
+    }
 
-    # One teams lookup and one injuries lookup per configured league.
+    # Map provider team IDs using explicit aliases and unique exact names.
     for league_id in AF_LEAGUES:
+        if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
+            break
         teams_payload = af_get(f"/teams?league={league_id}&season={season}")
         if teams_payload and isinstance(teams_payload.get("response"), list):
+            league_team_ids[league_id] = set()
             for row in teams_payload["response"]:
                 info = row.get("team") or {}
                 af_id = info.get("id")
                 matched = find_team_match(info.get("name"), teams_map, name_index)
                 if af_id and matched:
-                    af_team_map[str(matched["id"])] = af_id
+                    tid = str(matched["id"])
+                    af_team_map[tid] = af_id
+                    af_team_leagues.setdefault(tid, set()).add(league_id)
+                    league_team_ids[league_id].add(tid)
 
+    # Injury endpoint returns both injured and suspended / questionable players.
+    # Track a successful empty response separately from an unsupported/failed lookup.
+    for league_id in AF_LEAGUES:
         if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
             break
-        injuries_payload = af_get(f"/injuries?league={league_id}&season={season}")
-        if injuries_payload and isinstance(injuries_payload.get("response"), list):
-            af_injury_leagues.add(league_id)
-            for row in injuries_payload["response"]:
-                team_info = row.get("team") or {}
-                player = row.get("player") or {}
-                matched = find_team_match(team_info.get("name"), teams_map, name_index)
-                player_name = player.get("name")
-                if not matched or not player_name:
-                    continue
-                reason = player.get("reason") or player.get("type") or "Unavailable"
-                is_suspension = any(word in reason.lower() for word in ("suspend", "ban", "card"))
-                bucket = "suspensions" if is_suspension else "injuries"
-                entry = {"name": player_name, "reason": reason, "impact": None}
-                if not any(x.get("name") == player_name for x in matched[bucket]):
-                    matched[bucket].append(entry)
-                matched["dataCoverage"]["injuries"] = True
-
-    # Fetch last-five form for teams in upcoming displayed fixtures, within remaining budget.
-    upcoming_team_ids = set()
-    for match in matches:
-        if match["status"] in ("SCHEDULED", "TIMED"):
-            upcoming_team_ids.update([match["homeId"], match["awayId"]])
-
-    for team_id in sorted(upcoming_team_ids):
-        if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
-            break
-        af_team_id = af_team_map.get(str(team_id))
-        if not af_team_id:
+        payload = af_get(f"/injuries?league={league_id}&season={season}")
+        if payload is None:
             continue
-        payload = af_get(f"/fixtures?team={af_team_id}&last=5")
-        if not payload or not isinstance(payload.get("response"), list):
+        rows = payload.get("response")
+        if not isinstance(rows, list):
+            continue
+        for tid in league_team_ids.get(league_id, set()):
+            team = teams_map[tid]
+            team["injuryLookup"] = "checked_empty"
+            team["injuryCheckedAt"] = now.isoformat()
+            team["dataCoverage"]["injuriesChecked"] = True
+
+        for row in rows:
+            team_info = row.get("team") or {}
+            player = row.get("player") or {}
+            matched = find_team_match(team_info.get("name"), teams_map, name_index)
+            if not matched or not player.get("name"):
+                continue
+            tid = str(matched["id"])
+            if tid not in league_team_ids.get(league_id, set()):
+                continue
+            reason = player.get("reason") or player.get("type") or "Unavailable"
+            lower_reason = reason.lower()
+            is_suspension = any(word in lower_reason for word in ("suspend", "suspended", "ban", "red card"))
+            bucket = "suspensions" if is_suspension else "injuries"
+            entry = {
+                "name": player["name"],
+                "reason": reason,
+                "type": player.get("type"),
+                "status": player.get("type") or "Unavailable",
+                "impact": None,
+            }
+            if not any(x.get("name") == player["name"] for x in matched[bucket]):
+                matched[bucket].append(entry)
+            matched["injuryLookup"] = "checked_with_records"
+            matched["dataCoverage"]["injuries"] = True
+
+    # H2H is queried per upcoming fixture, with a strict per-run sub-budget.
+    # Reuse previous H2H records for seven days to avoid repeatedly spending requests.
+    h2h_used = 0
+    upcoming = sorted(
+        [m for m in matches if m.get("status") in ("SCHEDULED", "TIMED")],
+        key=lambda m: parse_iso_dt(m.get("utcDate")),
+    )
+    for match in upcoming:
+        old = previous_matches.get(str(match.get("id")), {})
+        old_h2h = old.get("h2hRecent") or []
+        old_checked = parse_iso_dt(old.get("h2hCheckedAt"))
+        if old.get("h2hCheckedAt") and old_checked > now - timedelta(days=H2H_CACHE_DAYS):
+            match["h2hRecent"] = old_h2h[:5]
+            match["h2hCheckedAt"] = old.get("h2hCheckedAt")
+            match["h2hSource"] = old.get("h2hSource", "cache")
+            match["h2hStatus"] = old.get("h2hStatus", "cached")
+            match["dataCoverage"] = match.get("dataCoverage") or {}
+            match["dataCoverage"]["h2h"] = bool(old_h2h)
             continue
 
-        completed = []
-        for fixture in payload["response"]:
+        home_af = af_team_map.get(str(match.get("homeId")))
+        away_af = af_team_map.get(str(match.get("awayId")))
+        if not home_af or not away_af:
+            match["h2hStatus"] = "team_mapping_unavailable"
+            continue
+        if h2h_used >= H2H_MAX_REQUESTS or REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
+            match["h2hStatus"] = "request_budget_deferred"
+            continue
+
+        payload = af_get(f"/fixtures/headtohead?h2h={home_af}-{away_af}&last=5")
+        h2h_used += 1
+        if payload is None:
+            match["h2hStatus"] = "provider_error"
+            continue
+        response = payload.get("response")
+        if not isinstance(response, list):
+            match["h2hStatus"] = "invalid_provider_response"
+            continue
+
+        records = []
+        for fixture in response:
             fixture_info = fixture.get("fixture") or {}
             status = ((fixture_info.get("status") or {}).get("short")) or ""
             if status not in ("FT", "AET", "PEN"):
                 continue
             sides = fixture.get("teams") or {}
             goals = fixture.get("goals") or {}
-            home, away = sides.get("home") or {}, sides.get("away") or {}
+            home = sides.get("home") or {}
+            away = sides.get("away") or {}
             hg, ag = goals.get("home"), goals.get("away")
             if hg is None or ag is None:
                 continue
-            is_home = str(home.get("id")) == str(af_team_id)
-            mine, theirs = (hg, ag) if is_home else (ag, hg)
-            result = "W" if mine > theirs else "L" if mine < theirs else "D"
-            completed.append((parse_iso_dt(fixture_info.get("date")), result, "Home" if is_home else "Away"))
+            records.append({
+                "date": fixture_info.get("date"),
+                "home": home.get("name"),
+                "away": away.get("name"),
+                "score": {"home": hg, "away": ag},
+                "competition": ((fixture.get("league") or {}).get("name")),
+            })
+        records.sort(key=lambda x: parse_iso_dt(x.get("date")), reverse=True)
+        match["h2hRecent"] = records[:5]
+        match["h2hCheckedAt"] = now.isoformat()
+        match["h2hSource"] = "api-football"
+        match["h2hStatus"] = "found" if records else "checked_no_history"
+        match["dataCoverage"] = match.get("dataCoverage") or {}
+        match["dataCoverage"]["h2h"] = bool(records)
 
-        completed.sort(key=lambda x: x[0])
-        if completed:
-            team = teams_map[str(team_id)]
-            team["last5"] = [x[1] for x in completed[-5:]]
-            team["homeLast5"] = [x[1] for x in completed if x[2] == "Home"][-5:]
-            team["awayLast5"] = [x[1] for x in completed if x[2] == "Away"][-5:]
-            team["dataCoverage"]["recentResults"] = True
-            team["dataCoverage"]["homeAwayForm"] = True
-
+    print(
+        f"API-Football enrichment: team mappings={len(af_team_map)}, "
+        f"H2H calls={h2h_used}, injury leagues checked="
+        f"{sum(1 for t in teams_map.values() if t['dataCoverage']['injuriesChecked'])}"
+    )
 
 def main():
     now = datetime.now(timezone.utc)
     teams_map = {}
+    try:
+        with open("data.json", "r", encoding="utf-8") as previous_file:
+            previous_data = json.load(previous_file)
+    except (OSError, json.JSONDecodeError):
+        previous_data = {}
 
     if not FD_API_KEY:
         print("WARNING: FOOTBALL_DATA_API_KEY is not configured.")
@@ -440,7 +530,7 @@ def main():
     ]
     display_matches.sort(key=lambda x: parse_iso_dt(x.get("utcDate")))
 
-    enrich_with_api_football(teams_map, display_matches, now)
+    enrich_with_api_football(teams_map, display_matches, now, previous_data)
 
     # Ensure no internal provider identifiers leak into the public JSON.
     for team in teams_map.values():
@@ -455,10 +545,13 @@ def main():
         "teamsWithRecentResults": sum(1 for t in teams_map.values() if t["dataCoverage"]["recentResults"]),
         "teamsWithHomeAwayForm": sum(1 for t in teams_map.values() if t["dataCoverage"]["homeAwayForm"]),
         "teamsWithInjuryData": sum(1 for t in teams_map.values() if t["dataCoverage"]["injuries"]),
+        "teamsWithInjuryChecks": sum(1 for t in teams_map.values() if t["dataCoverage"]["injuriesChecked"]),
+        "matchesWithH2H": sum(1 for m in display_matches if m.get("dataCoverage", {}).get("h2h")),
+        "matchesWithH2HChecked": sum(1 for m in display_matches if m.get("h2hCheckedAt")),
     }
 
     output = {
-        "schemaVersion": 2,
+        "schemaVersion": 3,
         "updatedAt": now.isoformat(),
         "dateRange": {"historyFrom": history_from, "from": display_from, "to": future_to},
         "sources": {
@@ -471,6 +564,7 @@ def main():
                 "requests": REQUEST_STATS["apiFootball"],
                 "configuredLeagueIds": AF_LEAGUES,
                 "requestBudgetPerRun": AF_MAX_REQUESTS,
+                "h2hRequestBudgetPerRun": H2H_MAX_REQUESTS,
             },
         },
         "coverage": coverage,

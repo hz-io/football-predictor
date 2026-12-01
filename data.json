@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "updatedAt": "2026-12-01T11:03:24.102795+00:00",
+  "schemaVersion": 3,
+  "updatedAt": "2026-12-01T11:15:05.977465+00:00",
   "dateRange": {
     "historyFrom": "2026-08-03",
     "from": "2026-11-28",
@@ -31,7 +31,8 @@
         135,
         61
       ],
-      "requestBudgetPerRun": 20
+      "requestBudgetPerRun": 20,
+      "h2hRequestBudgetPerRun": 8
     }
   },
   "coverage": {
@@ -55,7 +56,10 @@
     "teamsWithStandings": 187,
     "teamsWithRecentResults": 197,
     "teamsWithHomeAwayForm": 197,
-    "teamsWithInjuryData": 0
+    "teamsWithInjuryData": 0,
+    "teamsWithInjuryChecks": 0,
+    "matchesWithH2H": 0,
+    "matchesWithH2HChecked": 0
   },
   "sourceErrors": [
     {
@@ -109,11 +113,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "65": {
@@ -155,11 +163,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "397": {
@@ -201,11 +213,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "64": {
@@ -247,11 +263,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1044": {
@@ -293,11 +313,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "402": {
@@ -339,11 +363,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "341": {
@@ -385,11 +413,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "73": {
@@ -431,11 +463,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "322": {
@@ -477,11 +513,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "62": {
@@ -523,11 +563,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "61": {
@@ -569,11 +613,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "67": {
@@ -615,11 +663,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "58": {
@@ -661,11 +713,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "351": {
@@ -707,11 +763,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "349": {
@@ -753,11 +813,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1076": {
@@ -799,11 +863,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "63": {
@@ -845,11 +913,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "71": {
@@ -891,11 +963,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "66": {
@@ -937,11 +1013,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "354": {
@@ -983,11 +1063,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "81": {
@@ -1029,11 +1113,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "78": {
@@ -1075,11 +1163,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "86": {
@@ -1121,11 +1213,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "90": {
@@ -1167,11 +1263,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "559": {
@@ -1213,11 +1313,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "92": {
@@ -1259,11 +1363,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5335": {
@@ -1305,11 +1413,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "77": {
@@ -1351,11 +1463,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "263": {
@@ -1397,11 +1513,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "94": {
@@ -1443,11 +1563,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "80": {
@@ -1489,11 +1613,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "79": {
@@ -1535,11 +1663,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "560": {
@@ -1581,11 +1713,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "87": {
@@ -1627,11 +1763,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "558": {
@@ -1673,11 +1813,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "95": {
@@ -1719,11 +1863,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "82": {
@@ -1765,11 +1913,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "88": {
@@ -1811,11 +1963,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "285": {
@@ -1857,11 +2013,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "84": {
@@ -1903,11 +2063,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4": {
@@ -1949,11 +2113,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5": {
@@ -1995,11 +2163,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "17": {
@@ -2041,11 +2213,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "721": {
@@ -2087,11 +2263,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "3": {
@@ -2133,11 +2313,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "12": {
@@ -2179,11 +2363,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "19": {
@@ -2225,11 +2413,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "16": {
@@ -2271,11 +2463,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "10": {
@@ -2317,11 +2513,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1": {
@@ -2363,11 +2563,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "29": {
@@ -2409,11 +2613,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "15": {
@@ -2455,11 +2663,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "719": {
@@ -2501,11 +2713,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "7": {
@@ -2547,11 +2763,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "2": {
@@ -2593,11 +2813,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6": {
@@ -2639,11 +2863,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "28": {
@@ -2685,11 +2913,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "18": {
@@ -2731,11 +2963,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "110": {
@@ -2777,11 +3013,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "100": {
@@ -2823,11 +3063,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "108": {
@@ -2869,11 +3113,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "98": {
@@ -2915,11 +3163,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "7397": {
@@ -2961,11 +3213,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "470": {
@@ -3007,11 +3263,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "109": {
@@ -3053,11 +3313,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "113": {
@@ -3099,11 +3363,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "103": {
@@ -3145,11 +3413,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "102": {
@@ -3191,11 +3463,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "107": {
@@ -3237,11 +3513,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "104": {
@@ -3283,11 +3563,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "586": {
@@ -3329,11 +3613,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5911": {
@@ -3375,11 +3663,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5890": {
@@ -3421,11 +3713,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "99": {
@@ -3467,11 +3763,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "115": {
@@ -3513,11 +3813,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "471": {
@@ -3559,11 +3863,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "112": {
@@ -3605,11 +3913,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "454": {
@@ -3651,11 +3963,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "524": {
@@ -3697,11 +4013,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1045": {
@@ -3743,11 +4063,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "516": {
@@ -3789,11 +4113,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "512": {
@@ -3835,11 +4163,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "521": {
@@ -3881,11 +4213,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "522": {
@@ -3927,11 +4263,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "523": {
@@ -3973,11 +4313,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "548": {
@@ -4019,11 +4363,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "546": {
@@ -4065,11 +4413,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "511": {
@@ -4111,11 +4463,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "529": {
@@ -4157,11 +4513,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "525": {
@@ -4203,11 +4563,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "535": {
@@ -4249,11 +4613,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "576": {
@@ -4295,11 +4663,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "531": {
@@ -4341,11 +4713,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "519": {
@@ -4387,11 +4763,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "532": {
@@ -4433,11 +4813,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "533": {
@@ -4479,11 +4863,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "498": {
@@ -4525,11 +4913,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "851": {
@@ -4566,11 +4958,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "610": {
@@ -4607,11 +5003,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "613": {
@@ -4648,11 +5048,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5721": {
@@ -4689,11 +5093,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "2016": {
@@ -4730,11 +5138,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "503": {
@@ -4776,11 +5188,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1887": {
@@ -4817,11 +5233,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5720": {
@@ -4858,11 +5278,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "674": {
@@ -4904,11 +5328,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1899": {
@@ -4945,11 +5373,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "675": {
@@ -4991,11 +5423,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "10233": {
@@ -5032,11 +5468,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "930": {
@@ -5073,11 +5513,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "7509": {
@@ -5114,11 +5558,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1783": {
@@ -5160,11 +5608,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1769": {
@@ -5206,11 +5658,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1771": {
@@ -5252,11 +5708,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1765": {
@@ -5298,11 +5758,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1768": {
@@ -5344,11 +5808,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1777": {
@@ -5390,11 +5858,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6685": {
@@ -5436,11 +5908,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1766": {
@@ -5482,11 +5958,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4286": {
@@ -5528,11 +6008,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1780": {
@@ -5574,11 +6058,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1776": {
@@ -5620,11 +6108,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4241": {
@@ -5666,11 +6158,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1782": {
@@ -5712,11 +6208,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1779": {
@@ -5758,11 +6258,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4364": {
@@ -5804,11 +6308,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1770": {
@@ -5850,11 +6358,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6684": {
@@ -5896,11 +6408,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1767": {
@@ -5942,11 +6458,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4287": {
@@ -5988,11 +6508,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1772": {
@@ -6034,11 +6558,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "343": {
@@ -6080,11 +6608,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "76": {
@@ -6126,11 +6658,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "74": {
@@ -6172,11 +6708,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "70": {
@@ -6218,11 +6758,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "332": {
@@ -6264,11 +6808,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "340": {
@@ -6310,11 +6858,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "72": {
@@ -6356,11 +6908,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "69": {
@@ -6402,11 +6958,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "59": {
@@ -6448,11 +7008,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "563": {
@@ -6494,11 +7058,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "356": {
@@ -6540,11 +7108,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "68": {
@@ -6586,11 +7158,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "325": {
@@ -6632,11 +7208,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "404": {
@@ -6678,11 +7258,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "60": {
@@ -6724,11 +7308,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "348": {
@@ -6770,11 +7358,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "387": {
@@ -6816,11 +7408,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "384": {
@@ -6862,11 +7458,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "715": {
@@ -6908,11 +7508,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "346": {
@@ -6954,11 +7558,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1126": {
@@ -7000,11 +7608,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "328": {
@@ -7046,11 +7658,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1081": {
@@ -7092,11 +7708,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "342": {
@@ -7138,11 +7758,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "666": {
@@ -7184,11 +7808,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "678": {
@@ -7230,11 +7858,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "682": {
@@ -7276,11 +7908,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "673": {
@@ -7322,11 +7958,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1920": {
@@ -7368,11 +8008,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1909": {
@@ -7414,11 +8058,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "718": {
@@ -7460,11 +8108,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "670": {
@@ -7506,11 +8158,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "677": {
@@ -7552,11 +8208,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "684": {
@@ -7598,11 +8258,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "676": {
@@ -7644,11 +8308,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1915": {
@@ -7690,11 +8358,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6806": {
@@ -7736,11 +8408,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1912": {
@@ -7782,11 +8458,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "680": {
@@ -7828,11 +8508,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "672": {
@@ -7874,11 +8558,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "1903": {
@@ -7920,11 +8608,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5530": {
@@ -7966,11 +8658,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5533": {
@@ -8012,11 +8708,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "712": {
@@ -8058,11 +8758,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5527": {
@@ -8104,11 +8808,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5613": {
@@ -8150,11 +8858,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "7822": {
@@ -8196,11 +8908,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "583": {
@@ -8242,11 +8958,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5531": {
@@ -8288,11 +9008,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5529": {
@@ -8334,11 +9058,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "9136": {
@@ -8380,11 +9108,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5543": {
@@ -8426,11 +9158,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6618": {
@@ -8472,11 +9208,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "5575": {
@@ -8518,11 +9258,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "496": {
@@ -8564,11 +9308,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "582": {
@@ -8610,11 +9358,15 @@
       },
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": true,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "2052": {
@@ -8640,11 +9392,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "2051": {
@@ -8678,11 +9434,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6993": {
@@ -8708,11 +9468,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "7580": {
@@ -8742,11 +9506,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "7912": {
@@ -8772,11 +9540,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "9373": {
@@ -8802,11 +9574,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4528": {
@@ -8836,11 +9612,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "2070": {
@@ -8866,11 +9646,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "4437": {
@@ -8896,11 +9680,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     },
     "6989": {
@@ -8930,11 +9718,15 @@
       "nextMatch": null,
       "injuries": [],
       "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
       "dataCoverage": {
         "standings": false,
         "recentResults": true,
         "homeAwayForm": true,
-        "injuries": false
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
       }
     }
   },
@@ -11138,7 +11930,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564855",
@@ -11166,7 +11959,8 @@
           },
           "competition": "Primera Division"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560663",
@@ -11183,7 +11977,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560664",
@@ -11200,7 +11995,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560665",
@@ -11217,7 +12013,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560669",
@@ -11234,7 +12031,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560666",
@@ -11251,7 +12049,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560667",
@@ -11268,7 +12067,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560670",
@@ -11285,7 +12085,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560671",
@@ -11302,7 +12103,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564857",
@@ -11330,7 +12132,8 @@
           },
           "competition": "Primera Division"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555110",
@@ -11347,7 +12150,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555111",
@@ -11364,7 +12168,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555112",
@@ -11381,7 +12186,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555113",
@@ -11398,7 +12204,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555114",
@@ -11415,7 +12222,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555115",
@@ -11432,7 +12240,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555116",
@@ -11449,7 +12258,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555117",
@@ -11466,7 +12276,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555118",
@@ -11483,7 +12294,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "555119",
@@ -11500,7 +12312,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560662",
@@ -11517,7 +12330,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558812",
@@ -11534,7 +12348,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565882",
@@ -11551,7 +12366,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558502",
@@ -11568,7 +12384,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559609",
@@ -11585,7 +12402,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564770",
@@ -11602,7 +12420,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561979",
@@ -11619,7 +12438,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567365",
@@ -11636,7 +12456,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560676",
@@ -11653,7 +12474,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561977",
@@ -11670,7 +12492,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561983",
@@ -11687,7 +12510,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561984",
@@ -11704,7 +12528,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561988",
@@ -11721,7 +12546,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564772",
@@ -11738,7 +12564,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558507",
@@ -11755,7 +12582,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565875",
@@ -11772,7 +12600,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565877",
@@ -11789,7 +12618,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565879",
@@ -11806,7 +12636,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565881",
@@ -11823,7 +12654,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565883",
@@ -11840,7 +12672,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560673",
@@ -11857,7 +12690,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560674",
@@ -11874,7 +12708,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560678",
@@ -11891,7 +12726,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560679",
@@ -11908,7 +12744,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561978",
@@ -11925,7 +12762,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561980",
@@ -11942,7 +12780,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561981",
@@ -11959,7 +12798,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561982",
@@ -11976,7 +12816,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561985",
@@ -11993,7 +12834,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561986",
@@ -12010,7 +12852,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564777",
@@ -12027,7 +12870,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558816",
@@ -12044,7 +12888,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567369",
@@ -12061,7 +12906,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559606",
@@ -12078,7 +12924,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558501",
@@ -12095,7 +12942,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560680",
@@ -12112,7 +12960,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564776",
@@ -12129,7 +12978,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565878",
@@ -12146,7 +12996,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558817",
@@ -12163,7 +13014,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567368",
@@ -12180,7 +13032,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558814",
@@ -12197,7 +13050,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558508",
@@ -12214,7 +13068,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559604",
@@ -12231,7 +13086,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559605",
@@ -12248,7 +13104,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559610",
@@ -12265,7 +13122,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559611",
@@ -12282,7 +13140,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560677",
@@ -12299,7 +13158,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564773",
@@ -12316,7 +13176,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558813",
@@ -12333,7 +13194,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567372",
@@ -12350,7 +13212,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558815",
@@ -12367,7 +13230,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558499",
@@ -12384,7 +13248,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561987",
@@ -12401,7 +13266,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564768",
@@ -12418,7 +13284,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558811",
@@ -12435,7 +13302,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558818",
@@ -12452,7 +13320,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560675",
@@ -12469,7 +13338,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560681",
@@ -12486,7 +13356,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558504",
@@ -12503,7 +13374,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559603",
@@ -12520,7 +13392,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565876",
@@ -12537,7 +13410,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564775",
@@ -12554,7 +13428,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567366",
@@ -12571,7 +13446,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567371",
@@ -12588,7 +13464,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558810",
@@ -12605,7 +13482,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559608",
@@ -12622,7 +13500,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560672",
@@ -12639,7 +13518,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565880",
@@ -12656,7 +13536,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558500",
@@ -12673,7 +13554,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564774",
@@ -12690,7 +13572,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567370",
@@ -12707,7 +13590,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558505",
@@ -12724,7 +13608,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559607",
@@ -12741,7 +13626,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564771",
@@ -12758,7 +13644,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567373",
@@ -12775,7 +13662,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558506",
@@ -12792,7 +13680,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558503",
@@ -12809,7 +13698,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564769",
@@ -12826,7 +13716,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567367",
@@ -12843,7 +13734,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575413",
@@ -12860,7 +13752,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575414",
@@ -12877,7 +13770,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561990",
@@ -12894,7 +13788,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561991",
@@ -12911,7 +13806,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561992",
@@ -12928,7 +13824,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561993",
@@ -12945,7 +13842,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561994",
@@ -12962,7 +13860,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561995",
@@ -12979,7 +13878,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575415",
@@ -12996,7 +13896,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575416",
@@ -13013,7 +13914,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575417",
@@ -13030,7 +13932,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575418",
@@ -13047,7 +13950,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575419",
@@ -13064,7 +13968,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575420",
@@ -13081,7 +13986,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575421",
@@ -13098,7 +14004,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561989",
@@ -13115,7 +14022,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561996",
@@ -13132,7 +14040,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575422",
@@ -13149,7 +14058,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575423",
@@ -13166,7 +14076,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564698",
@@ -13183,7 +14094,8 @@
         "home": 0,
         "away": 0
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561998",
@@ -13200,7 +14112,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561999",
@@ -13217,7 +14130,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562000",
@@ -13234,7 +14148,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575280",
@@ -13251,7 +14166,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575286",
@@ -13268,7 +14184,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575290",
@@ -13285,7 +14202,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575295",
@@ -13302,7 +14220,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575315",
@@ -13319,7 +14238,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575317",
@@ -13336,7 +14256,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "575322",
@@ -13353,7 +14274,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "561997",
@@ -13370,7 +14292,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565888",
@@ -13387,7 +14310,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558491",
@@ -13404,7 +14328,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559602",
@@ -13421,7 +14346,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564783",
@@ -13438,7 +14364,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562006",
@@ -13455,7 +14382,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567375",
@@ -13472,7 +14400,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562003",
@@ -13489,7 +14418,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562004",
@@ -13506,7 +14436,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562005",
@@ -13523,7 +14454,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564782",
@@ -13540,7 +14472,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558494",
@@ -13557,7 +14490,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565884",
@@ -13574,7 +14508,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565886",
@@ -13591,7 +14526,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565887",
@@ -13608,7 +14544,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565890",
@@ -13625,7 +14562,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560686",
@@ -13642,7 +14580,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560690",
@@ -13659,7 +14598,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560691",
@@ -13676,7 +14616,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562001",
@@ -13693,7 +14634,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562002",
@@ -13710,7 +14652,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562008",
@@ -13727,7 +14670,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562009",
@@ -13744,7 +14688,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562010",
@@ -13761,7 +14706,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562011",
@@ -13778,7 +14724,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562012",
@@ -13795,7 +14742,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564784",
@@ -13812,7 +14760,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558804",
@@ -13829,7 +14778,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567380",
@@ -13846,7 +14796,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559596",
@@ -13863,7 +14814,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558492",
@@ -13880,7 +14832,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560689",
@@ -13897,7 +14850,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564779",
@@ -13914,7 +14868,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565892",
@@ -13931,7 +14886,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558809",
@@ -13948,7 +14904,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567374",
@@ -13965,7 +14922,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558490",
@@ -13982,7 +14940,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559595",
@@ -13999,7 +14958,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559597",
@@ -14016,7 +14976,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559598",
@@ -14033,7 +14994,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559599",
@@ -14050,7 +15012,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564785",
@@ -14067,7 +15030,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558802",
@@ -14084,7 +15048,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567376",
@@ -14101,7 +15066,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558805",
@@ -14118,7 +15084,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558498",
@@ -14135,7 +15102,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564787",
@@ -14152,7 +15120,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558803",
@@ -14169,7 +15138,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558806",
@@ -14186,7 +15156,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560682",
@@ -14203,7 +15174,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560685",
@@ -14220,7 +15192,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560688",
@@ -14237,7 +15210,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558495",
@@ -14254,7 +15228,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559601",
@@ -14271,7 +15246,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562007",
@@ -14288,7 +15264,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565889",
@@ -14305,7 +15282,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564781",
@@ -14322,7 +15300,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567377",
@@ -14339,7 +15318,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567379",
@@ -14356,7 +15336,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558807",
@@ -14373,7 +15354,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559600",
@@ -14390,7 +15372,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560687",
@@ -14407,7 +15390,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565891",
@@ -14424,7 +15408,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558493",
@@ -14441,7 +15426,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564786",
@@ -14458,7 +15444,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567378",
@@ -14475,7 +15462,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565885",
@@ -14492,7 +15480,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560683",
@@ -14509,7 +15498,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558801",
@@ -14526,7 +15516,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558489",
@@ -14543,7 +15534,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "559594",
@@ -14560,7 +15552,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564780",
@@ -14577,7 +15570,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567382",
@@ -14594,7 +15588,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558497",
@@ -14611,7 +15606,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558496",
@@ -14628,7 +15624,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560684",
@@ -14645,7 +15642,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564778",
@@ -14662,7 +15660,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567381",
@@ -14679,7 +15678,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558482",
@@ -14696,7 +15696,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558794",
@@ -14713,7 +15714,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565894",
@@ -14730,7 +15732,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558486",
@@ -14747,7 +15750,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562021",
@@ -14764,7 +15768,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560695",
@@ -14781,7 +15786,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562014",
@@ -14798,7 +15804,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562016",
@@ -14815,7 +15822,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562022",
@@ -14832,7 +15840,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562023",
@@ -14849,7 +15858,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562024",
@@ -14866,7 +15876,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564797",
@@ -14883,7 +15894,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558480",
@@ -14900,7 +15912,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565895",
@@ -14917,7 +15930,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565896",
@@ -14934,7 +15948,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565899",
@@ -14951,7 +15966,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565901",
@@ -14968,7 +15984,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560692",
@@ -14985,7 +16002,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560696",
@@ -15002,7 +16020,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560698",
@@ -15019,7 +16038,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562013",
@@ -15036,7 +16056,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562015",
@@ -15053,7 +16074,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562017",
@@ -15070,7 +16092,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562018",
@@ -15087,7 +16110,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562019",
@@ -15104,7 +16128,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562020",
@@ -15121,7 +16146,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564791",
@@ -15138,7 +16164,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558800",
@@ -15155,7 +16182,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558479",
@@ -15172,7 +16200,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560700",
@@ -15189,7 +16218,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564792",
@@ -15206,7 +16236,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565898",
@@ -15223,7 +16254,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558793",
@@ -15240,7 +16272,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567388",
@@ -15257,7 +16290,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558481",
@@ -15274,7 +16308,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564793",
@@ -15291,7 +16326,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558799",
@@ -15308,7 +16344,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567391",
@@ -15325,7 +16362,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564789",
@@ -15342,7 +16380,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558798",
@@ -15359,7 +16398,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558484",
@@ -15376,7 +16416,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564795",
@@ -15393,7 +16434,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558792",
@@ -15410,7 +16452,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558797",
@@ -15427,7 +16470,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560693",
@@ -15444,7 +16488,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560694",
@@ -15461,7 +16506,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560697",
@@ -15478,7 +16524,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558487",
@@ -15495,7 +16542,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558488",
@@ -15512,7 +16560,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565897",
@@ -15529,7 +16578,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564794",
@@ -15546,7 +16596,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567390",
@@ -15563,7 +16614,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558796",
@@ -15580,7 +16632,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560699",
@@ -15597,7 +16650,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565900",
@@ -15614,7 +16668,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558485",
@@ -15631,7 +16686,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564790",
@@ -15648,7 +16704,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567386",
@@ -15665,7 +16722,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "565893",
@@ -15682,7 +16740,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558795",
@@ -15699,7 +16758,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "558483",
@@ -15716,7 +16776,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564796",
@@ -15733,7 +16794,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567389",
@@ -15750,7 +16812,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567383",
@@ -15767,7 +16830,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560701",
@@ -15784,7 +16848,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "564788",
@@ -15801,7 +16866,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567387",
@@ -15818,7 +16884,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567384",
@@ -15835,7 +16902,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567385",
@@ -15852,7 +16920,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560702",
@@ -15869,7 +16938,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562025",
@@ -15886,7 +16956,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562026",
@@ -15903,7 +16974,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560705",
@@ -15920,7 +16992,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560708",
@@ -15937,7 +17010,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560709",
@@ -15954,7 +17028,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560711",
@@ -15971,7 +17046,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562027",
@@ -15988,7 +17064,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562028",
@@ -16005,7 +17082,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562029",
@@ -16022,7 +17100,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562030",
@@ -16039,7 +17118,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562031",
@@ -16056,7 +17136,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562032",
@@ -16073,7 +17154,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562033",
@@ -16090,7 +17172,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562034",
@@ -16107,7 +17190,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562035",
@@ -16124,7 +17208,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562036",
@@ -16141,7 +17226,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560710",
@@ -16158,7 +17244,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560707",
@@ -16175,7 +17262,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560706",
@@ -16192,7 +17280,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567395",
@@ -16209,7 +17298,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560703",
@@ -16226,7 +17316,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560704",
@@ -16243,7 +17334,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567399",
@@ -16260,7 +17352,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567398",
@@ -16277,7 +17370,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567394",
@@ -16294,7 +17388,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562044",
@@ -16322,7 +17417,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567393",
@@ -16339,7 +17435,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560716",
@@ -16356,7 +17453,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560719",
@@ -16373,7 +17471,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562037",
@@ -16401,7 +17500,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562038",
@@ -16429,7 +17529,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562039",
@@ -16457,7 +17558,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562040",
@@ -16485,7 +17587,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562042",
@@ -16513,7 +17616,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562043",
@@ -16541,7 +17645,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562046",
@@ -16569,7 +17674,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562047",
@@ -16597,7 +17703,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562048",
@@ -16625,7 +17732,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562045",
@@ -16653,7 +17761,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560720",
@@ -16670,7 +17779,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "562041",
@@ -16698,7 +17808,8 @@
           },
           "competition": "Championship"
         }
-      ]
+      ],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567397",
@@ -16715,7 +17826,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560712",
@@ -16732,7 +17844,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560713",
@@ -16749,7 +17862,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560715",
@@ -16766,7 +17880,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560717",
@@ -16783,7 +17898,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560721",
@@ -16800,7 +17916,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560714",
@@ -16817,7 +17934,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "560718",
@@ -16834,7 +17952,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     },
     {
       "id": "567400",
@@ -16851,7 +17970,8 @@
         "home": null,
         "away": null
       },
-      "h2hRecent": []
+      "h2hRecent": [],
+      "h2hStatus": "team_mapping_unavailable"
     }
   ]
 }

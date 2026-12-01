@@ -1,7 +1,10 @@
 import json
 import os
+import re
 import time
+import hashlib
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlencode
 import urllib.request
 import urllib.error
 
@@ -11,337 +14,479 @@ AF_API_KEY = os.environ.get("API_FOOTBALL_KEY", "").strip()
 FD_BASE = "https://api.football-data.org/v4"
 AF_BASE = "https://v3.football.api-sports.io"
 
-DOMESTIC_LEAGUES = ["PL", "PD", "BL1", "SA", "FL1"]
-EXTRA_COMPETITIONS = ["CL"]
-ALL_COMPETITIONS = DOMESTIC_LEAGUES + EXTRA_COMPETITIONS
+# Preferred competitions are requested first. Additional competitions are discovered
+# from football-data.org when the token has access to them.
+PREFERRED_COMPETITIONS = ["PL", "PD", "BL1", "SA", "FL1", "CL"]
+FD_MAX_COMPETITIONS = max(1, int(os.environ.get("FD_MAX_COMPETITIONS", "12")))
+FD_HISTORY_DAYS = max(30, int(os.environ.get("FD_HISTORY_DAYS", "120")))
+FD_FUTURE_DAYS = max(7, int(os.environ.get("FD_FUTURE_DAYS", "30")))
 
-# API-Football major league IDs: EPL=39, UCL=2, LaLiga=140, Bundesliga=78, SerieA=135, Ligue1=61
-AF_LEAGUES = [39, 2, 140, 78, 135, 61]
+# Keep the total API-Football calls per workflow run predictable.
+# With the current 6-hour workflow schedule, 20 calls/run is at most 80/day.
+AF_MAX_REQUESTS = max(0, int(os.environ.get("AF_MAX_REQUESTS_PER_RUN", "20")))
+AF_LEAGUES = [
+    int(x.strip()) for x in os.environ.get("AF_LEAGUE_IDS", "39,2,140,78,135,61").split(",")
+    if x.strip().isdigit()
+]
+
+REQUEST_STATS = {
+    "footballData": {"calls": 0, "success": 0, "errors": 0},
+    "apiFootball": {"calls": 0, "success": 0, "errors": 0, "skippedByBudget": 0},
+}
+SOURCE_ERRORS = []
 
 
-def parse_iso_dt(val: str) -> datetime:
-    if not val:
+def parse_iso_dt(value):
+    if not value:
         return datetime.min.replace(tzinfo=timezone.utc)
     try:
-        dt = datetime.fromisoformat(val.replace("Z", "+00:00"))
+        dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
         if dt.tzinfo is None:
-            return dt.replace(tzinfo=timezone.utc)
+            dt = dt.replace(tzinfo=timezone.utc)
         return dt.astimezone(timezone.utc)
-    except Exception:
+    except (TypeError, ValueError):
         return datetime.min.replace(tzinfo=timezone.utc)
 
 
-def http_get_json(url: str, headers: dict, sleep_sec: float = 0.0, retries: int = 2):
+def http_get_json(url, headers, source, sleep_sec=0.0, retries=2):
+    stats = REQUEST_STATS[source]
     for attempt in range(retries + 1):
         req = urllib.request.Request(url, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                if sleep_sec > 0:
-                    time.sleep(sleep_sec)
-                return data
-        except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < retries:
-                time.sleep(12)
+            with urllib.request.urlopen(req, timeout=30) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            stats["success"] += 1
+            if sleep_sec:
+                time.sleep(sleep_sec)
+            return payload
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and attempt < retries:
+                wait = min(30, 8 * (attempt + 1))
+                print(f"{source}: rate limited; waiting {wait}s")
+                time.sleep(wait)
                 continue
-            print(f"HTTP Error {e.code} on {url}: {e.reason}")
+            stats["errors"] += 1
+            SOURCE_ERRORS.append({"source": source, "status": exc.code, "url": url})
+            print(f"{source}: HTTP {exc.code} for {url}")
             return None
-        except Exception as e:
-            print(f"Error on {url}: {e}")
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
+            stats["errors"] += 1
+            SOURCE_ERRORS.append({"source": source, "error": str(exc)[:180], "url": url})
+            print(f"{source}: request failed: {exc}")
             return None
     return None
 
 
-def fd_get(path: str):
+def fd_get(path):
     if not FD_API_KEY:
         return None
-    headers = {"X-Auth-Token": FD_API_KEY}
-    return http_get_json(f"{FD_BASE}{path}", headers, sleep_sec=6.5)
+    REQUEST_STATS["footballData"]["calls"] += 1
+    return http_get_json(
+        f"{FD_BASE}{path}",
+        {"X-Auth-Token": FD_API_KEY},
+        "footballData",
+        sleep_sec=6.5,
+    )
 
 
-def af_get(path: str):
+def af_get(path):
     if not AF_API_KEY:
         return None
-    headers = {"x-apisports-key": AF_API_KEY}
-    return http_get_json(f"{AF_BASE}{path}", headers, sleep_sec=0.4)
-
-
-def normalize_name(name: str) -> str:
-    s = (name or "").lower()
-    for word in ["fc", "cf", "afc", "sc", "cd", "ud", "rc", "rcd", "ac", "as", "ssc", "us", "bv", "vfb", "fsv", "1", "05", "04", "united", "city", "albion", "athletic", "atletico", "real", "inter", "sporting", "club"]:
-        s = s.replace(word, "")
-    return "".join(ch for ch in s if ch.isalnum())
-
-
-def find_team_match(name: str, teams_map: dict):
-    norm = normalize_name(name)
-    if not norm:
+    if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
+        REQUEST_STATS["apiFootball"]["skippedByBudget"] += 1
         return None
-    for t in teams_map.values():
-        t_norm = normalize_name(t.get("name", ""))
-        if t_norm and (norm == t_norm or norm in t_norm or t_norm in norm):
-            return t
-    return None
+    REQUEST_STATS["apiFootball"]["calls"] += 1
+    return http_get_json(
+        f"{AF_BASE}{path}",
+        {"x-apisports-key": AF_API_KEY},
+        "apiFootball",
+        sleep_sec=0.35,
+    )
 
 
-def enrich_with_api_football(teams_map: dict, all_matches: list, now: datetime):
-    if not AF_API_KEY:
-        print("API_FOOTBALL_KEY not set; skipping API-Football enrichment.")
+def normalize_team_name(name):
+    """Conservative normalization: remove punctuation and common club suffixes only."""
+    value = (name or "").lower()
+    value = value.replace("&", " and ")
+    value = re.sub(r"\b(fc|cf|afc|sc|club)\b", " ", value)
+    return re.sub(r"[^a-z0-9]", "", value)
+
+
+def build_team_name_index(teams_map):
+    index = {}
+    for team in teams_map.values():
+        key = normalize_team_name(team.get("name"))
+        if key:
+            index.setdefault(key, []).append(team)
+    return index
+
+
+def find_team_match(name, teams_map, name_index=None):
+    """Only accept a unique exact normalized-name match; never fuzzy-match City/United."""
+    key = normalize_team_name(name)
+    if not key:
+        return None
+    index = name_index if name_index is not None else build_team_name_index(teams_map)
+    matches = index.get(key, [])
+    return matches[0] if len(matches) == 1 else None
+
+
+def empty_team(team_id, name, competition_code="", competition_name=""):
+    return {
+        "id": str(team_id),
+        "name": name or "Unknown",
+        "leagueCode": competition_code,
+        "leagueName": competition_name,
+        "leagueRank": None,
+        "leaguePoints": None,
+        "played": 0,
+        "gfAvg": None,
+        "gaAvg": None,
+        "last5": [],
+        "homeLast5": [],
+        "awayLast5": [],
+        "nextMatch": None,
+        "injuries": [],
+        "suspensions": [],
+        "dataCoverage": {
+            "standings": False,
+            "recentResults": False,
+            "homeAwayForm": False,
+            "injuries": False,
+        },
+    }
+
+
+def discover_competitions():
+    """Discover competitions available to this football-data.org API token."""
+    payload = fd_get("/competitions")
+    if not payload or not isinstance(payload.get("competitions"), list):
+        return [{"code": code, "name": code} for code in PREFERRED_COMPETITIONS]
+
+    available = {}
+    for comp in payload["competitions"]:
+        code = comp.get("code")
+        if code:
+            available[code] = {
+                "code": code,
+                "name": comp.get("name") or code,
+                "type": comp.get("type") or "",
+                "area": (comp.get("area") or {}).get("name", ""),
+            }
+
+    ordered = []
+    for code in PREFERRED_COMPETITIONS:
+        if code in available:
+            ordered.append(available.pop(code))
+    remaining = sorted(
+        available.values(),
+        key=lambda x: (x.get("type") != "LEAGUE", x.get("name", "")),
+    )
+    ordered.extend(remaining)
+    return ordered[:FD_MAX_COMPETITIONS]
+
+
+def add_team(teams_map, team_id, name, code, comp_name):
+    if not team_id:
+        return
+    tid = str(team_id)
+    if tid not in teams_map:
+        teams_map[tid] = empty_team(tid, name, code, comp_name)
+    elif not teams_map[tid].get("name") or teams_map[tid]["name"] == "Unknown":
+        teams_map[tid]["name"] = name or teams_map[tid]["name"]
+
+
+def collect_standings(competitions, teams_map):
+    for comp in competitions:
+        code = comp["code"]
+        payload = fd_get(f"/competitions/{code}/standings")
+        if not payload or not isinstance(payload.get("standings"), list):
+            continue
+        comp_name = (payload.get("competition") or {}).get("name") or comp["name"]
+        for standing in payload["standings"]:
+            if standing.get("type") != "TOTAL":
+                continue
+            for row in standing.get("table", []):
+                team = row.get("team") or {}
+                tid = team.get("id")
+                if not tid:
+                    continue
+                add_team(teams_map, tid, team.get("shortName") or team.get("name"), code, comp_name)
+                item = teams_map[str(tid)]
+                played = int(row.get("playedGames") or 0)
+                gf = row.get("goalsFor")
+                ga = row.get("goalsAgainst")
+                item.update({
+                    "leagueCode": code,
+                    "leagueName": comp_name,
+                    "leagueRank": row.get("position"),
+                    "leaguePoints": row.get("points"),
+                    "played": played,
+                    "gfAvg": round(gf / played, 2) if played and isinstance(gf, (int, float)) else None,
+                    "gaAvg": round(ga / played, 2) if played and isinstance(ga, (int, float)) else None,
+                })
+                item["dataCoverage"]["standings"] = True
+
+
+def collect_matches(competitions, teams_map, now):
+    start_date = (now - timedelta(days=FD_HISTORY_DAYS)).strftime("%Y-%m-%d")
+    end_date = (now + timedelta(days=FD_FUTURE_DAYS)).strftime("%Y-%m-%d")
+    matches = []
+    seen_ids = set()
+    results_by_team = {}
+    schedule_by_team = {}
+
+    for comp in competitions:
+        code = comp["code"]
+        payload = fd_get(
+            f"/competitions/{code}/matches?{urlencode({'dateFrom': start_date, 'dateTo': end_date})}"
+        )
+        if not payload or not isinstance(payload.get("matches"), list):
+            continue
+        comp_name = (payload.get("competition") or {}).get("name") or comp["name"]
+        is_cup = (comp.get("type") == "CUP") or code == "CL"
+
+        for match in payload["matches"]:
+            mid = str(match.get("id") or "")
+            if not mid or mid in seen_ids:
+                continue
+            home = match.get("homeTeam") or {}
+            away = match.get("awayTeam") or {}
+            home_id, away_id = str(home.get("id") or ""), str(away.get("id") or "")
+            home_name = home.get("shortName") or home.get("name") or "Home"
+            away_name = away.get("shortName") or away.get("name") or "Away"
+            add_team(teams_map, home_id, home_name, code, comp_name)
+            add_team(teams_map, away_id, away_name, code, comp_name)
+
+            utc_date = match.get("utcDate") or ""
+            status = match.get("status") or "SCHEDULED"
+            score = match.get("score") or {}
+            full_time = score.get("fullTime") or {}
+            home_goals, away_goals = full_time.get("home"), full_time.get("away")
+            item = {
+                "id": mid,
+                "utcDate": utc_date,
+                "status": status,
+                "competition": comp_name,
+                "competitionCode": code,
+                "type": "Cup" if is_cup else "League",
+                "homeId": home_id,
+                "home": home_name,
+                "awayId": away_id,
+                "away": away_name,
+                "score": full_time,
+            }
+            matches.append(item)
+            seen_ids.add(mid)
+
+            dt = parse_iso_dt(utc_date)
+            if status == "FINISHED" and home_goals is not None and away_goals is not None:
+                h_result = "W" if home_goals > away_goals else "L" if home_goals < away_goals else "D"
+                a_result = "W" if away_goals > home_goals else "L" if away_goals < home_goals else "D"
+                results_by_team.setdefault(home_id, []).append((dt, h_result, "Home", mid, away_id))
+                results_by_team.setdefault(away_id, []).append((dt, a_result, "Away", mid, home_id))
+
+            if status in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED") and dt >= now:
+                schedule_by_team.setdefault(home_id, []).append((dt, utc_date, mid, away_name, comp_name, "Home"))
+                schedule_by_team.setdefault(away_id, []).append((dt, utc_date, mid, home_name, comp_name, "Away"))
+
+    for tid, team in teams_map.items():
+        rows = sorted(results_by_team.get(tid, []), key=lambda x: x[0])
+        team["last5"] = [r[1] for r in rows[-5:]]
+        team["homeLast5"] = [r[1] for r in rows if r[2] == "Home"][-5:]
+        team["awayLast5"] = [r[1] for r in rows if r[2] == "Away"][-5:]
+        team["dataCoverage"]["recentResults"] = bool(rows)
+        team["dataCoverage"]["homeAwayForm"] = bool(rows)
+
+        upcoming = sorted(schedule_by_team.get(tid, []), key=lambda x: x[0])
+        if upcoming:
+            nxt = upcoming[0]
+            team["nextMatch"] = {
+                "date": nxt[1][:10],
+                "opponent": nxt[3],
+                "comp": nxt[4],
+                "venue": nxt[5],
+            }
+
+    # Build recent H2H from the historical matches already fetched in the date window.
+    h2h_by_pair = {}
+    for match in matches:
+        if match["status"] != "FINISHED":
+            continue
+        pair = tuple(sorted([match["homeId"], match["awayId"]]))
+        h2h_by_pair.setdefault(pair, []).append({
+            "date": match["utcDate"],
+            "home": match["home"],
+            "away": match["away"],
+            "score": match["score"],
+            "competition": match["competition"],
+        })
+    for rows in h2h_by_pair.values():
+        rows.sort(key=lambda x: parse_iso_dt(x["date"]), reverse=True)
+
+    for match in matches:
+        pair = tuple(sorted([match["homeId"], match["awayId"]]))
+        match["h2hRecent"] = h2h_by_pair.get(pair, [])[:5]
+
+    return matches, start_date, end_date
+
+
+def enrich_with_api_football(teams_map, matches, now):
+    if not AF_API_KEY or AF_MAX_REQUESTS <= 0:
+        print("API-Football enrichment disabled (missing key or zero request budget).")
         return
 
     season = now.year if now.month >= 7 else now.year - 1
-    af_team_ids_to_check = set()
+    name_index = build_team_name_index(teams_map)
+    af_team_map = {}
+    af_injury_leagues = set()
 
-    # 1. Fetch injuries & suspensions per league
-    for lid in AF_LEAGUES:
-        data = af_get(f"/injuries?league={lid}&season={season}")
-        if not data or not isinstance(data.get("response"), list):
-            continue
+    # One teams lookup and one injuries lookup per configured league.
+    for league_id in AF_LEAGUES:
+        teams_payload = af_get(f"/teams?league={league_id}&season={season}")
+        if teams_payload and isinstance(teams_payload.get("response"), list):
+            for row in teams_payload["response"]:
+                info = row.get("team") or {}
+                af_id = info.get("id")
+                matched = find_team_match(info.get("name"), teams_map, name_index)
+                if af_id and matched:
+                    af_team_map[str(matched["id"])] = af_id
 
-        for item in data["response"]:
-            team_info = item.get("team") or {}
-            player_info = item.get("player") or {}
-            t_name = team_info.get("name", "")
-            af_tid = team_info.get("id")
-            p_name = player_info.get("name", "")
-            reason = (player_info.get("reason") or "").lower()
-            p_type = (player_info.get("type") or "").lower()
-
-            matched = find_team_match(t_name, teams_map)
-            if not matched or not p_name:
-                continue
-
-            if af_tid:
-                matched["_af_id"] = af_tid
-                af_team_ids_to_check.add((matched["id"], af_tid))
-
-            is_ban = ("suspend" in reason) or ("ban" in reason) or ("card" in reason) or ("suspend" in p_type)
-            entry = {
-                "name": p_name,
-                "reason": player_info.get("reason") or player_info.get("type") or ("Suspension" if is_ban else "Injury"),
-                "impact": 0.08 if is_ban else 0.07
-            }
-
-            if is_ban:
-                if not any(x.get("name") == p_name for x in matched["suspensions"]):
-                    matched["suspensions"].append(entry)
-            else:
-                if not any(x.get("name") == p_name for x in matched["injuries"]):
-                    matched["injuries"].append(entry)
-
-    # 2. Also map remaining teams via API-Football teams endpoint for exact Last 5 across all competitions (including cups)
-    for lid in AF_LEAGUES:
-        tdata = af_get(f"/teams?league={lid}&season={season}")
-        if not tdata or not isinstance(tdata.get("response"), list):
-            continue
-        for row in tdata["response"]:
-            t_info = row.get("team") or {}
-            t_name = t_info.get("name", "")
-            af_tid = t_info.get("id")
-            matched = find_team_match(t_name, teams_map)
-            if matched and af_tid:
-                matched["_af_id"] = af_tid
-                af_team_ids_to_check.add((matched["id"], af_tid))
-
-    # 3. For teams that appear in upcoming displayed matches, fetch true last 5 across ALL competitions
-    displayed_team_ids = set()
-    for m in all_matches:
-        if m.get("homeId"):
-            displayed_team_ids.add(str(m["homeId"]))
-        if m.get("awayId"):
-            displayed_team_ids.add(str(m["awayId"]))
-
-    api_calls_used = 0
-    for tid, af_tid in sorted(af_team_ids_to_check):
-        if tid not in displayed_team_ids:
-            continue
-        if api_calls_used >= 65:
+        if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
             break
-        fdata = af_get(f"/fixtures?team={af_tid}&last=5")
-        api_calls_used += 1
-        if not fdata or not isinstance(fdata.get("response"), list):
+        injuries_payload = af_get(f"/injuries?league={league_id}&season={season}")
+        if injuries_payload and isinstance(injuries_payload.get("response"), list):
+            af_injury_leagues.add(league_id)
+            for row in injuries_payload["response"]:
+                team_info = row.get("team") or {}
+                player = row.get("player") or {}
+                matched = find_team_match(team_info.get("name"), teams_map, name_index)
+                player_name = player.get("name")
+                if not matched or not player_name:
+                    continue
+                reason = player.get("reason") or player.get("type") or "Unavailable"
+                is_suspension = any(word in reason.lower() for word in ("suspend", "ban", "card"))
+                bucket = "suspensions" if is_suspension else "injuries"
+                entry = {"name": player_name, "reason": reason, "impact": None}
+                if not any(x.get("name") == player_name for x in matched[bucket]):
+                    matched[bucket].append(entry)
+                matched["dataCoverage"]["injuries"] = True
+
+    # Fetch last-five form for teams in upcoming displayed fixtures, within remaining budget.
+    upcoming_team_ids = set()
+    for match in matches:
+        if match["status"] in ("SCHEDULED", "TIMED"):
+            upcoming_team_ids.update([match["homeId"], match["awayId"]])
+
+    for team_id in sorted(upcoming_team_ids):
+        if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
+            break
+        af_team_id = af_team_map.get(str(team_id))
+        if not af_team_id:
+            continue
+        payload = af_get(f"/fixtures?team={af_team_id}&last=5")
+        if not payload or not isinstance(payload.get("response"), list):
             continue
 
-        fixtures_sorted = sorted(
-            fdata["response"],
-            key=lambda x: parse_iso_dt(((x.get("fixture") or {}).get("date")) or "")
-        )
-        form_seq = []
-        for fx in fixtures_sorted:
-            status_short = (((fx.get("fixture") or {}).get("status") or {}).get("short")) or ""
-            if status_short not in ("FT", "AET", "PEN"):
+        completed = []
+        for fixture in payload["response"]:
+            fixture_info = fixture.get("fixture") or {}
+            status = ((fixture_info.get("status") or {}).get("short")) or ""
+            if status not in ("FT", "AET", "PEN"):
                 continue
-            teams_fx = fx.get("teams") or {}
-            goals_fx = fx.get("goals") or {}
-            h_fx = teams_fx.get("home") or {}
-            a_fx = teams_fx.get("away") or {}
-            hg = goals_fx.get("home")
-            ag = goals_fx.get("away")
+            sides = fixture.get("teams") or {}
+            goals = fixture.get("goals") or {}
+            home, away = sides.get("home") or {}, sides.get("away") or {}
+            hg, ag = goals.get("home"), goals.get("away")
             if hg is None or ag is None:
                 continue
+            is_home = str(home.get("id")) == str(af_team_id)
+            mine, theirs = (hg, ag) if is_home else (ag, hg)
+            result = "W" if mine > theirs else "L" if mine < theirs else "D"
+            completed.append((parse_iso_dt(fixture_info.get("date")), result, "Home" if is_home else "Away"))
 
-            is_home = (h_fx.get("id") == af_tid)
-            my_goals = hg if is_home else ag
-            opp_goals = ag if is_home else hg
-
-            if my_goals > opp_goals:
-                form_seq.append("W")
-            elif my_goals < opp_goals:
-                form_seq.append("L")
-            else:
-                form_seq.append("D")
-
-        if len(form_seq) >= 1 and tid in teams_map:
-            teams_map[tid]["last5"] = form_seq[-5:]
+        completed.sort(key=lambda x: x[0])
+        if completed:
+            team = teams_map[str(team_id)]
+            team["last5"] = [x[1] for x in completed[-5:]]
+            team["homeLast5"] = [x[1] for x in completed if x[2] == "Home"][-5:]
+            team["awayLast5"] = [x[1] for x in completed if x[2] == "Away"][-5:]
+            team["dataCoverage"]["recentResults"] = True
+            team["dataCoverage"]["homeAwayForm"] = True
 
 
 def main():
     now = datetime.now(timezone.utc)
-    past_from = (now - timedelta(days=75)).strftime("%Y-%m-%d")
-    future_to = (now + timedelta(days=30)).strftime("%Y-%m-%d")
-    today_str = now.strftime("%Y-%m-%d")
-
     teams_map = {}
-    all_matches = []
-    seen_match_ids = set()
-    team_schedule = {}
-    team_finished_results = {}
 
-    for code in DOMESTIC_LEAGUES:
-        standings_data = fd_get(f"/competitions/{code}/standings")
-        if standings_data and "standings" in standings_data:
-            comp_name = standings_data.get("competition", {}).get("name", code)
-            for st in standings_data["standings"]:
-                if st.get("type") == "TOTAL":
-                    for row in st.get("table", []):
-                        t = row.get("team", {})
-                        tid = str(t.get("id"))
-                        if not tid:
-                            continue
-                        gf = row.get("goalsFor", 0)
-                        ga = row.get("goalsAgainst", 0)
-                        played = max(1, row.get("playedGames", 1))
-                        teams_map[tid] = {
-                            "id": tid,
-                            "name": t.get("shortName") or t.get("name") or "Unknown",
-                            "leagueCode": code,
-                            "leagueName": comp_name,
-                            "leagueRank": row.get("position", 0),
-                            "leaguePoints": row.get("points", 0),
-                            "played": played,
-                            "gfAvg": round(gf / played, 2),
-                            "gaAvg": round(ga / played, 2),
-                            "last5": [],
-                            "nextMatch": None,
-                            "injuries": [],
-                            "suspensions": []
-                        }
+    if not FD_API_KEY:
+        print("WARNING: FOOTBALL_DATA_API_KEY is not configured.")
 
-    for code in ALL_COMPETITIONS:
-        matches_data = fd_get(f"/competitions/{code}/matches?dateFrom={past_from}&dateTo={future_to}")
-        if matches_data and "matches" in matches_data:
-            comp_name = matches_data.get("competition", {}).get("name", code)
-            is_cup = code in ("CL",)
-            for m in matches_data["matches"]:
-                mid = str(m.get("id"))
-                home = m.get("homeTeam", {})
-                away = m.get("awayTeam", {})
-                hid = str(home.get("id", ""))
-                aid = str(away.get("id", ""))
-                utc_date = m.get("utcDate", "")
-                dt_obj = parse_iso_dt(utc_date)
-                status = m.get("status", "SCHEDULED")
-                ft = m.get("score", {}).get("fullTime", {})
-                hg = ft.get("home")
-                ag = ft.get("away")
+    competitions = discover_competitions() if FD_API_KEY else [
+        {"code": code, "name": code, "type": "CUP" if code == "CL" else "LEAGUE"}
+        for code in PREFERRED_COMPETITIONS
+    ]
+    print("Competitions selected:", ", ".join(x["code"] for x in competitions))
 
-                for t_obj_raw, tid_str in [(home, hid), (away, aid)]:
-                    if tid_str and tid_str not in teams_map:
-                        teams_map[tid_str] = {
-                            "id": tid_str,
-                            "name": t_obj_raw.get("shortName") or t_obj_raw.get("name") or "Team",
-                            "leagueCode": code,
-                            "leagueName": comp_name,
-                            "leagueRank": "-",
-                            "leaguePoints": "-",
-                            "played": 1,
-                            "gfAvg": 1.45,
-                            "gaAvg": 1.25,
-                            "last5": [],
-                            "nextMatch": None,
-                            "injuries": [],
-                            "suspensions": []
-                        }
+    if FD_API_KEY:
+        collect_standings(competitions, teams_map)
+    matches, history_from, future_to = collect_matches(competitions, teams_map, now)
 
-                item = {
-                    "id": mid,
-                    "utcDate": utc_date,
-                    "status": status,
-                    "competition": comp_name,
-                    "competitionCode": code,
-                    "type": "Cup" if is_cup else "League",
-                    "homeId": hid,
-                    "home": home.get("shortName") or home.get("name") or "Home",
-                    "awayId": aid,
-                    "away": away.get("shortName") or away.get("name") or "Away",
-                    "score": ft
-                }
-                if mid not in seen_match_ids:
-                    seen_match_ids.add(mid)
-                    all_matches.append(item)
-
-                if status == "FINISHED" and hg is not None and ag is not None:
-                    if hg > ag:
-                        h_res, a_res = "W", "L"
-                    elif hg < ag:
-                        h_res, a_res = "L", "W"
-                    else:
-                        h_res, a_res = "D", "D"
-                    if hid:
-                        team_finished_results.setdefault(hid, {})[mid] = (dt_obj, h_res)
-                    if aid:
-                        team_finished_results.setdefault(aid, {})[mid] = (dt_obj, a_res)
-
-                if status in ("SCHEDULED", "TIMED") and utc_date[:10] >= today_str:
-                    team_schedule.setdefault(hid, []).append((dt_obj, utc_date, item["id"], item["away"], item["competition"], "Home"))
-                    team_schedule.setdefault(aid, []).append((dt_obj, utc_date, item["id"], item["home"], item["competition"], "Away"))
-
-    for tid, t_obj in teams_map.items():
-        res_dict = team_finished_results.get(tid, {})
-        res_list = sorted(res_dict.values(), key=lambda x: x[0])
-        t_obj["last5"] = [r[1] for r in res_list[-5:]]
-
-    for tid, sched_list in team_schedule.items():
-        sched_list.sort(key=lambda x: x[0])
-        if tid in teams_map and len(sched_list) >= 1:
-            nxt = sched_list[0]
-            teams_map[tid]["nextMatch"] = {
-                "date": nxt[1][:10],
-                "opponent": nxt[3],
-                "comp": nxt[4],
-                "venue": nxt[5]
-            }
-
+    # Keep recent completed games for context, plus all upcoming games in the requested window.
     display_from = (now - timedelta(days=3)).strftime("%Y-%m-%d")
-    display_matches = [m for m in all_matches if (m.get("utcDate") or "")[:10] >= display_from]
-    display_matches.sort(key=lambda x: parse_iso_dt(x.get("utcDate", "")))
+    display_matches = [
+        match for match in matches
+        if (match.get("utcDate") or "")[:10] >= display_from
+    ]
+    display_matches.sort(key=lambda x: parse_iso_dt(x.get("utcDate")))
 
     enrich_with_api_football(teams_map, display_matches, now)
 
-    for t_obj in teams_map.values():
-        t_obj.pop("_af_id", None)
+    # Ensure no internal provider identifiers leak into the public JSON.
+    for team in teams_map.values():
+        team.pop("_af_id", None)
 
-    output = {
-        "updatedAt": now.isoformat(),
-        "dateRange": {"from": display_from, "to": future_to},
-        "teams": teams_map,
-        "matches": display_matches
+    coverage = {
+        "competitionsDiscovered": len(competitions),
+        "competitions": [x["code"] for x in competitions],
+        "teams": len(teams_map),
+        "matchesInDisplayWindow": len(display_matches),
+        "teamsWithStandings": sum(1 for t in teams_map.values() if t["dataCoverage"]["standings"]),
+        "teamsWithRecentResults": sum(1 for t in teams_map.values() if t["dataCoverage"]["recentResults"]),
+        "teamsWithHomeAwayForm": sum(1 for t in teams_map.values() if t["dataCoverage"]["homeAwayForm"]),
+        "teamsWithInjuryData": sum(1 for t in teams_map.values() if t["dataCoverage"]["injuries"]),
     }
 
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
+    output = {
+        "schemaVersion": 2,
+        "updatedAt": now.isoformat(),
+        "dateRange": {"historyFrom": history_from, "from": display_from, "to": future_to},
+        "sources": {
+            "footballData": {
+                "enabled": bool(FD_API_KEY),
+                "requests": REQUEST_STATS["footballData"],
+            },
+            "apiFootball": {
+                "enabled": bool(AF_API_KEY),
+                "requests": REQUEST_STATS["apiFootball"],
+                "configuredLeagueIds": AF_LEAGUES,
+                "requestBudgetPerRun": AF_MAX_REQUESTS,
+            },
+        },
+        "coverage": coverage,
+        "sourceErrors": SOURCE_ERRORS[:20],
+        "teams": teams_map,
+        "matches": display_matches,
+    }
 
-    print(f"Saved {len(display_matches)} matches and {len(teams_map)} teams to data.json")
+    with open("data.json", "w", encoding="utf-8") as output_file:
+        json.dump(output, output_file, ensure_ascii=False, indent=2)
+
+    print(
+        f"Saved {len(display_matches)} matches, {len(teams_map)} teams; "
+        f"FD requests={REQUEST_STATS['footballData']['calls']}, "
+        f"AF requests={REQUEST_STATS['apiFootball']['calls']}"
+    )
 
 
 if __name__ == "__main__":

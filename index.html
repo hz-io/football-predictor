@@ -1,786 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="my">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Football Match Intelligence & Predictor</title>
-  <style>
-    :root {
-      --bg: #080c10;
-      --panel: #101720;
-      --panel-2: #16202c;
-      --border: #233244;
-      --text: #e8eef5;
-      --muted: #8a99ad;
-      --accent: #00e676;
-      --accent-soft: rgba(0, 230, 118, 0.14);
-      --warn: #ffb020;
-      --warn-soft: rgba(255, 176, 32, 0.15);
-      --danger: #ff5252;
-      --danger-soft: rgba(255, 82, 82, 0.15);
-      --info: #40c4ff;
-      --info-soft: rgba(64, 196, 255, 0.14);
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.45;
-    }
-
-    header {
-      background: var(--panel);
-      border-bottom: 1px solid var(--border);
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand h1 {
-      margin: 0;
-      font-size: 1.2rem;
-      color: var(--accent);
-      letter-spacing: 0.2px;
-    }
-
-    .brand p {
-      margin: 2px 0 0;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-
-    select, input[type="text"] {
-      background: var(--panel-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 10px;
-      font-size: 0.86rem;
-      outline: none;
-    }
-
-    select:focus, input[type="text"]:focus {
-      border-color: var(--accent);
-    }
-
-    .main-grid {
-      max-width: 1440px;
-      margin: 0 auto;
-      padding: 16px;
-      display: grid;
-      grid-template-columns: 420px 1fr;
-      gap: 16px;
-      align-items: start;
-    }
-
-    @media (max-width: 1024px) {
-      .main-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .card-header {
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--border);
-      background: var(--panel-2);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .card-header h2 {
-      margin: 0;
-      font-size: 0.98rem;
-    }
-
-    .badge {
-      font-size: 0.74rem;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-weight: 600;
-      border: 1px solid transparent;
-      white-space: nowrap;
-    }
-
-    .badge-league {
-      background: var(--info-soft);
-      color: var(--info);
-      border-color: rgba(64, 196, 255, 0.3);
-    }
-
-    .badge-cup {
-      background: var(--warn-soft);
-      color: var(--warn);
-      border-color: rgba(255, 176, 32, 0.3);
-    }
-
-    .match-list {
-      max-height: 76vh;
-      overflow-y: auto;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .match-item {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
-      cursor: pointer;
-      transition: border-color 0.15s, background 0.15s;
-    }
-
-    .match-item:hover {
-      border-color: #3b526e;
-    }
-
-    .match-item.active {
-      border-color: var(--accent);
-      background: rgba(0, 230, 118, 0.06);
-    }
-
-    .match-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.76rem;
-      color: var(--muted);
-      margin-bottom: 6px;
-      gap: 6px;
-    }
-
-    .match-teams {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-weight: 600;
-      font-size: 0.94rem;
-      gap: 8px;
-    }
-
-    .match-vs {
-      color: var(--muted);
-      font-size: 0.78rem;
-      font-weight: 500;
-    }
-
-    .match-foot {
-      display: flex;
-      justify-content: space-between;
-      margin-top: 6px;
-      font-size: 0.76rem;
-      color: var(--accent);
-    }
-
-    .detail-body {
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .hero-match {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-    }
-
-    .hero-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    .hero-teams {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      align-items: center;
-      gap: 12px;
-      text-align: center;
-    }
-
-    .team-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    .team-sub {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
-    .score-pill {
-      background: var(--accent-soft);
-      border: 1px solid rgba(0, 230, 118, 0.35);
-      color: var(--accent);
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 1rem;
-    }
-
-    .prob-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .prob-card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px;
-      text-align: center;
-    }
-
-    .prob-card.top-pick {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .prob-label {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .prob-num {
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-top: 2px;
-    }
-
-    .reason-box {
-      margin-top: 12px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      background: var(--panel);
-      border-left: 3px solid var(--accent);
-      font-size: 0.88rem;
-    }
-
-    .two-col {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    @media (max-width: 760px) {
-      .two-col {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .sub-card {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px;
-    }
-
-    .sub-card h3 {
-      margin: 0 0 10px;
-      font-size: 0.92rem;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-    }
-
-    .stat-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 5px 0;
-      border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
-      font-size: 0.85rem;
-    }
-
-    .stat-row:last-child {
-      border-bottom: none;
-    }
-
-    .muted { color: var(--muted); }
-
-    .form-pills {
-      display: inline-flex;
-      gap: 4px;
-    }
-
-    .f-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 5px;
-      font-size: 0.72rem;
-      font-weight: 700;
-    }
-
-    .f-W { background: var(--accent-soft); color: var(--accent); }
-    .f-D { background: var(--warn-soft); color: var(--warn); }
-    .f-L { background: var(--danger-soft); color: var(--danger); }
-
-    .tag-inj {
-      display: inline-block;
-      margin: 2px 4px 2px 0;
-      padding: 2px 7px;
-      border-radius: 6px;
-      font-size: 0.76rem;
-      background: var(--danger-soft);
-      color: var(--danger);
-    }
-
-    .tag-sus {
-      display: inline-block;
-      margin: 2px 4px 2px 0;
-      padding: 2px 7px;
-      border-radius: 6px;
-      font-size: 0.76rem;
-      background: var(--warn-soft);
-      color: var(--warn);
-    }
-
-    .tag-none {
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08110f">
+<title>Touchline — Football Intelligence</title>
+<style>
+:root{color-scheme:dark;--bg:#07100e;--surface:#0d1916;--surface2:#12221d;--surface3:#172b24;--line:#213a30;--text:#eef7f1;--muted:#91a79b;--green:#a7f36b;--green2:#5bd68a;--amber:#f5c76b;--red:#ff8585;--blue:#83c9ff;--radius:18px;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#193d2d 0,transparent 36%),var(--bg);color:var(--text);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1560px;margin:auto;padding:22px 26px 48px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--green),#4ebc85);display:grid;place-items:center;color:#092014;font-size:21px;font-weight:900;box-shadow:0 8px 24px #7be5a32b}.brand-name{font-size:19px;font-weight:800;letter-spacing:-.5px}.brand-sub{color:var(--muted);font-size:11px;letter-spacing:1.6px;text-transform:uppercase}.top-actions{display:flex;align-items:center;gap:10px}.sync-pill,.icon-btn,.nav-link,.filter,.search{border:1px solid var(--line);background:#0c1814;color:var(--text);border-radius:12px}.sync-pill{padding:9px 13px;color:var(--muted);font-size:12px}.sync-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green2);margin-right:7px;box-shadow:0 0 12px var(--green2)}.icon-btn{padding:9px 12px}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:22px}.sidebar{align-self:start;position:sticky;top:16px}.side-card,.panel,.hero{background:linear-gradient(145deg,#102019,#0b1713);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.side-card{padding:17px;margin-bottom:14px}.side-title{font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;margin:0 0 13px}.nav-list{display:grid;gap:5px}.nav-link{border:0;text-align:left;padding:10px 11px;background:transparent;color:var(--muted);display:flex;gap:10px;align-items:center}.nav-link.active,.nav-link:hover{background:#1a3327;color:var(--green)}.nav-icon{width:20px;text-align:center;font-size:16px}.league-list{display:grid;gap:4px}.league-option{border:0;background:transparent;color:var(--muted);text-align:left;padding:8px 9px;border-radius:9px;display:flex;justify-content:space-between}.league-option:hover,.league-option.active{background:#1a3327;color:var(--text)}.count{font-size:11px;color:var(--muted)}.content{min-width:0}.welcome{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:2px 0 20px}.eyebrow{color:var(--green);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.welcome h1{font-size:clamp(26px,3vw,38px);line-height:1.12;margin:6px 0 7px;letter-spacing:-1.2px}.welcome p{margin:0;color:var(--muted)}.date-chip{border:1px solid var(--line);background:#102019;padding:10px 13px;border-radius:12px;color:var(--muted);white-space:nowrap}.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}.metric{padding:16px 17px;background:linear-gradient(145deg,#13271e,#0e1a15);border:1px solid var(--line);border-radius:16px}.metric-label{color:var(--muted);font-size:12px}.metric-value{font-size:27px;font-weight:800;letter-spacing:-1px;margin:5px 0 1px}.metric-note{font-size:11px;color:var(--green2)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:19px 0 14px}.search{flex:1;min-width:190px;padding:11px 13px;outline:none}.filter{padding:10px 12px;outline:none}.search:focus,.filter:focus{border-color:var(--green2)}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 11px}.section-head h2{font-size:17px;margin:0;letter-spacing:-.3px}.muted{color:var(--muted)}.small{font-size:11px}.match-layout{display:grid;grid-template-columns:minmax(290px,.82fr) minmax(0,1.35fr);gap:14px;align-items:start}.panel{overflow:hidden}.panel-head{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.panel-head h3{font-size:13px;margin:0}.pill{font-size:10px;border-radius:999px;padding:4px 8px;background:#1b3328;color:var(--green);border:1px solid #31543d}.match-list{padding:9px;display:grid;gap:7px;max-height:690px;overflow:auto}.match-card{width:100%;text-align:left;border:1px solid transparent;background:#101f19;border-radius:13px;padding:12px;color:var(--text);transition:.18s}.match-card:hover{border-color:#46634f;transform:translateY(-1px)}.match-card.active{background:linear-gradient(110deg,#1b3829,#13271e);border-color:#73c77e}.match-meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:10px;margin-bottom:9px}.match-teams{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;font-size:13px;font-weight:700}.match-teams span:last-child{text-align:right}.vs{color:#688276;font-size:10px;font-weight:600}.match-bottom{display:flex;justify-content:space-between;gap:8px;margin-top:9px;padding-top:8px;border-top:1px solid #ffffff0c;color:var(--muted);font-size:10px}.match-bottom strong{color:var(--green)}.empty{padding:28px 16px;text-align:center;color:var(--muted)}.detail{padding:17px}.match-hero{border-radius:16px;background:radial-gradient(ellipse at 50% 0,#244631 0,transparent 65%),#12231b;border:1px solid #31513c;padding:19px;margin-bottom:14px}.match-hero-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:11px}.teams-hero{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center;padding:22px 0 18px}.team-mark{width:48px;height:48px;border-radius:16px;background:#1c3929;border:1px solid #456d4e;display:grid;place-items:center;margin:0 auto 9px;color:var(--green);font-size:18px;font-weight:900}.team-name{font-size:clamp(14px,1.6vw,19px);font-weight:800}.team-caption{font-size:10px;color:var(--muted);margin-top:3px}.versus{font-size:11px;color:#789083;font-weight:800;letter-spacing:2px}.pred-score{font-size:24px;font-weight:900;color:var(--green);margin-top:5px}.pred-caption{font-size:10px;color:var(--muted)}.probabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.prob{background:#0d1a14;border:1px solid #294334;border-radius:12px;text-align:center;padding:11px 6px}.prob.best{border-color:var(--green2);background:#193323}.prob-label{font-size:10px;color:var(--muted)}.prob-value{font-size:20px;font-weight:850;color:var(--green);margin-top:3px}.data-note{border-left:3px solid var(--amber);background:#30271855;padding:10px 12px;border-radius:7px;color:#dfc994;font-size:11px;margin-top:12px}.tabbar{display:flex;gap:5px;overflow:auto;border-bottom:1px solid var(--line);margin:0 -17px 14px;padding:0 17px}.tab{border:0;background:transparent;color:var(--muted);padding:10px 12px;border-bottom:2px solid transparent;white-space:nowrap;font-size:12px}.tab.active{color:var(--green);border-color:var(--green)}.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.subpanel{background:#102019;border:1px solid var(--line);border-radius:13px;padding:13px}.subpanel h4{margin:0 0 11px;font-size:12px}.form-line{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #ffffff0b;font-size:11px}.form-line:last-child{border:0}.form-pills{display:flex;gap:4px}.form-pill{width:21px;height:21px;border-radius:6px;display:grid;place-items:center;font-size:10px;font-weight:800}.form-W{background:#1d4a31;color:#a7f36b}.form-D{background:#493b20;color:#f5c76b}.form-L{background:#4a2829;color:#ff9696}.status{font-size:10px;border-radius:999px;padding:4px 8px;background:#26352c;color:var(--muted)}.status.ok{color:var(--green);background:#1b3828}.status.missing{color:var(--amber);background:#3a301d}.coverage-list{display:grid;gap:9px}.coverage-row{display:flex;justify-content:space-between;gap:12px;font-size:11px}.coverage-bar{height:5px;border-radius:8px;background:#26372e;overflow:hidden;margin-top:5px}.coverage-bar span{display:block;height:100%;background:linear-gradient(90deg,#5ebc79,#b4ed79)}.footer{margin-top:22px;text-align:center;color:#657b6e;font-size:10px}.notice{padding:12px 14px;background:#17271f;border:1px solid #314b39;border-radius:12px;color:#b8cbbb;font-size:11px;margin-top:13px}
+@media(max-width:1050px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.side-card{margin:0}.match-layout{grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr)}}
+@media(max-width:760px){.shell{padding:15px 12px 35px}.topbar{align-items:flex-start}.sync-pill{display:none}.sidebar{grid-template-columns:1fr}.side-card:first-child{display:none}.stats-grid{grid-template-columns:repeat(2,1fr)}.match-layout{grid-template-columns:1fr}.match-list{max-height:360px}.welcome{align-items:flex-start;flex-direction:column}.date-chip{display:none}.detail-grid{grid-template-columns:1fr}.teams-hero{padding:16px 0}.team-mark{width:40px;height:40px}.team-name{font-size:14px}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <h1>Football Match Intelligence & Predictor</h1>
-      <p id="statusBar">data.json မှ Real Data ဆွဲယူနေပါသည်...</p>
+<div class="shell">
+<header class="topbar">
+  <div class="brand"><div class="logo">T</div><div><div class="brand-name">TOUCHLINE <span style="color:var(--green);font-size:11px">AI</span></div><div class="brand-sub">Football intelligence platform</div></div></div>
+  <div class="top-actions"><div class="sync-pill"><span class="sync-dot"></span><span id="syncText">Connecting to match data</span></div><button class="icon-btn" id="refreshBtn" type="button" aria-label="Refresh data">↻ Refresh</button></div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <div class="side-card"><p class="side-title">Workspace</p><div class="nav-list"><button class="nav-link active" data-scroll="fixtures"><span class="nav-icon">▦</span> Match Centre</button><button class="nav-link" data-scroll="analysis"><span class="nav-icon">◈</span> Match Analysis</button><button class="nav-link" data-scroll="dataHealth"><span class="nav-icon">⌁</span> Data Coverage</button></div></div>
+  <div class="side-card"><p class="side-title">Competitions</p><div id="leagueList" class="league-list"><div class="muted small">Loading competitions…</div></div></div>
+</aside>
+<main class="content">
+  <section class="welcome"><div><div class="eyebrow">Season 2026 / 27 · Match intelligence</div><h1>Read the game.<br><span style="color:var(--green)">See what’s next.</span></h1><p>Fixtures, team form and data-led match insights in one place.</p></div><div class="date-chip" id="todayLabel">Matchday</div></section>
+  <section class="stats-grid">
+    <div class="metric"><div class="metric-label">Upcoming fixtures</div><div class="metric-value" id="metricMatches">—</div><div class="metric-note">In current data window</div></div>
+    <div class="metric"><div class="metric-label">Competitions</div><div class="metric-value" id="metricLeagues">—</div><div class="metric-note">Discovered from sources</div></div>
+    <div class="metric"><div class="metric-label">Teams indexed</div><div class="metric-value" id="metricTeams">—</div><div class="metric-note">Team records in data</div></div>
+    <div class="metric"><div class="metric-label">Injury checks</div><div class="metric-value" id="metricInjuries">—</div><div class="metric-note" id="injuryNote">Coverage status</div></div>
+  </section>
+  <section id="fixtures">
+    <div class="section-head"><div><div class="eyebrow">Matchday schedule</div><h2>Fixtures & analysis</h2></div><span class="muted small" id="fixtureSub">Select a fixture to inspect its data</span></div>
+    <div class="toolbar"><input class="search" id="searchInput" type="search" placeholder="Search team or competition…" autocomplete="off"><select class="filter" id="dateFilter"><option value="upcoming">Upcoming</option><option value="all">All fixtures</option><option value="finished">Finished</option></select><select class="filter" id="typeFilter"><option value="ALL">All types</option><option value="League">League</option><option value="Cup">Cup</option></select></div>
+    <div class="match-layout">
+      <section class="panel"><div class="panel-head"><h3>Match schedule</h3><span class="pill" id="matchCount">0 matches</span></div><div class="match-list" id="matchList"><div class="empty">Loading fixtures…</div></div></section>
+      <section class="panel" id="analysis"><div class="panel-head"><h3>Selected match</h3><span class="pill" id="selectedComp">Awaiting data</span></div><div class="detail" id="detailPanel"><div class="empty">Match details will appear here.</div></div></section>
     </div>
-    <div class="controls">
-      <select id="compFilter" onchange="renderMatchList()">
-        <option value="ALL">ပြိုင်ပွဲအားလုံး (League + Cup)</option>
-        <option value="League">League ပွဲများသာ</option>
-        <option value="Cup">Cup / ဖလားပွဲများသာ</option>
-      </select>
-      <input id="searchInput" type="text" placeholder="အသင်း (သို့) ပြိုင်ပွဲ ရှာရန်..." oninput="renderMatchList()" />
-    </div>
-  </header>
-
-  <div class="main-grid">
-    <div class="card">
-      <div class="card-header">
-        <h2>၁ လစာ ပွဲစဉ်များ (1-Month Fixtures)</h2>
-        <span id="matchCountBadge" class="badge badge-league">0 Matches</span>
-      </div>
-      <div id="matchList" class="match-list"></div>
-    </div>
-
-    <div class="card">
-      <div class="card-header">
-        <h2>Match Analysis & Prediction</h2>
-        <span id="selectedCompBadge" class="badge badge-league">-</span>
-      </div>
-      <div id="detailPanel" class="detail-body"></div>
-    </div>
-  </div>
-
-  <script>
-    let TEAMS_BY_ID = {};
-    let TEAMS_BY_NAME = {};
-    let FIXTURES = [];
-    let selectedMatchId = null;
-
-    function summarizeForm(arr) {
-      let w = 0, d = 0, l = 0;
-      (arr || []).forEach(x => {
-        if (x === "W") w++;
-        else if (x === "D") d++;
-        else if (x === "L") l++;
-      });
-      const pts = w * 3 + d;
-      return { w, d, l, pts };
-    }
-
-    function factorial(n) {
-      let r = 1;
-      for (let i = 2; i <= n; i++) r *= i;
-      return r;
-    }
-
-    function poisson(lambda, k) {
-      return (Math.pow(lambda, k) * Math.exp(-lambda)) / factorial(k);
-    }
-
-    function getTeamData(id, name, compName) {
-      if (id && TEAMS_BY_ID[String(id)]) return TEAMS_BY_ID[String(id)];
-      if (name && TEAMS_BY_NAME[name]) return TEAMS_BY_NAME[name];
-      return {
-        name: name || "Team",
-        leagueName: compName || "Competition",
-        leagueRank: "-",
-        leaguePoints: "-",
-        gfAvg: 1.45,
-        gaAvg: 1.25,
-        last5: [],
-        nextMatch: null,
-        injuries: [],
-        suspensions: []
-      };
-    }
-
-    function predictFixture(match) {
-      const h = getTeamData(match.homeId, match.home, match.competition);
-      const a = getTeamData(match.awayId, match.away, match.competition);
-      const hForm = summarizeForm(h.last5);
-      const aForm = summarizeForm(a.last5);
-
-      const hInj = h.injuries || [];
-      const hSus = h.suspensions || [];
-      const aInj = a.injuries || [];
-      const aSus = a.suspensions || [];
-
-      const hUnavail = [...hInj, ...hSus].reduce((s, p) => s + (p.impact || 0.06), 0);
-      const aUnavail = [...aInj, ...aSus].reduce((s, p) => s + (p.impact || 0.06), 0);
-
-      const hRankNum = typeof h.leagueRank === "number" && h.leagueRank > 0 ? h.leagueRank : 10;
-      const aRankNum = typeof a.leagueRank === "number" && a.leagueRank > 0 ? a.leagueRank : 10;
-      const rankDiff = Math.max(-0.25, Math.min(0.25, (aRankNum - hRankNum) * 0.015));
-
-      const hMaxPts = Math.max(1, (hForm.w + hForm.d + hForm.l) * 3);
-      const aMaxPts = Math.max(1, (aForm.w + aForm.d + aForm.l) * 3);
-      const hFormRatio = hForm.pts / hMaxPts;
-      const aFormRatio = aForm.pts / aMaxPts;
-      const formDiff = (hFormRatio - aFormRatio) * 0.16;
-
-      const hAttackMod = Math.max(0.65, 1 + formDiff + rankDiff - hUnavail * 0.7);
-      const hDefMod = Math.max(0.70, 1 + hUnavail * 0.5);
-
-      const aAttackMod = Math.max(0.65, 1 - formDiff - rankDiff - aUnavail * 0.7);
-      const aDefMod = Math.max(0.70, 1 + aUnavail * 0.5);
-
-      const homeAdv = match.type === "Cup" ? 1.06 : 1.12;
-      const avg = 1.45;
-      const hGf = h.gfAvg || avg;
-      const hGa = h.gaAvg || avg;
-      const aGf = a.gfAvg || avg;
-      const aGa = a.gaAvg || avg;
-
-      const lambdaH = Math.max(0.2, (hGf / avg) * (aGa / avg) * avg * homeAdv * hAttackMod * aDefMod);
-      const lambdaA = Math.max(0.2, (aGf / avg) * (hGa / avg) * avg * aAttackMod * hDefMod);
-
-      let pHome = 0, pDraw = 0, pAway = 0;
-      let bestScore = { hg: 1, ag: 1, p: -1 };
-
-      for (let hg = 0; hg <= 6; hg++) {
-        for (let ag = 0; ag <= 6; ag++) {
-          const prob = poisson(lambdaH, hg) * poisson(lambdaA, ag);
-          if (hg > ag) pHome += prob;
-          else if (hg === ag) pDraw += prob;
-          else pAway += prob;
-
-          if (prob > bestScore.p) {
-            bestScore = { hg, ag, p: prob };
-          }
-        }
-      }
-
-      const sum = pHome + pDraw + pAway || 1;
-      const homePct = (pHome / sum) * 100;
-      const drawPct = (pDraw / sum) * 100;
-      const awayPct = (pAway / sum) * 100;
-
-      let verdict = "";
-      if (homePct >= awayPct && homePct >= drawPct) {
-        verdict = `${match.home} နိုင်ခြေ အများဆုံး (${homePct.toFixed(1)}%)`;
-      } else if (awayPct >= homePct && awayPct >= drawPct) {
-        verdict = `${match.away} နိုင်ခြေ အများဆုံး (${awayPct.toFixed(1)}%)`;
-      } else {
-        verdict = `သရေ (Draw) ဖြစ်နိုင်ခြေ အများဆုံး (${drawPct.toFixed(1)}%)`;
-      }
-
-      const notes = [];
-      const totalFormGames = hForm.w + hForm.d + hForm.l;
-      const totalAwayFormGames = aForm.w + aForm.d + aForm.l;
-
-      if (totalFormGames > 0 || totalAwayFormGames > 0) {
-        notes.push(`Last 5 (All Comps): ${match.home} (${hForm.w}W ${hForm.d}D ${hForm.l}L) vs ${match.away} (${aForm.w}W ${aForm.d}D ${aForm.l}L)`);
-      } else {
-        notes.push(`Last 5 Form Data မရရှိသေးပါ — Avg GF/GA (${h.gfAvg}/${h.gaAvg} vs ${a.gfAvg}/${a.gaAvg}) ဖြင့် တွက်ချက်ထားသည်။`);
-      }
-
-      notes.push(`Rank / Points: ${match.home} (#${h.leagueRank}, ${h.leaguePoints} pts) vs ${match.away} (#${a.leagueRank}, ${a.leaguePoints} pts)`);
-
-      if (hInj.length || hSus.length) {
-        notes.push(`${match.home} မပါနိုင်သူ: ${[...hInj.map(x => (x.name || x) + " [Injury]"), ...hSus.map(x => (x.name || x) + " [Ban]")].join(", ")}`);
-      }
-      if (aInj.length || aSus.length) {
-        notes.push(`${match.away} မပါနိုင်သူ: ${[...aInj.map(x => (x.name || x) + " [Injury]"), ...aSus.map(x => (x.name || x) + " [Ban]")].join(", ")}`);
-      }
-      const hNextText = h.nextMatch ? `${h.nextMatch.opponent} (${h.nextMatch.comp}, ${h.nextMatch.date})` : "Upcoming match မရှိသေးပါ";
-      const aNextText = a.nextMatch ? `${a.nextMatch.opponent} (${a.nextMatch.comp}, ${a.nextMatch.date})` : "Upcoming match မရှိသေးပါ";
-      notes.push(`နောက်ပွဲ: ${match.home} → ${hNextText} | ${match.away} → ${aNextText}`);
-
-      return {
-        homePct: homePct.toFixed(1),
-        drawPct: drawPct.toFixed(1),
-        awayPct: awayPct.toFixed(1),
-        lambdaH: lambdaH.toFixed(2),
-        lambdaA: lambdaA.toFixed(2),
-        bestScore,
-        verdict,
-        notes,
-        hForm,
-        aForm,
-        h,
-        a
-      };
-    }
-
-    function formatDateTime(utcStr) {
-      if (!utcStr) return "-";
-      const d = new Date(utcStr);
-      if (isNaN(d.getTime())) return utcStr.slice(0, 10);
-      return d.toLocaleString("en-GB", { month: "short", day: "2-digit", hour: "2-digit", minute: "2-digit" });
-    }
-
-    function getFilteredFixtures() {
-      const typeVal = document.getElementById("compFilter").value;
-      const q = document.getElementById("searchInput").value.trim().toLowerCase();
-      return FIXTURES.filter(m => {
-        const typeOk = typeVal === "ALL" || m.type === typeVal;
-        const textOk = !q ||
-          (m.home || "").toLowerCase().includes(q) ||
-          (m.away || "").toLowerCase().includes(q) ||
-          (m.competition || "").toLowerCase().includes(q);
-        return typeOk && textOk;
-      });
-    }
-
-    function renderMatchList() {
-      const listEl = document.getElementById("matchList");
-      const filtered = getFilteredFixtures();
-      document.getElementById("matchCountBadge").textContent = `${filtered.length} Matches`;
-
-      if (!filtered.length) {
-        listEl.innerHTML = `<div class="muted" style="padding:14px;">ရှာဖွေမှုနှင့် ကိုက်ညီသော ပွဲစဉ် မရှိပါ။</div>`;
-        document.getElementById("detailPanel").innerHTML = `<div class="muted">ပြသရန် ပွဲစဉ် မရှိပါ။</div>`;
-        return;
-      }
-
-      if (!filtered.some(m => m.id === selectedMatchId)) {
-        selectedMatchId = filtered[0].id;
-      }
-
-      listEl.innerHTML = filtered.map(m => {
-        const pred = predictFixture(m);
-        const activeClass = m.id === selectedMatchId ? "active" : "";
-        const badgeClass = m.type === "Cup" ? "badge-cup" : "badge-league";
-        return `
-          <div class="match-item ${activeClass}" onclick="selectMatch('${m.id}')">
-            <div class="match-meta">
-              <span>${formatDateTime(m.utcDate)}</span>
-              <span class="badge ${badgeClass}">${m.competition}</span>
-            </div>
-            <div class="match-teams">
-              <span>${m.home}</span>
-              <span class="match-vs">vs</span>
-              <span>${m.away}</span>
-            </div>
-            <div class="match-foot">
-              <span>Est: ${pred.bestScore.hg} - ${pred.bestScore.ag}</span>
-              <span>${m.home} ${pred.homePct}% | D ${pred.drawPct}% | ${m.away} ${pred.awayPct}%</span>
-            </div>
-          </div>
-        `;
-      }).join("");
-
-      renderDetail();
-    }
-
-    function selectMatch(id) {
-      selectedMatchId = id;
-      renderMatchList();
-    }
-
-    function renderFormPills(arr) {
-      if (!arr || !arr.length) return `<span class="muted">Form data မရှိသေးပါ</span>`;
-      return `<span class="form-pills">${arr.map(x => `<span class="f-pill f-${x}">${x}</span>`).join("")}</span>`;
-    }
-
-    function renderUnavailable(teamObj) {
-      const inj = (teamObj.injuries || []).map(p => `<span class="tag-inj">Injury: ${p.name || p}</span>`).join("");
-      const sus = (teamObj.suspensions || []).map(p => `<span class="tag-sus">Ban: ${p.name || p}</span>`).join("");
-      if (!inj && !sus) return `<span class="tag-none">ဒဏ်ရာ / ပွဲပယ် မရှိပါ (သို့မဟုတ် API တွင် မပါဝင်ပါ)</span>`;
-      return inj + sus;
-    }
-
-    function renderDetail() {
-      const match = FIXTURES.find(m => m.id === selectedMatchId);
-      if (!match) return;
-
-      const pred = predictFixture(match);
-      const h = pred.h;
-      const a = pred.a;
-
-      const badge = document.getElementById("selectedCompBadge");
-      badge.textContent = `${match.competition} (${match.type})`;
-      badge.className = `badge ${match.type === "Cup" ? "badge-cup" : "badge-league"}`;
-
-      const hTop = parseFloat(pred.homePct) >= parseFloat(pred.awayPct) && parseFloat(pred.homePct) >= parseFloat(pred.drawPct);
-      const dTop = !hTop && parseFloat(pred.drawPct) >= parseFloat(pred.awayPct) && parseFloat(pred.drawPct) >= parseFloat(pred.homePct);
-      const aTop = !hTop && !dTop;
-
-      const hNext = h.nextMatch ? `<strong>${h.nextMatch.date}</strong> vs ${h.nextMatch.opponent} (${h.nextMatch.comp}, ${h.nextMatch.venue})` : `<span class="muted">Upcoming match မရှိသေးပါ</span>`;
-      const aNext = a.nextMatch ? `<strong>${a.nextMatch.date}</strong> vs ${a.nextMatch.opponent} (${a.nextMatch.comp}, ${a.nextMatch.venue})` : `<span class="muted">Upcoming match မရှိသေးပါ</span>`;
-
-      document.getElementById("detailPanel").innerHTML = `
-        <div class="hero-match">
-          <div class="hero-top">
-            <span class="muted">${formatDateTime(match.utcDate)} • ${match.competition} • ${match.status || "SCHEDULED"}</span>
-            <span class="badge ${match.type === "Cup" ? "badge-cup" : "badge-league"}">${match.type} Match</span>
-          </div>
-          <div class="hero-teams">
-            <div>
-              <div class="team-title">${match.home}</div>
-              <div class="team-sub">Home • Rank #${h.leagueRank} (${h.leaguePoints} pts)</div>
-            </div>
-            <div class="score-pill">
-              ခန့်မှန်းဂိုး: ${pred.bestScore.hg} - ${pred.bestScore.ag}
-              <div style="font-size:0.72rem; font-weight:500; color:var(--muted);">xG: ${pred.lambdaH} - ${pred.lambdaA}</div>
-            </div>
-            <div>
-              <div class="team-title">${match.away}</div>
-              <div class="team-sub">Away • Rank #${a.leagueRank} (${a.leaguePoints} pts)</div>
-            </div>
-          </div>
-
-          <div class="prob-grid">
-            <div class="prob-card ${hTop ? "top-pick" : ""}">
-              <div class="prob-label">${match.home} Win</div>
-              <div class="prob-num">${pred.homePct}%</div>
-            </div>
-            <div class="prob-card ${dTop ? "top-pick" : ""}">
-              <div class="prob-label">Draw (သရေ)</div>
-              <div class="prob-num">${pred.drawPct}%</div>
-            </div>
-            <div class="prob-card ${aTop ? "top-pick" : ""}">
-              <div class="prob-label">${match.away} Win</div>
-              <div class="prob-num">${pred.awayPct}%</div>
-            </div>
-          </div>
-
-          <div class="reason-box">
-            <strong>သုံးသပ်ချက် — ${pred.verdict}:</strong>
-            <ul style="margin:6px 0 0; padding-left:18px;">
-              ${pred.notes.map(n => `<li>${n}</li>`).join("")}
-            </ul>
-          </div>
-        </div>
-
-        <div class="two-col">
-          <div class="sub-card">
-            <h3>${match.home} — Team Intelligence</h3>
-            <div class="stat-row">
-              <span class="muted">Last 5 Form</span>
-              <span>${renderFormPills(h.last5)} <strong>(${pred.hForm.w}W ${pred.hForm.d}D ${pred.hForm.l}L)</strong></span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">League / Standings</span>
-              <span>${h.leagueName || "-"} • <strong>#${h.leagueRank}</strong> (${h.leaguePoints} pts)</span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">Avg GF / GA</span>
-              <span>${h.gfAvg ?? "-"} / ${h.gaAvg ?? "-"}</span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">Next Fixture</span>
-              <span>${hNext}</span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">Injuries / Bans</span>
-              <span>${renderUnavailable(h)}</span>
-            </div>
-          </div>
-
-          <div class="sub-card">
-            <h3>${match.away} — Team Intelligence</h3>
-            <div class="stat-row">
-              <span class="muted">Last 5 Form</span>
-              <span>${renderFormPills(a.last5)} <strong>(${pred.aForm.w}W ${pred.aForm.d}D ${pred.aForm.l}L)</strong></span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">League / Standings</span>
-              <span>${a.leagueName || "-"} • <strong>#${a.leagueRank}</strong> (${a.leaguePoints} pts)</span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">Avg GF / GA</span>
-              <span>${a.gfAvg ?? "-"} / ${a.gaAvg ?? "-"}</span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">Next Fixture</span>
-              <span>${aNext}</span>
-            </div>
-            <div class="stat-row">
-              <span class="muted">Injuries / Bans</span>
-              <span>${renderUnavailable(a)}</span>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    async function initApp() {
-      try {
-        const res = await fetch(`./data.json?t=${Date.now()}`);
-        if (!res.ok) throw new Error("data.json not found yet");
-        const data = await res.json();
-        TEAMS_BY_ID = data.teams || {};
-        FIXTURES = data.matches || [];
-
-        TEAMS_BY_NAME = {};
-        Object.values(TEAMS_BY_ID).forEach(t => {
-          if (t && t.name) TEAMS_BY_NAME[t.name] = t;
-        });
-
-        const updatedLabel = data.updatedAt ? new Date(data.updatedAt).toLocaleString() : "Auto Sync";
-        document.getElementById("statusBar").textContent =
-          `Live Auto Data (data.json) • Last Sync: ${updatedLabel} • ${FIXTURES.length} Matches`;
-      } catch (err) {
-        document.getElementById("statusBar").textContent =
-          `data.json မထွက်သေးပါ (Actions ကို Run လိုက်ရင် Real Data Auto တက်လာပါမည်)`;
-        FIXTURES = [];
-      }
-      renderMatchList();
-    }
-
-    initApp();
-  </script>
+  </section>
+  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">Source transparency</div><h2>Data coverage</h2></div><span class="muted small" id="lastUpdated">Not synced yet</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">Coverage details will appear when data loads.</div></div><div class="notice">Only provider-supplied information is displayed as factual data. Missing injury, H2H, xG or match-statistics data is marked unavailable instead of being invented. Model estimates are labelled separately from real provider xG.</div></div></div></section>
+  <div class="footer">TOUCHLINE AI · Data availability varies by competition and provider · Predictions are estimates, not guarantees.</div>
+</main>
+</div>
+</div>
+<script>
+let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL";
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
+function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});}
+function isFuture(m){return m.status!=="FINISHED"&&m.status!=="CANCELLED"&&new Date(m.utcDate)>=new Date(Date.now()-60*60*1000);}
+function formHtml(arr){if(!Array.isArray(arr)||!arr.length)return '<span class="muted">Unavailable</span>';return '<span class="form-pills">'+arr.slice(-5).map(x=>'<span class="form-pill form-'+esc(x)+'">'+esc(x)+'</span>').join("")+'</span>';}
+function hasStats(t){return Number.isFinite(Number(t.gfAvg))&&Number.isFinite(Number(t.gaAvg))&&Number(t.played)>0;}
+function poisson(l,k){let f=1;for(let i=2;i<=k;i++)f*=i;return Math.pow(l,k)*Math.exp(-l)/f;}
+function predict(m){
+ const h=teamFor(m),a=awayFor(m);
+ if(!hasStats(h)||!hasStats(a))return {available:false,reason:"Not enough verified scoring data for both teams."};
+ const lh=Math.max(.15,(Number(h.gfAvg)+Number(a.gaAvg))/2*1.10);
+ const la=Math.max(.15,(Number(a.gfAvg)+Number(h.gaAvg))/2*.94);
+ let hw=0,dr=0,aw=0,over15=0,over25=0,over35=0,btts=0,best={hg:0,ag:0,p:0};
+ for(let x=0;x<=7;x++)for(let y=0;y<=7;y++){const p=poisson(lh,x)*poisson(la,y);if(x>y)hw+=p;else if(x===y)dr+=p;else aw+=p;if(x+y>=2)over15+=p;if(x+y>=3)over25+=p;if(x+y>=4)over35+=p;if(x>0&&y>0)btts+=p;if(p>best.p)best={hg:x,ag:y,p};}
+ const sum=hw+dr+aw||1;
+ return {available:true,home:100*hw/sum,draw:100*dr/sum,away:100*aw/sum,over15:100*over15,over25:100*over25,over35:100*over35,btts:100*btts,best,modelHome:lh,modelAway:la};
+}
+function filteredMatches(){
+ const q=$("searchInput").value.trim().toLowerCase(),date=$("dateFilter").value,type=$("typeFilter").value;
+ return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
+}
+function renderLeagues(){
+ const counts={};MATCHES.forEach(m=>{const k=m.competitionCode||m.competition||"Other";counts[k]=(counts[k]||0)+1;});
+ const names={};MATCHES.forEach(m=>names[m.competitionCode||m.competition||"Other"]=m.competition||m.competitionCode||"Other");
+ const keys=Object.keys(counts).sort((a,b)=>String(names[a]).localeCompare(String(names[b])));
+ $("leagueList").innerHTML='<button class="league-option '+(selectedLeague==="ALL"?"active":"")+'" data-league="ALL"><span>All competitions</span><span class="count">'+MATCHES.length+'</span></button>'+keys.map(k=>'<button class="league-option '+(selectedLeague===k?"active":"")+'" data-league="'+esc(k)+'"><span>'+esc(names[k])+'</span><span class="count">'+counts[k]+'</span></button>').join("");
+ document.querySelectorAll("[data-league]").forEach(b=>b.addEventListener("click",()=>{selectedLeague=b.dataset.league;renderLeagues();renderMatches();}));
+}
+function renderMatches(){
+ const list=filteredMatches();$("matchCount").textContent=list.length+" matches";$("fixtureSub").textContent=list.length+" fixtures · select one for details";
+ if(!list.some(m=>String(m.id)===String(selectedId)))selectedId=list.length?list[0].id:null;
+ if(!list.length){$("matchList").innerHTML='<div class="empty">No fixtures match these filters.</div>';$("detailPanel").innerHTML='<div class="empty">No match selected.</div>';return;}
+ $("matchList").innerHTML=list.map(m=>{const p=predict(m),active=String(m.id)===String(selectedId),label=m.status==="FINISHED"?(m.score?.home??"–")+" : "+(m.score?.away??"–"):(p.available?"Model "+p.best.hg+"–"+p.best.ag:"Analysis pending");return '<button class="match-card '+(active?"active":"")+'" data-match="'+esc(m.id)+'"><div class="match-meta"><span>'+fmtDate(m.utcDate)+'</span><span>'+esc(m.competition||"Competition")+'</span></div><div class="match-teams"><span>'+esc(m.home)+'</span><span class="vs">VS</span><span>'+esc(m.away)+'</span></div><div class="match-bottom"><span>'+esc(m.status||"SCHEDULED")+'</span><strong>'+esc(label)+'</strong></div></button>';}).join("");
+ document.querySelectorAll("[data-match]").forEach(b=>b.addEventListener("click",()=>{selectedId=b.dataset.match;renderMatches();}));
+ renderDetail();
+}
+function line(label,value){return '<div class="form-line"><span class="muted">'+label+'</span><span>'+value+'</span></div>';}
+function teamPanel(name,t,venue){
+ const inj=Array.isArray(t.injuries)?t.injuries:[],sus=Array.isArray(t.suspensions)?t.suspensions:[];
+ let availability='<span class="status missing">Not checked / unavailable</span>';
+ if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">Checked by provider</span>';
+ if(inj.length||sus.length)availability='<span class="status missing">'+(inj.length+sus.length)+' unavailable records</span>';
+ return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("Last 5 form",formHtml(t.last5))+line("Home form",formHtml(t.homeLast5))+line("Away form",formHtml(t.awayLast5))+line("League position",t.leagueRank?("#"+esc(t.leagueRank)+" · "+esc(t.leaguePoints??"—")+" pts"):"Unavailable")+line("Goals for / against per game",hasStats(t)?Number(t.gfAvg).toFixed(2)+" / "+Number(t.gaAvg).toFixed(2):"Unavailable")+line("Injury / suspension",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
+}
+function renderDetail(){
+ const m=MATCHES.find(x=>String(x.id)===String(selectedId));if(!m)return;
+ const h=teamFor(m),a=awayFor(m),p=predict(m),finished=m.status==="FINISHED";
+ $("selectedComp").textContent=m.competition||"Competition";
+ const score=finished&&m.score?m.score.home+" – "+m.score.away:(p.available?p.best.hg+" – "+p.best.ag:"—");
+ let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">Model estimate only. Expected goals (model λ): '+p.modelHome.toFixed(2)+' – '+p.modelAway.toFixed(2)+'. These are not provider-supplied real xG values.</div>':'<div class="data-note">Prediction unavailable: '+esc(p.reason)+' No fallback team averages are being invented.</div>';
+ const cov=m.dataCoverage||{},h2hOk=Boolean(cov.h2h)&&Array.isArray(m.h2h)&&m.h2h.length;
+ let h2h=h2hOk?m.h2h.slice(0,5).map(x=>line(fmtDate(x.date,{day:"2-digit",month:"short",year:"numeric"}),esc(x.home)+" "+esc(x.score?.home??"–")+" – "+esc(x.score?.away??"–")+" "+esc(x.away))).join(""):'<span class="status missing">H2H data unavailable</span>';
+ const extra=p.available?line("Over 1.5",p.over15.toFixed(1)+"%")+line("Over 2.5",p.over25.toFixed(1)+"%")+line("Over 3.5",p.over35.toFixed(1)+"%")+line("Both teams to score",p.btts.toFixed(1)+"%"):'<span class="muted small">Insufficient data to calculate these markets.</span>';
+ $("detailPanel").innerHTML='<div class="match-hero"><div class="match-hero-top"><span>'+fmtDate(m.utcDate)+' · '+esc(m.competition||"")+'</span><span class="status">'+esc(m.status||"SCHEDULED")+'</span></div><div class="teams-hero"><div><div class="team-mark">'+esc((m.home||"?").slice(0,1))+'</div><div class="team-name">'+esc(m.home)+'</div><div class="team-caption">HOME · '+(h.leagueRank?"#"+esc(h.leagueRank):"Rank unavailable")+'</div></div><div><div class="versus">'+(finished?"FULL TIME":"VS")+'</div><div class="pred-score">'+esc(score)+'</div><div class="pred-caption">'+(finished?"Actual result":p.available?"Model scoreline":"No prediction")+'</div></div><div><div class="team-mark">'+esc((m.away||"?").slice(0,1))+'</div><div class="team-name">'+esc(m.away)+'</div><div class="team-caption">AWAY · '+(a.leagueRank?"#"+esc(a.leagueRank):"Rank unavailable")+'</div></div></div>'+(!finished?prediction:'<div class="notice">This fixture is finished. The displayed score is the recorded result; no pre-match prediction is presented as current.</div>')+'</div><div class="tabbar"><button class="tab active" data-tab="overview">Team form</button><button class="tab" data-tab="h2h">Head to head</button><button class="tab" data-tab="markets">Goal markets</button><button class="tab" data-tab="stats">Match stats</button></div><div id="tabContent"><div class="detail-grid">'+teamPanel(m.home,h,"Home") + teamPanel(m.away,a,"Away")+'</div></div>';
+ document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));const target=$("tabContent");if(b.dataset.tab==="overview")target.innerHTML='<div class="detail-grid">'+teamPanel(m.home,h,"Home")+teamPanel(m.away,a,"Away")+'</div>';else if(b.dataset.tab==="h2h")target.innerHTML='<div class="subpanel"><h4>Last five meetings</h4>'+h2h+'</div>';else if(b.dataset.tab==="markets")target.innerHTML='<div class="subpanel"><h4>Goal markets · model probabilities</h4>'+extra+'<p class="muted small">Probabilities are model estimates based on available goals-for / goals-against averages.</p></div>';else target.innerHTML='<div class="subpanel"><h4>Shots · Corners · Cards · Real xG</h4><span class="status missing">Provider statistics unavailable in current data feed</span><p class="muted small">These fields will appear when a connected source supplies match-level statistics. Model expected goals are shown separately above.</p></div>';}));
+}
+function renderCoverage(){
+ const c=DATA.coverage||{},n=Number(c.matchesInDisplayWindow||MATCHES.length),rows=[
+ ["Recent results",c.teamsWithRecentResults,c.teams,"teams"],
+ ["Home / away form",c.teamsWithHomeAwayForm,c.teams,"teams"],
+ ["League standings",c.teamsWithStandings,c.teams,"teams"],
+ ["Injury checks",c.teamsWithInjuryChecks,c.teams,"teams"],
+ ["H2H checked",c.matchesWithH2HChecked,c.matchesInDisplayWindow,"matches"],
+ ["H2H available",c.matchesWithH2H,c.matchesInDisplayWindow,"matches"]
+ ];
+ $("coverageList").innerHTML=rows.map(r=>{const v=Number(r[1]||0),total=Number(r[2]||0),pct=total?Math.min(100,v/total*100):0;return '<div><div class="coverage-row"><span>'+r[0]+'</span><strong>'+v+' / '+total+'</strong></div><div class="coverage-bar"><span style="width:'+pct+'%"></span></div></div>';}).join("");
+}
+async function loadData(){
+ $("syncText").textContent="Syncing…";
+ try{
+ const res=await fetch("./data.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("HTTP "+res.status);
+ DATA=await res.json();TEAMS=DATA.teams||{};MATCHES=Array.isArray(DATA.matches)?DATA.matches:[];
+ $("syncText").textContent="Data connected";
+ $("metricMatches").textContent=MATCHES.filter(isFuture).length.toLocaleString();
+ $("metricLeagues").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
+ $("metricTeams").textContent=Object.keys(TEAMS).length.toLocaleString();
+ $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
+ $("injuryNote").textContent="teams checked · not injury count";
+ $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
+ $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"2-digit",month:"long"});
+ renderLeagues();renderMatches();renderCoverage();
+ }catch(e){$("syncText").textContent="Data unavailable";$("matchList").innerHTML='<div class="empty">Could not load data.json. Please check the latest GitHub Actions sync.</div>';$("detailPanel").innerHTML='<div class="empty">Match analysis is unavailable until data.json loads.</div>';}
+}
+$("searchInput").addEventListener("input",renderMatches);$("dateFilter").addEventListener("change",renderMatches);$("typeFilter").addEventListener("change",renderMatches);$("refreshBtn").addEventListener("click",loadData);
+document.querySelectorAll("[data-scroll]").forEach(b=>b.addEventListener("click",()=>{document.getElementById(b.dataset.scroll).scrollIntoView({behavior:"smooth",block:"start"});document.querySelectorAll(".nav-link").forEach(x=>x.classList.toggle("active",x===b));}));
+loadData();
+</script>
 </body>
 </html>

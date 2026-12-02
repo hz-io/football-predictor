@@ -82,7 +82,7 @@ function renderDateStrip(){
  }).join("");
  document.querySelectorAll("[data-date]").forEach(b=>b.addEventListener("click",()=>{selectedDate=b.dataset.date;renderDateStrip();renderMatches();}));
 }
-function crest(id,name,large=false){const initials=String(name||"?").trim().split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();if(!id)return '<span class="team-mark">'+esc(initials)+'</span>';return '<img class="'+(large?"team-badge large":"team-badge")+'" src="https://media.api-sports.io/football/teams/'+encodeURIComponent(id)+'.png" alt="'+esc(name)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class="team-mark">'+esc(initials)+'</span>\'">';}
+function crest(id,name,large=false){const initials=String(name||"?").trim().split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();if(!id)return '<span class="team-mark">'+esc(initials)+'</span>';return '<img class="'+(large?"team-badge large":"team-badge")+'" src="https://crests.football-data.org/'+encodeURIComponent(id)+'.png" alt="'+esc(name)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class="team-mark">'+esc(initials)+'</span>\'">';}
 
 function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});}
 function isFuture(m){return m.status!=="FINISHED"&&m.status!=="CANCELLED"&&new Date(m.utcDate)>=new Date(Date.now()-60*60*1000);}

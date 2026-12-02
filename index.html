@@ -87,7 +87,7 @@ function crest(id,name,large=false){
  const cls="team-badge"+(large?" large":"");
  const fallback='<span class="'+cls+' fallback">'+esc(initials)+'</span>';
  if(!id)return fallback;
- return fallback.replace(' fallback"',' fallback" style="display:none"')+'<img class="'+cls+'" src="https://crests.football-data.org/'+encodeURIComponent(id)+'.png" alt="'+esc(name)+' logo" loading="lazy" onerror="this.previousElementSibling.style.display=\\'grid\\';this.remove()">';
+ return fallback.replace(' fallback"',' fallback" style="display:none"')+'<img class="'+cls+'" src="https://crests.football-data.org/'+encodeURIComponent(id)+'.png" alt="'+esc(name)+' logo" loading="lazy" onerror="this.previousElementSibling.style.display=&quot;grid&quot;;this.remove()">';
 }
 
 function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});}

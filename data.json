@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T19:37:10.420770+00:00",
+  "updatedAt": "2026-12-02T01:23:26.625964+00:00",
   "dateRange": {
-    "from": "2026-11-28",
-    "to": "2026-12-31"
+    "from": "2026-11-29",
+    "to": "2027-01-01"
   },
   "teams": {
     "57": {
@@ -343,12 +343,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "1076": {
+      "id": "1076",
+      "name": "Coventry City",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 14,
+      "leaguePoints": 15,
+      "played": 13,
+      "gfAvg": 1.15,
+      "gaAvg": 1.85,
+      "last5": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-05",
+        "opponent": "Man United",
+        "comp": "Premier League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "351": {
       "id": "351",
       "name": "Nottingham",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 14,
+      "leagueRank": 15,
       "leaguePoints": 12,
       "played": 12,
       "gfAvg": 1.0,
@@ -374,49 +400,23 @@
       "name": "Ipswich Town",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 15,
-      "leaguePoints": 12,
-      "played": 12,
-      "gfAvg": 1.42,
-      "gaAvg": 2.0,
-      "last5": [
-        "D",
-        "D",
-        "L",
-        "L",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-01",
-        "opponent": "Coventry City",
-        "comp": "Premier League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "1076": {
-      "id": "1076",
-      "name": "Coventry City",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
       "leagueRank": 16,
       "leaguePoints": 12,
-      "played": 12,
-      "gfAvg": 1.08,
+      "played": 13,
+      "gfAvg": 1.31,
       "gaAvg": 2.0,
       "last5": [
+        "D",
         "L",
-        "W",
         "L",
-        "W",
+        "D",
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-01",
-        "opponent": "Ipswich Town",
+        "date": "2026-12-05",
+        "opponent": "Leeds United",
         "comp": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -2879,326 +2879,6 @@
   },
   "matches": [
     {
-      "id": "564760",
-      "utcDate": "2026-11-28T13:00:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "90",
-      "home": "Real Betis",
-      "awayId": "87",
-      "away": "Rayo Vallecano",
-      "score": {
-        "home": 0,
-        "away": 1
-      }
-    },
-    {
-      "id": "558513",
-      "utcDate": "2026-11-28T14:00:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "homeId": "470",
-      "home": "Frosinone",
-      "awayId": "112",
-      "away": "Parma",
-      "score": {
-        "home": 3,
-        "away": 0
-      }
-    },
-    {
-      "id": "565866",
-      "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "homeId": "1",
-      "home": "1. FC Köln",
-      "awayId": "719",
-      "away": "Elversberg",
-      "score": {
-        "home": 5,
-        "away": 0
-      }
-    },
-    {
-      "id": "565867",
-      "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "homeId": "15",
-      "home": "Mainz",
-      "awayId": "28",
-      "away": "Union Berlin",
-      "score": {
-        "home": 2,
-        "away": 1
-      }
-    },
-    {
-      "id": "565868",
-      "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "homeId": "29",
-      "home": "SC Paderborn",
-      "awayId": "6",
-      "away": "Schalke",
-      "score": {
-        "home": 8,
-        "away": 1
-      }
-    },
-    {
-      "id": "565874",
-      "utcDate": "2026-11-28T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "homeId": "7",
-      "home": "HSV",
-      "awayId": "5",
-      "away": "Bayern",
-      "score": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "560652",
-      "utcDate": "2026-11-28T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "homeId": "341",
-      "home": "Leeds United",
-      "awayId": "1076",
-      "away": "Coventry City",
-      "score": {
-        "home": 3,
-        "away": 0
-      }
-    },
-    {
-      "id": "560655",
-      "utcDate": "2026-11-28T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "homeId": "66",
-      "home": "Man United",
-      "awayId": "402",
-      "away": "Brentford",
-      "score": {
-        "home": 0,
-        "away": 4
-      }
-    },
-    {
-      "id": "564767",
-      "utcDate": "2026-11-28T15:15:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "84",
-      "home": "Málaga",
-      "awayId": "77",
-      "away": "Athletic",
-      "score": {
-        "home": 3,
-        "away": 4
-      }
-    },
-    {
-      "id": "559612",
-      "utcDate": "2026-11-28T16:15:00Z",
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "competitionCode": "FL1",
-      "type": "League",
-      "homeId": "532",
-      "home": "Angers SCO",
-      "awayId": "546",
-      "away": "RC Lens",
-      "score": {
-        "home": 2,
-        "away": 5
-      }
-    },
-    {
-      "id": "558514",
-      "utcDate": "2026-11-28T17:00:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "homeId": "586",
-      "home": "Torino",
-      "awayId": "110",
-      "away": "Lazio",
-      "score": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
-      "id": "560653",
-      "utcDate": "2026-11-28T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "homeId": "349",
-      "home": "Ipswich Town",
-      "awayId": "58",
-      "away": "Aston Villa",
-      "score": {
-        "home": 2,
-        "away": 2
-      }
-    },
-    {
-      "id": "564759",
-      "utcDate": "2026-11-28T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "285",
-      "home": "Elche",
-      "awayId": "78",
-      "away": "Atleti",
-      "score": {
-        "home": 2,
-        "away": 3
-      }
-    },
-    {
-      "id": "565870",
-      "utcDate": "2026-11-28T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "homeId": "10",
-      "home": "Stuttgart",
-      "awayId": "19",
-      "away": "Frankfurt",
-      "score": {
-        "home": 2,
-        "away": 2
-      }
-    },
-    {
-      "id": "558518",
-      "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "homeId": "108",
-      "home": "Inter",
-      "awayId": "107",
-      "away": "Genoa",
-      "score": {
-        "home": 4,
-        "away": 0
-      }
-    },
-    {
-      "id": "559617",
-      "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "competitionCode": "FL1",
-      "type": "League",
-      "homeId": "535",
-      "home": "Le Mans",
-      "awayId": "521",
-      "away": "Lille",
-      "score": {
-        "home": 2,
-        "away": 1
-      }
-    },
-    {
-      "id": "559620",
-      "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "competitionCode": "FL1",
-      "type": "League",
-      "homeId": "522",
-      "home": "Nice",
-      "awayId": "531",
-      "away": "Troyes",
-      "score": {
-        "home": 4,
-        "away": 1
-      }
-    },
-    {
-      "id": "559613",
-      "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "competitionCode": "FL1",
-      "type": "League",
-      "homeId": "533",
-      "home": "Le Havre",
-      "awayId": "576",
-      "away": "Strasbourg",
-      "score": {
-        "home": 1,
-        "away": 3
-      }
-    },
-    {
-      "id": "559614",
-      "utcDate": "2026-11-28T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Ligue 1",
-      "competitionCode": "FL1",
-      "type": "League",
-      "homeId": "524",
-      "home": "PSG",
-      "awayId": "525",
-      "away": "Lorient",
-      "score": {
-        "home": 2,
-        "away": 0
-      }
-    },
-    {
-      "id": "564762",
-      "utcDate": "2026-11-28T20:00:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "86",
-      "home": "Real Madrid",
-      "awayId": "263",
-      "away": "Alavés",
-      "score": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
       "id": "558517",
       "utcDate": "2026-11-29T11:30:00Z",
       "status": "FINISHED",
@@ -3569,7 +3249,7 @@
     {
       "id": "560668",
       "utcDate": "2026-12-01T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3578,8 +3258,8 @@
       "awayId": "349",
       "away": "Ipswich Town",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -6537,6 +6217,22 @@
       "home": "Ipswich Town",
       "awayId": "61",
       "away": "Chelsea",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "560724",
+      "utcDate": "2027-01-01T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "type": "League",
+      "homeId": "341",
+      "home": "Leeds United",
+      "awayId": "62",
+      "away": "Everton",
       "score": {
         "home": null,
         "away": null

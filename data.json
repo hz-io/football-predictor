@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:40:51.982391+00:00",
+  "updatedAt": "2026-12-02T19:39:56.051946+00:00",
   "dateRange": {
     "from": "2026-11-29",
     "to": "2027-01-01"
@@ -37,10 +37,10 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 2,
-      "leaguePoints": 23,
-      "played": 12,
-      "gfAvg": 2.0,
-      "gaAvg": 1.33,
+      "leaguePoints": 24,
+      "played": 13,
+      "gfAvg": 1.85,
+      "gaAvg": 1.23,
       "last5": [
         "W",
         "L",
@@ -49,10 +49,36 @@
         "D"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Leeds United",
+        "date": "2026-12-05",
+        "opponent": "Brentford",
         "comp": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
+    "64": {
+      "id": "64",
+      "name": "Liverpool",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 3,
+      "leaguePoints": 23,
+      "played": 13,
+      "gfAvg": 1.46,
+      "gaAvg": 0.85,
+      "last5": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-05",
+        "opponent": "Chelsea",
+        "comp": "Premier League",
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -62,7 +88,7 @@
       "name": "Brighton Hove",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 3,
+      "leagueRank": 4,
       "leaguePoints": 22,
       "played": 12,
       "gfAvg": 2.17,
@@ -83,26 +109,26 @@
       "injuries": [],
       "suspensions": []
     },
-    "64": {
-      "id": "64",
-      "name": "Liverpool",
+    "341": {
+      "id": "341",
+      "name": "Leeds United",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 4,
-      "leaguePoints": 22,
-      "played": 12,
-      "gfAvg": 1.58,
-      "gaAvg": 0.92,
+      "leagueRank": 5,
+      "leaguePoints": 21,
+      "played": 13,
+      "gfAvg": 1.31,
+      "gaAvg": 0.69,
       "last5": [
+        "D",
         "L",
         "W",
         "W",
-        "W",
-        "D"
+        "W"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Sunderland",
+        "date": "2026-12-05",
+        "opponent": "Ipswich Town",
         "comp": "Premier League",
         "venue": "Home"
       },
@@ -114,7 +140,7 @@
       "name": "Bournemouth",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 5,
+      "leagueRank": 6,
       "leaguePoints": 21,
       "played": 12,
       "gfAvg": 1.67,
@@ -140,7 +166,7 @@
       "name": "Brentford",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 6,
+      "leagueRank": 7,
       "leaguePoints": 20,
       "played": 12,
       "gfAvg": 2.0,
@@ -161,26 +187,26 @@
       "injuries": [],
       "suspensions": []
     },
-    "341": {
-      "id": "341",
-      "name": "Leeds United",
+    "322": {
+      "id": "322",
+      "name": "Hull City",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 7,
-      "leaguePoints": 20,
-      "played": 12,
-      "gfAvg": 1.42,
-      "gaAvg": 0.75,
+      "leagueRank": 8,
+      "leaguePoints": 18,
+      "played": 13,
+      "gfAvg": 1.23,
+      "gaAvg": 1.0,
       "last5": [
         "D",
+        "D",
         "L",
-        "W",
         "W",
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Man City",
+        "date": "2026-12-05",
+        "opponent": "Bournemouth",
         "comp": "Premier League",
         "venue": "Away"
       },
@@ -192,7 +218,7 @@
       "name": "Tottenham",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 8,
+      "leagueRank": 9,
       "leaguePoints": 18,
       "played": 12,
       "gfAvg": 1.17,
@@ -213,26 +239,26 @@
       "injuries": [],
       "suspensions": []
     },
-    "322": {
-      "id": "322",
-      "name": "Hull City",
+    "61": {
+      "id": "61",
+      "name": "Chelsea",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 9,
+      "leagueRank": 10,
       "leaguePoints": 17,
-      "played": 12,
-      "gfAvg": 1.33,
-      "gaAvg": 1.08,
+      "played": 13,
+      "gfAvg": 1.69,
+      "gaAvg": 1.77,
       "last5": [
-        "D",
-        "D",
         "L",
         "W",
-        "W"
+        "L",
+        "L",
+        "L"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Nottingham",
+        "date": "2026-12-05",
+        "opponent": "Liverpool",
         "comp": "Premier League",
         "venue": "Home"
       },
@@ -244,7 +270,7 @@
       "name": "Everton",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 10,
+      "leagueRank": 11,
       "leaguePoints": 17,
       "played": 12,
       "gfAvg": 1.08,
@@ -261,32 +287,6 @@
         "opponent": "Aston Villa",
         "comp": "Premier League",
         "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "61": {
-      "id": "61",
-      "name": "Chelsea",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 11,
-      "leaguePoints": 16,
-      "played": 12,
-      "gfAvg": 1.83,
-      "gaAvg": 1.92,
-      "last5": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Crystal Palace",
-        "comp": "Premier League",
-        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -375,10 +375,10 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 15,
-      "leaguePoints": 12,
-      "played": 12,
-      "gfAvg": 1.0,
-      "gaAvg": 1.42,
+      "leaguePoints": 13,
+      "played": 13,
+      "gfAvg": 0.92,
+      "gaAvg": 1.31,
       "last5": [
         "D",
         "L",
@@ -387,10 +387,10 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Hull City",
+        "date": "2026-12-05",
+        "opponent": "Brighton Hove",
         "comp": "Premier League",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -453,10 +453,10 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 18,
-      "leaguePoints": 9,
-      "played": 12,
-      "gfAvg": 0.67,
-      "gaAvg": 1.58,
+      "leaguePoints": 10,
+      "played": 13,
+      "gfAvg": 0.62,
+      "gaAvg": 1.46,
       "last5": [
         "D",
         "L",
@@ -465,8 +465,8 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Liverpool",
+        "date": "2026-12-06",
+        "opponent": "Newcastle",
         "comp": "Premier League",
         "venue": "Away"
       },
@@ -505,10 +505,10 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 20,
-      "leaguePoints": 7,
-      "played": 12,
-      "gfAvg": 1.17,
-      "gaAvg": 2.5,
+      "leaguePoints": 8,
+      "played": 13,
+      "gfAvg": 1.08,
+      "gaAvg": 2.31,
       "last5": [
         "L",
         "L",
@@ -517,8 +517,8 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Chelsea",
+        "date": "2026-12-05",
+        "opponent": "Aston Villa",
         "comp": "Premier League",
         "venue": "Away"
       },
@@ -551,12 +551,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "86": {
+      "id": "86",
+      "name": "Real Madrid",
+      "leagueCode": "PD",
+      "leagueName": "Primera Division",
+      "leagueRank": 2,
+      "leaguePoints": 36,
+      "played": 15,
+      "gfAvg": 2.53,
+      "gaAvg": 0.87,
+      "last5": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2026-12-06",
+        "opponent": "Athletic",
+        "comp": "Primera Division",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "78": {
       "id": "78",
       "name": "Atleti",
       "leagueCode": "PD",
       "leagueName": "Primera Division",
-      "leagueRank": 2,
+      "leagueRank": 3,
       "leaguePoints": 34,
       "played": 14,
       "gfAvg": 2.07,
@@ -571,32 +597,6 @@
       "nextMatch": {
         "date": "2026-12-02",
         "opponent": "Barça",
-        "comp": "Primera Division",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "86": {
-      "id": "86",
-      "name": "Real Madrid",
-      "leagueCode": "PD",
-      "leagueName": "Primera Division",
-      "leagueRank": 3,
-      "leaguePoints": 33,
-      "played": 14,
-      "gfAvg": 2.43,
-      "gaAvg": 0.93,
-      "last5": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Real Sociedad",
         "comp": "Primera Division",
         "venue": "Away"
       },
@@ -662,9 +662,9 @@
       "leagueName": "Primera Division",
       "leagueRank": 6,
       "leaguePoints": 22,
-      "played": 14,
-      "gfAvg": 1.79,
-      "gaAvg": 1.93,
+      "played": 15,
+      "gfAvg": 1.67,
+      "gaAvg": 2.07,
       "last5": [
         "W",
         "L",
@@ -673,10 +673,10 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-02",
-        "opponent": "Real Madrid",
+        "date": "2026-12-05",
+        "opponent": "Villarreal",
         "comp": "Primera Division",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": []
@@ -3265,7 +3265,7 @@
     {
       "id": "564855",
       "utcDate": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -3274,14 +3274,14 @@
       "awayId": "86",
       "away": "Real Madrid",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       }
     },
     {
       "id": "560663",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3290,14 +3290,14 @@
       "awayId": "71",
       "away": "Sunderland",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
       "id": "560664",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3306,14 +3306,14 @@
       "awayId": "351",
       "away": "Nottingham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
       "id": "560665",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3322,14 +3322,14 @@
       "awayId": "354",
       "away": "Crystal Palace",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
       "id": "560669",
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3338,8 +3338,8 @@
       "awayId": "341",
       "away": "Leeds United",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {

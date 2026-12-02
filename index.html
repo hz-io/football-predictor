@@ -68,10 +68,22 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 </div>
 </div>
 <script>
-let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL";
+let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=new Date().toISOString().slice(0,10);
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
+function renderDateStrip(){
+ const base=new Date();base.setHours(0,0,0,0);const dates=[];
+ for(let i=0;i<8;i++){const d=new Date(base);d.setDate(base.getDate()+i);dates.push(d);}
+ const fmt=(d,o)=>d.toLocaleDateString("en-GB",o);
+ $("dateStrip").innerHTML='<button class="date-item all-date '+(selectedDate==="ALL"?"active":"")+'" data-date="ALL">All dates</button>'+dates.map(d=>{
+ const key=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+ return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===new Date().toISOString().slice(0,10)?"Today":fmt(d,{weekday:"short"}))+'</span><span class="num">'+fmt(d,{day:"2-digit"})+'</span><span class="month">'+fmt(d,{month:"short"})+'</span></button>';
+ }).join("");
+ document.querySelectorAll("[data-date]").forEach(b=>b.addEventListener("click",()=>{selectedDate=b.dataset.date;renderDateStrip();renderMatches();}));
+}
+function crest(id,name,large=false){const initials=String(name||"?").trim().split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();if(!id)return '<span class="team-mark">'+esc(initials)+'</span>';return '<img class="'+(large?"team-badge large":"team-badge")+'" src="https://media.api-sports.io/football/teams/'+encodeURIComponent(id)+'.png" alt="'+esc(name)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class="team-mark">'+esc(initials)+'</span>\'">';}
+
 function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});}
 function isFuture(m){return m.status!=="FINISHED"&&m.status!=="CANCELLED"&&new Date(m.utcDate)>=new Date(Date.now()-60*60*1000);}
 function formHtml(arr){if(!Array.isArray(arr)||!arr.length)return '<span class="muted">Unavailable</span>';return '<span class="form-pills">'+arr.slice(-5).map(x=>'<span class="form-pill form-'+esc(x)+'">'+esc(x)+'</span>').join("")+'</span>';}
@@ -89,7 +101,7 @@ function predict(m){
 }
 function filteredMatches(){
  const q=$("searchInput").value.trim().toLowerCase(),date=$("dateFilter").value,type=$("typeFilter").value;
- return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
+ return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||String(m.utcDate||"").slice(0,10)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
 }
 function renderLeagues(){
  const counts={};MATCHES.forEach(m=>{const k=m.competitionCode||m.competition||"Other";counts[k]=(counts[k]||0)+1;});
@@ -102,7 +114,7 @@ function renderMatches(){
  const list=filteredMatches();$("matchCount").textContent=list.length+" matches";$("fixtureSub").textContent=list.length+" fixtures · select one for details";
  if(!list.some(m=>String(m.id)===String(selectedId)))selectedId=list.length?list[0].id:null;
  if(!list.length){$("matchList").innerHTML='<div class="empty">No fixtures match these filters.</div>';$("detailPanel").innerHTML='<div class="empty">No match selected.</div>';return;}
- $("matchList").innerHTML=list.map(m=>{const p=predict(m),active=String(m.id)===String(selectedId),label=m.status==="FINISHED"?(m.score?.home??"–")+" : "+(m.score?.away??"–"):(p.available?"Model "+p.best.hg+"–"+p.best.ag:"Analysis pending");return '<button class="match-card '+(active?"active":"")+'" data-match="'+esc(m.id)+'"><div class="match-meta"><span>'+fmtDate(m.utcDate)+'</span><span>'+esc(m.competition||"Competition")+'</span></div><div class="match-teams"><span>'+esc(m.home)+'</span><span class="vs">VS</span><span>'+esc(m.away)+'</span></div><div class="match-bottom"><span>'+esc(m.status||"SCHEDULED")+'</span><strong>'+esc(label)+'</strong></div></button>';}).join("");
+ $("matchList").innerHTML=list.map(m=>{const p=predict(m),active=String(m.id)===String(selectedId),label=m.status==="FINISHED"?(m.score?.home??"–")+" : "+(m.score?.away??"–"):(p.available?"Model "+p.best.hg+"–"+p.best.ag:"Analysis pending");return '<button class="match-card '+(active?"active":"")+'" data-match="'+esc(m.id)+'"><div class="match-meta"><span>'+fmtDate(m.utcDate)+'</span><span>'+esc(m.competition||"Competition")+'</span></div><div class="match-teams"><span>'+crest(m.homeId,m.home)+'<span>'+esc(m.home)+'</span></span><span class="vs">VS</span><span><span>'+esc(m.away)+'</span>'+crest(m.awayId,m.away)+'</span></div><div class="match-bottom"><span>'+esc(m.status||"SCHEDULED")+'</span><strong>'+esc(label)+'</strong></div></button>';}).join("");
  document.querySelectorAll("[data-match]").forEach(b=>b.addEventListener("click",()=>{selectedId=b.dataset.match;renderMatches();}));
  renderDetail();
 }
@@ -123,7 +135,7 @@ function renderDetail(){
  const cov=m.dataCoverage||{},h2hOk=Boolean(cov.h2h)&&Array.isArray(m.h2h)&&m.h2h.length;
  let h2h=h2hOk?m.h2h.slice(0,5).map(x=>line(fmtDate(x.date,{day:"2-digit",month:"short",year:"numeric"}),esc(x.home)+" "+esc(x.score?.home??"–")+" – "+esc(x.score?.away??"–")+" "+esc(x.away))).join(""):'<span class="status missing">H2H data unavailable</span>';
  const extra=p.available?line("Over 1.5",p.over15.toFixed(1)+"%")+line("Over 2.5",p.over25.toFixed(1)+"%")+line("Over 3.5",p.over35.toFixed(1)+"%")+line("Both teams to score",p.btts.toFixed(1)+"%"):'<span class="muted small">Insufficient data to calculate these markets.</span>';
- $("detailPanel").innerHTML='<div class="match-hero"><div class="match-hero-top"><span>'+fmtDate(m.utcDate)+' · '+esc(m.competition||"")+'</span><span class="status">'+esc(m.status||"SCHEDULED")+'</span></div><div class="teams-hero"><div><div class="team-mark">'+esc((m.home||"?").slice(0,1))+'</div><div class="team-name">'+esc(m.home)+'</div><div class="team-caption">HOME · '+(h.leagueRank?"#"+esc(h.leagueRank):"Rank unavailable")+'</div></div><div><div class="versus">'+(finished?"FULL TIME":"VS")+'</div><div class="pred-score">'+esc(score)+'</div><div class="pred-caption">'+(finished?"Actual result":p.available?"Model scoreline":"No prediction")+'</div></div><div><div class="team-mark">'+esc((m.away||"?").slice(0,1))+'</div><div class="team-name">'+esc(m.away)+'</div><div class="team-caption">AWAY · '+(a.leagueRank?"#"+esc(a.leagueRank):"Rank unavailable")+'</div></div></div>'+(!finished?prediction:'<div class="notice">This fixture is finished. The displayed score is the recorded result; no pre-match prediction is presented as current.</div>')+'</div><div class="tabbar"><button class="tab active" data-tab="overview">Team form</button><button class="tab" data-tab="h2h">Head to head</button><button class="tab" data-tab="markets">Goal markets</button><button class="tab" data-tab="stats">Match stats</button></div><div id="tabContent"><div class="detail-grid">'+teamPanel(m.home,h,"Home") + teamPanel(m.away,a,"Away")+'</div></div>';
+ $("detailPanel").innerHTML='<div class="match-hero"><div class="match-hero-top"><span>'+fmtDate(m.utcDate)+' · '+esc(m.competition||"")+'</span><span class="status">'+esc(m.status||"SCHEDULED")+'</span></div><div class="teams-hero"><div><div class="team-mark">'+crest(m.homeId,m.home,true)+'</div><div class="team-name">'+esc(m.home)+'</div><div class="team-caption">HOME · '+(h.leagueRank?"#"+esc(h.leagueRank):"Rank unavailable")+'</div></div><div><div class="versus">'+(finished?"FULL TIME":"VS")+'</div><div class="pred-score">'+esc(score)+'</div><div class="pred-caption">'+(finished?"Actual result":p.available?"Model scoreline":"No prediction")+'</div></div><div><div class="team-mark">'+crest(m.awayId,m.away,true)+'</div><div class="team-name">'+esc(m.away)+'</div><div class="team-caption">AWAY · '+(a.leagueRank?"#"+esc(a.leagueRank):"Rank unavailable")+'</div></div></div>'+(!finished?prediction:'<div class="notice">This fixture is finished. The displayed score is the recorded result; no pre-match prediction is presented as current.</div>')+'</div><div class="tabbar"><button class="tab active" data-tab="overview">Team form</button><button class="tab" data-tab="h2h">Head to head</button><button class="tab" data-tab="markets">Goal markets</button><button class="tab" data-tab="stats">Match stats</button></div><div id="tabContent"><div class="detail-grid">'+teamPanel(m.home,h,"Home") + teamPanel(m.away,a,"Away")+'</div></div>';
  document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));const target=$("tabContent");if(b.dataset.tab==="overview")target.innerHTML='<div class="detail-grid">'+teamPanel(m.home,h,"Home")+teamPanel(m.away,a,"Away")+'</div>';else if(b.dataset.tab==="h2h")target.innerHTML='<div class="subpanel"><h4>Last five meetings</h4>'+h2h+'</div>';else if(b.dataset.tab==="markets")target.innerHTML='<div class="subpanel"><h4>Goal markets · model probabilities</h4>'+extra+'<p class="muted small">Probabilities are model estimates based on available goals-for / goals-against averages.</p></div>';else target.innerHTML='<div class="subpanel"><h4>Shots · Corners · Cards · Real xG</h4><span class="status missing">Provider statistics unavailable in current data feed</span><p class="muted small">These fields will appear when a connected source supplies match-level statistics. Model expected goals are shown separately above.</p></div>';}));
 }
 function renderCoverage(){
@@ -150,7 +162,7 @@ async function loadData(){
  $("injuryNote").textContent="teams checked · not injury count";
  $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
  $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"2-digit",month:"long"});
- renderLeagues();renderMatches();renderCoverage();
+ renderDateStrip();renderLeagues();renderMatches();renderCoverage();
  }catch(e){$("syncText").textContent="Data unavailable";$("matchList").innerHTML='<div class="empty">Could not load data.json. Please check the latest GitHub Actions sync.</div>';$("detailPanel").innerHTML='<div class="empty">Match analysis is unavailable until data.json loads.</div>';}
 }
 $("searchInput").addEventListener("input",renderMatches);$("dateFilter").addEventListener("change",renderMatches);$("typeFilter").addEventListener("change",renderMatches);$("refreshBtn").addEventListener("click",loadData);

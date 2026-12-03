@@ -30,6 +30,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      # Each fresh workflow run should produce exactly one github-pages artifact.
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -210,6 +210,15 @@ def discover_competitions():
     for code in PREFERRED_COMPETITIONS:
         if code in available:
             ordered.append(available.pop(code))
+        elif code == "CDR":
+            # Try Copa del Rey directly even when the token's /competitions
+            # catalogue omits it; the matches endpoint will report access errors.
+            ordered.append({
+                "code": "CDR",
+                "name": "Copa del Rey",
+                "type": "CUP",
+                "area": "Spain",
+            })
     remaining = sorted(
         available.values(),
         key=lambda x: (x.get("type") != "LEAGUE", x.get("name", "")),

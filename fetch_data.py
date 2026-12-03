@@ -20,7 +20,7 @@ PREFERRED_COMPETITIONS = ["PL", "PD", "BL1", "SA", "FL1", "CL"]
 FD_MAX_COMPETITIONS = max(1, int(os.environ.get("FD_MAX_COMPETITIONS", "12")))
 H2H_CACHE_DAYS = max(1, int(os.environ.get("H2H_CACHE_DAYS", "7")))
 H2H_MAX_REQUESTS = max(0, int(os.environ.get("H2H_MAX_REQUESTS_PER_RUN", "8")))
-FD_HISTORY_DAYS = max(30, int(os.environ.get("FD_HISTORY_DAYS", "120")))
+FD_HISTORY_DAYS = max(30, int(os.environ.get("FD_HISTORY_DAYS", "365")) )
 FD_FUTURE_DAYS = max(7, int(os.environ.get("FD_FUTURE_DAYS", "30")))
 
 # Keep the total API-Football calls per workflow run predictable.
@@ -305,6 +305,8 @@ def collect_matches(competitions, teams_map, now):
                 "competition": comp_name,
                 "competitionCode": code,
                 "type": "Cup" if is_cup else "League",
+                "stage": match.get("stage"),
+                "matchday": match.get("matchday"),
                 "homeId": home_id,
                 "home": home_name,
                 "awayId": away_id,

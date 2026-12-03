@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Touchline — Football Intelligence</title>
+<title>Touchline — ဘောလုံးပွဲ ခန့်မှန်းသုံးသပ်မှု</title>
 <style>
 :root{color-scheme:dark;--bg:#07100e;--surface:#0d1916;--surface2:#12221d;--surface3:#172b24;--line:#213a30;--text:#eef7f1;--muted:#91a79b;--green:#a7f36b;--green2:#5bd68a;--amber:#f5c76b;--red:#ff8585;--blue:#83c9ff;--radius:18px;--shadow:0 18px 55px #0005}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#193d2d 0,transparent 36%),var(--bg);color:var(--text);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -45,32 +45,38 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 @media(max-width:1050px){.sidebar{position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;align-items:start}.sidebar .side-card:first-child{max-height:190px}.sidebar .side-card:nth-child(2){max-height:360px}.league-list{max-height:300px}}
 @media(max-width:760px){.sidebar{grid-template-columns:1fr}.sidebar .side-card:first-child{display:block;max-height:160px}.sidebar .side-card:nth-child(2){max-height:300px}.league-list{max-height:245px}}
 
+
+.predictor-score-card{margin-top:12px;padding:14px;border:1px solid #e7e8ec;border-radius:14px;background:#fff}
+.predictor-score-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.predictor-score-number{font-size:26px;font-weight:900;color:#d92d3a}
+.predictor-score-meta{font-size:11px;color:#777d88;margin-top:6px}
+.predictor-score-badge{display:inline-block;margin-top:8px;padding:4px 9px;border-radius:99px;background:#fff0f1;color:#c92332;font-size:11px;font-weight:700}
 </style>
 </head>
 <body>
 <div class="shell">
 <header class="topbar">
-  <div class="brand"><div class="logo">T</div><div><div class="brand-name">TOUCHLINE <span style="color:var(--green);font-size:11px">AI</span></div><div class="brand-sub">Football intelligence platform</div></div></div>
-  <div class="top-actions"><div class="sync-pill"><span class="sync-dot"></span><span id="syncText">Connecting to match data</span></div><button class="icon-btn" id="refreshBtn" type="button" aria-label="Refresh data">↻ Refresh</button></div>
+  <div class="brand"><div class="logo">T</div><div><div class="brand-name">TOUCHLINE <span style="color:var(--green);font-size:11px">AI</span></div><div class="brand-sub">ဘောလုံးပွဲ ခန့်မှန်းသုံးသပ်ရေး</div></div></div>
+  <div class="top-actions"><div class="sync-pill"><span class="sync-dot"></span><span id="syncText">Connecting to match data</span></div><button class="icon-btn" id="refreshBtn" type="button" aria-label="Refresh data">↻ ပြန်လည်ရယူရန်</button></div>
 </header>
 <div class="layout">
 <aside class="sidebar">
-  <div class="side-card"><p class="side-title">Workspace</p><div class="nav-list"><button class="nav-link active" data-scroll="fixtures"><span class="nav-icon">▦</span> Match Centre</button><button class="nav-link" data-scroll="analysis"><span class="nav-icon">◈</span> Match Analysis</button><button class="nav-link" data-scroll="dataHealth"><span class="nav-icon">⌁</span> Data Coverage</button></div></div>
-  <div class="side-card"><p class="side-title">Competitions</p><div id="leagueList" class="league-list"><div class="muted small">Loading competitions…</div></div></div>
+  <div class="side-card"><p class="side-title">လုပ်ငန်းခွင်</p><div class="nav-list"><button class="nav-link active" data-scroll="fixtures"><span class="nav-icon">▦</span> ပွဲစဉ်များ</button><button class="nav-link" data-scroll="analysis"><span class="nav-icon">◈</span> ပွဲသုံးသပ်ချက်</button><button class="nav-link" data-scroll="dataHealth"><span class="nav-icon">⌁</span> ဒေတာရရှိမှု</button></div></div>
+  <div class="side-card"><p class="side-title">ပြိုင်ပွဲများ</p><div id="leagueList" class="league-list"><div class="muted small">Loading competitions…</div></div></div>
 </aside>
 <main class="content">
-  <section class="welcome"><div><div class="eyebrow">Season 2026 / 27 · Match intelligence</div><h1>Read the game.<br><span style="color:var(--green)">See what’s next.</span></h1><p>Fixtures, team form and data-led match insights in one place.</p></div><div class="date-chip" id="todayLabel">Matchday</div></section>
+  <section class="welcome"><div><div class="eyebrow">၂၀၂၆ / ၂၇ ရာသီ · ပွဲစဉ်သုံးသပ်ချက်</div><h1>ပွဲတိုင်းကို သုံးသပ်ပါ။<br><span style="color:var(--green)">နောက်လာမယ့်ပွဲကို ခန့်မှန်းပါ။</span></h1><p>ပွဲစဉ်များ၊ အသင်းခြေစွမ်းနှင့် ဒေတာအခြေပြု သုံးသပ်ချက်များကို တစ်နေရာတည်းတွင် ကြည့်ရှုနိုင်ပါသည်။</p></div><div class="date-chip" id="todayLabel">Matchday</div></section>
   
   <section id="fixtures">
-    <div class="section-head"><div><div class="eyebrow">Matchday schedule</div><h2>Fixtures & analysis</h2></div><span class="muted small" id="fixtureSub">Select a fixture to inspect its data</span></div>
-    <div class="date-strip" id="dateStrip" aria-label="Choose match date"></div><div class="toolbar"><input class="search" id="searchInput" type="search" placeholder="Search team or competition…" autocomplete="off"><select class="filter" id="dateFilter"><option value="upcoming">Upcoming</option><option value="all">All fixtures</option><option value="finished">Finished</option></select><select class="filter" id="typeFilter"><option value="ALL">All types</option><option value="League">League</option><option value="Cup">Cup</option></select></div>
+    <div class="section-head"><div><div class="eyebrow">ပွဲစဉ်အစီအစဉ်</div><h2>ပွဲစဉ်နှင့် သုံးသပ်ချက်</h2></div><span class="muted small" id="fixtureSub">ပွဲတစ်ပွဲကို ရွေးချယ်ပြီး အသေးစိတ်ကြည့်ရှုပါ</span></div>
+    <div class="date-strip" id="dateStrip" aria-label="ပွဲရက် ရွေးချယ်ရန်"></div><div class="toolbar"><input class="search" id="searchInput" type="search" placeholder="အသင်း သို့မဟုတ် ပြိုင်ပွဲ ရှာရန်…" autocomplete="off"><select class="filter" id="dateFilter"><option value="upcoming">လာမည့်ပွဲများ</option><option value="all">ပွဲစဉ်အားလုံး</option><option value="finished">ပြီးဆုံးသောပွဲများ</option></select><select class="filter" id="typeFilter"><option value="ALL">အမျိုးအစားအားလုံး</option><option value="လိဂ်">လိဂ်</option><option value="ဖလားပြိုင်ပွဲ">ဖလားပြိုင်ပွဲ</option></select></div>
     <div class="match-layout">
-      <section class="panel"><div class="panel-head"><h3>Match schedule</h3><span class="pill" id="matchCount">0 matches</span></div><div class="match-list" id="matchList"><div class="empty">Loading fixtures…</div></div></section>
-      <section class="panel" id="analysis"><div class="panel-head"><h3>Selected match</h3><span class="pill" id="selectedComp">Awaiting data</span></div><div class="detail" id="detailPanel"><div class="empty">Match details will appear here.</div></div></section>
+      <section class="panel"><div class="panel-head"><h3>ပွဲစဉ်ဇယား</h3><span class="pill" id="matchCount">0 matches</span></div><div class="match-list" id="matchList"><div class="empty">Loading fixtures…</div></div></section>
+      <section class="panel" id="analysis"><div class="panel-head"><h3>ရွေးချယ်ထားသောပွဲ</h3><span class="pill" id="selectedComp">Awaiting data</span></div><div class="detail" id="detailPanel"><div class="empty">ပွဲအသေးစိတ်ကို ဤနေရာတွင် ဖော်ပြပါမည်။</div></div></section>
     </div>
   </section>
-  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">Source transparency</div><h2>Data coverage</h2></div><span class="muted small" id="lastUpdated">Not synced yet</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">Coverage details will appear when data loads.</div></div><div class="notice">Only provider-supplied information is displayed as factual data. Missing injury, H2H, xG or match-statistics data is marked unavailable instead of being invented. Model estimates are labelled separately from real provider xG.</div></div></div></section>
-  <div class="footer">TOUCHLINE AI · Data availability varies by competition and provider · Predictions are estimates, not guarantees.</div>
+  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">ဒေတာရင်းမြစ် အချက်အလက်</div><h2>ဒေတာရရှိမှု</h2></div><span class="muted small" id="lastUpdated">Not synced yet</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">ဒေတာရရှိလာသည့်အခါ အသေးစိတ်ကို ဖော်ပြပါမည်။</div></div><div class="notice">ဒေတာရင်းမြစ်မှ အတည်ပြုရရှိသော အချက်အလက်များကိုသာ ဖော်ပြပါသည်။ ဒဏ်ရာ၊ ထိပ်တိုက်တွေ့ဆုံမှု၊ xG နှင့် ပွဲအချက်အလက် မရရှိပါက မဖန်တီးဘဲ မရရှိသေးကြောင်း ဖော်ပြပါသည်။ Model ခန့်မှန်းဂိုးတန်ဖိုးကို အမှန်တကယ် xG နှင့် သီးခြားဖော်ပြပါသည်။</div></div></div></section>
+  <div class="footer">TOUCHLINE AI · ပြိုင်ပွဲနှင့် ဒေတာရင်းမြစ်အလိုက် အချက်အလက်ရရှိမှု ကွဲပြားနိုင်ပါသည် · ခန့်မှန်းချက်များသည် အာမခံချက်မဟုတ်ပါ။</div>
 </main>
 </div>
 </div>
@@ -87,18 +93,18 @@ function addCalendarDays(key,days){
  const [y,m,d]=key.split("-").map(Number);
  return new Date(Date.UTC(y,m-1,d+days)).toISOString().slice(0,10);
 }
-let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=dateKeyInYangon(new Date());
+let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedလိဂ်="ALL",selectedDate=dateKeyInYangon(new Date());
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier League",CL:"UEFA Champions League"};
+const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier လိဂ်",CL:"UEFA Champions လိဂ်"};
 const competitionLabel=(code,name)=>COMPETITION_LABELS[String(code||"").toUpperCase()]||name||code||"Competition";
 const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
 function renderDateStrip(){
  const todayKey=dateKeyInYangon(new Date()),dates=[];
  for(let i=-7;i<=8;i++)dates.push(addCalendarDays(todayKey,i));
  const fmt=(key,o)=>new Intl.DateTimeFormat("en-GB",{timeZone:YANGON_TZ,...o}).format(new Date(key+"T12:00:00Z"));
- $("dateStrip").innerHTML='<button class="date-item all-date '+(selectedDate==="ALL"?"active":"")+'" data-date="ALL">All dates</button>'+dates.map(key=>{
- return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===todayKey?"Today":fmt(key,{weekday:"short"}))+'</span><span class="num">'+fmt(key,{day:"2-digit"})+'</span><span class="month">'+fmt(key,{month:"short"})+'</span></button>';
+ $("dateStrip").innerHTML='<button class="date-item all-date '+(selectedDate==="ALL"?"active":"")+'" data-date="ALL">ရက်စွဲအားလုံး</button>'+dates.map(key=>{
+ return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===todayKey?"ယနေ့":fmt(key,{weekday:"short"}))+'</span><span class="num">'+fmt(key,{day:"2-digit"})+'</span><span class="month">'+fmt(key,{month:"short"})+'</span></button>';
  }).join("");
  document.querySelectorAll("[data-date]").forEach(b=>b.addEventListener("click",()=>{selectedDate=b.dataset.date;$("dateFilter").value="all";renderDateStrip();renderMatches();}));
 }
@@ -112,8 +118,8 @@ function crest(id,name,large=false){
 
 function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",{timeZone:YANGON_TZ,...(opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})});}
 function isFuture(m){return m.status!=="FINISHED"&&m.status!=="CANCELLED"&&new Date(m.utcDate)>=new Date(Date.now()-60*60*1000);}
-function formHtml(arr){if(!Array.isArray(arr)||!arr.length)return '<span class="muted">Unavailable</span>';return '<span class="form-pills">'+arr.slice(-5).map(x=>'<span class="form-pill form-'+esc(x)+'">'+esc(x)+'</span>').join("")+'</span>';}
-function formDetailsHtml(rows){if(!Array.isArray(rows)||!rows.length)return '';return '<details class="form-details"><summary>View last 5 match details</summary><div class="form-details-list">'+rows.slice().reverse().map(x=>'<div class="form-detail-row"><span>'+fmtDate(x.date)+' · '+(x.venue==="Home"?"vs ":"at ")+esc(x.opponent||"Unknown")+' <small>('+esc(x.competition||"") +')</small></span><strong>'+esc(x.goalsFor??"—")+'–'+esc(x.goalsAgainst??"—")+' · '+esc(x.result||"—")+'</strong></div>').join("")+'</div></details>';}
+function formHtml(arr){if(!Array.isArray(arr)||!arr.length)return '<span class="muted">မရရှိသေးပါ</span>';return '<span class="form-pills">'+arr.slice(-5).map(x=>'<span class="form-pill form-'+esc(x)+'">'+esc(x)+'</span>').join("")+'</span>';}
+function formDetailsHtml(rows){if(!Array.isArray(rows)||!rows.length)return '';return '<details class="form-details"><summary>နောက်ဆုံး ၅ ပွဲ အသေးစိတ်ကြည့်ရန်</summary><div class="form-details-list">'+rows.slice().reverse().map(x=>'<div class="form-detail-row"><span>'+fmtDate(x.date)+' · '+(x.venue==="Home"?"vs ":"at ")+esc(x.opponent||"Unknown")+' <small>('+esc(x.competition||"") +')</small></span><strong>'+esc(x.goalsFor??"—")+'–'+esc(x.goalsAgainst??"—")+' · '+esc(x.result||"—")+'</strong></div>').join("")+'</div></details>';}
 function hasStats(t){return Number.isFinite(Number(t.gfAvg))&&Number.isFinite(Number(t.gaAvg))&&Number(t.played)>0;}
 function poisson(l,k){let f=1;for(let i=2;i<=k;i++)f*=i;return Math.pow(l,k)*Math.exp(-l)/f;}
 function predict(m){
@@ -128,20 +134,20 @@ function predict(m){
 }
 function filteredMatches(){
  const q=$("searchInput").value.trim().toLowerCase(),date=$("dateFilter").value,type=$("typeFilter").value;
- return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||dateKeyInYangon(m.utcDate)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
+ return MATCHES.filter(m=>(selectedလိဂ်==="ALL"||m.competitionCode===selectedလိဂ်)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||dateKeyInYangon(m.utcDate)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
 }
-function renderLeagues(){
+function renderလိဂ်s(){
  const counts={};MATCHES.forEach(m=>{const k=m.competitionCode||m.competition||"Other";counts[k]=(counts[k]||0)+1;});
  const names={};MATCHES.forEach(m=>names[m.competitionCode||m.competition||"Other"]=m.competition||m.competitionCode||"Other");
  const keys=Object.keys(counts).sort((a,b)=>String(names[a]).localeCompare(String(names[b])));
- $("leagueList").innerHTML='<button class="league-option '+(selectedLeague==="ALL"?"active":"")+'" data-league="ALL"><span>All competitions</span><span class="count">'+MATCHES.length+'</span></button>'+keys.map(k=>'<button class="league-option '+(selectedLeague===k?"active":"")+'" data-league="'+esc(k)+'"><span>'+esc(names[k])+'</span><span class="count">'+counts[k]+'</span></button>').join("");
- document.querySelectorAll("[data-league]").forEach(b=>b.addEventListener("click",()=>{selectedLeague=b.dataset.league;renderLeagues();renderMatches();}));
+ $("leagueList").innerHTML='<button class="league-option '+(selectedလိဂ်==="ALL"?"active":"")+'" data-league="ALL"><span>ပြိုင်ပွဲအားလုံး</span><span class="count">'+MATCHES.length+'</span></button>'+keys.map(k=>'<button class="league-option '+(selectedလိဂ်===k?"active":"")+'" data-league="'+esc(k)+'"><span>'+esc(names[k])+'</span><span class="count">'+counts[k]+'</span></button>').join("");
+ document.querySelectorAll("[data-league]").forEach(b=>b.addEventListener("click",()=>{selectedလိဂ်=b.dataset.league;renderလိဂ်s();renderMatches();}));
 }
 function renderMatches(){
  const list=filteredMatches();$("matchCount").textContent=list.length+" matches";$("fixtureSub").textContent=list.length+" fixtures · select one for details";
  if(!list.some(m=>String(m.id)===String(selectedId)))selectedId=list.length?list[0].id:null;
- if(!list.length){$("matchList").innerHTML='<div class="empty">No fixtures match these filters.</div>';$("detailPanel").innerHTML='<div class="empty">No match selected.</div>';return;}
- $("matchList").innerHTML=list.map(m=>{const p=predict(m),active=String(m.id)===String(selectedId),label=m.status==="FINISHED"?(m.score?.home??"–")+" : "+(m.score?.away??"–"):(p.available?"Model "+p.best.hg+"–"+p.best.ag:"Analysis pending");return '<button class="match-card '+(active?"active":"")+'" data-match="'+esc(m.id)+'"><div class="match-meta"><span>'+fmtDate(m.utcDate)+'</span><span>'+esc(competitionLabel(m.competitionCode,m.competition))+'</span></div><div class="match-teams"><span class="team-inline home">'+crest(m.homeId,m.home)+'<span class="team-label">'+esc(m.home)+'</span></span><span class="vs">VS</span><span class="team-inline away">'+crest(m.awayId,m.away)+'<span class="team-label">'+esc(m.away)+'</span></span></div><div class="match-bottom"><span>'+esc(m.status||"SCHEDULED")+'</span><strong>'+esc(label)+'</strong></div></button>';}).join("");
+ if(!list.length){$("matchList").innerHTML='<div class="empty">ရွေးချယ်ထားသော စစ်ထုတ်မှုနှင့် ကိုက်ညီသည့်ပွဲ မရှိပါ။</div>';$("detailPanel").innerHTML='<div class="empty">ပွဲရွေးချယ်ထားခြင်း မရှိသေးပါ။</div>';return;}
+ $("matchList").innerHTML=list.map(m=>{const p=predict(m),active=String(m.id)===String(selectedId),label=m.status==="FINISHED"?(m.score?.home??"–")+" : "+(m.score?.away??"–"):(p.available?"Model "+p.best.hg+"–"+p.best.ag:"သုံးသပ်ချက် စောင့်ဆိုင်းနေသည်");return '<button class="match-card '+(active?"active":"")+'" data-match="'+esc(m.id)+'"><div class="match-meta"><span>'+fmtDate(m.utcDate)+'</span><span>'+esc(competitionLabel(m.competitionCode,m.competition))+'</span></div><div class="match-teams"><span class="team-inline home">'+crest(m.homeId,m.home)+'<span class="team-label">'+esc(m.home)+'</span></span><span class="vs">VS</span><span class="team-inline away">'+crest(m.awayId,m.away)+'<span class="team-label">'+esc(m.away)+'</span></span></div><div class="match-bottom"><span>'+esc(m.status||"SCHEDULED")+'</span><strong>'+esc(label)+'</strong></div></button>';}).join("");
  document.querySelectorAll("[data-match]").forEach(b=>b.addEventListener("click",()=>{selectedId=b.dataset.match;renderMatches();}));
  renderDetail();
 }
@@ -153,39 +159,47 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
  const last5=Array.isArray(t.last5)?t.last5:[];
  const home5=Array.isArray(t.homeLast5)?t.homeLast5:[];
  const away5=Array.isArray(t.awayLast5)?t.awayLast5:[];
- const isCup=matchContext?.type==="Cup";
+ const isဖလားပြိုင်ပွဲ=matchContext?.type==="ဖလားပြိုင်ပွဲ";
  const competitionStanding=standing?.rank
    ? "#"+esc(standing.rank)+" · "+esc(standing.points??"—")+" pts"
-   : isCup
-     ? "Cup stage · "+esc(matchContext?.stage||matchContext?.matchday||"Unavailable")
-     : "Unavailable for this competition";
+   : isဖလားပြိုင်ပွဲ
+     ? "ဖလားပြိုင်ပွဲ stage · "+esc(matchContext?.stage||matchContext?.matchday||"မရရှိသေးပါ")
+     : "ဤပြိုင်ပွဲအတွက် မရရှိသေးပါ";
  const stats=standing&&Number(standing.played)>0&&Number.isFinite(Number(standing.gfAvg))&&Number.isFinite(Number(standing.gaAvg));
- let availability='<span class="status missing">Not checked / unavailable</span>';
- if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">Checked by provider</span>';
+ let availability='<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
+ if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">ဒေတာရင်းမြစ်မှ စစ်ဆေးပြီး</span>';
  if(inj.length||sus.length)availability='<span class="status missing">'+(inj.length+sus.length)+' unavailable records</span>';
- return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("Last 5 form",formHtml(last5))+formDetailsHtml(t.last5Details)+line("Home form",formHtml(home5))+line("Away form",formHtml(away5))+line(isCup?"Competition stage":"Competition position",competitionStanding)+line("Goals for / against per game",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"Unavailable")+line("Injury / suspension",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
+ return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line(isဖလားပြိုင်ပွဲ?"ပြိုင်ပွဲအဆင့်":"Competition position",competitionStanding)+line("Goals for / against per game",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
 }
-function renderDetail(){
+
+function predictorScoreHtml(m){
+ const h=DATA?.predictionHistory?.find(x=>String(x.matchId)===String(m.id));
+ if(!h)return '<div class="predictor-score-card"><strong>ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">ဤပွဲအတွက် မူလခန့်မှန်းချက်ကို မသိမ်းထားနိုင်ခဲ့ပါ။ နောက်လာမည့်ပွဲများမှ စတင်မှတ်တမ်းတင်ပါမည်။</div></div>';
+ const p=h.prediction?.score||{}, a=h.actualScore||{};
+ const label=h.exactScore?'ဂိုးရလဒ် အတိအကျမှန်':h.resultCorrect?'နိုင် / သရေ / ရှုံး မှန်':'ရလဒ် မမှန်';
+ return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် '+(p.home??'—')+' – '+(p.away??'—')+'　|　ရလဒ်အမှန် '+(a.home??'—')+' – '+(a.away??'—')+'</div></div><div class="predictor-score-number">'+h.predictorScore+'/100</div></div><span class="predictor-score-badge">'+label+'</span></div>';
+}
+\nfunction renderDetail(){
  const m=MATCHES.find(x=>String(x.id)===String(selectedId));if(!m)return;
  const h=teamFor(m),a=awayFor(m),p=predict(m),finished=m.status==="FINISHED";
  $("selectedComp").textContent=m.competition||"Competition";
  const score=finished&&m.score?m.score.home+" – "+m.score.away:(p.available?p.best.hg+" – "+p.best.ag:"—");
  const homeStanding=h.standingsByCompetition?.[m.competitionCode]||(h.leagueCode===m.competitionCode?{rank:h.leagueRank}:null);
  const awayStanding=a.standingsByCompetition?.[m.competitionCode]||(a.leagueCode===m.competitionCode?{rank:a.leagueRank}:null);
- const homeRank=homeStanding?.rank?"#"+esc(homeStanding.rank):(m.type==="Cup"?"Cup stage · "+esc(m.stage||m.matchday||"Unavailable"):"Rank unavailable");
- const awayRank=awayStanding?.rank?"#"+esc(awayStanding.rank):(m.type==="Cup"?"Cup stage · "+esc(m.stage||m.matchday||"Unavailable"):"Rank unavailable");
- let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">Model estimate only. Expected goals (model λ): '+p.modelHome.toFixed(2)+' – '+p.modelAway.toFixed(2)+'. These are not provider-supplied real xG values.</div>':'<div class="data-note">Prediction unavailable: '+esc(p.reason)+' No fallback team averages are being invented.</div>';
+ const homeRank=homeStanding?.rank?"#"+esc(homeStanding.rank):(m.type==="ဖလားပြိုင်ပွဲ"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
+ const awayRank=awayStanding?.rank?"#"+esc(awayStanding.rank):(m.type==="ဖလားပြိုင်ပွဲ"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
+ let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">Model အခြေပြု ခန့်မှန်းချက်သာ ဖြစ်သည်။ ခန့်မှန်းဂိုး (Model λ): '+p.modelHome.toFixed(2)+' – '+p.modelAway.toFixed(2)+'. ဤတန်ဖိုးများသည် ဒေတာရင်းမြစ်မှ ရရှိသော အမှန်တကယ် xG မဟုတ်ပါ။</div>':'<div class="data-note">ခန့်မှန်းချက် မရရှိနိုင်ပါ: '+esc(p.reason)+' အသင်းပျမ်းမျှကိန်းဂဏန်းများကို အစားထိုးဖန်တီးမထားပါ။</div>';
  const cov=m.dataCoverage||{},h2hRows=Array.isArray(m.h2hRecent)?m.h2hRecent:(Array.isArray(m.h2h)?m.h2h:[]),h2hOk=Boolean(cov.h2h)||h2hRows.length>0;
  let h2h=h2hOk?h2hRows.slice(0,5).map(x=>line(fmtDate(x.date,{day:"2-digit",month:"short",year:"numeric"}),esc(x.home)+" "+esc(x.score?.home??"–")+" – "+esc(x.score?.away??"–")+" "+esc(x.away))).join(""):'<span class="status missing">H2H data unavailable</span>';
- const extra=p.available?line("Over 1.5",p.over15.toFixed(1)+"%")+line("Over 2.5",p.over25.toFixed(1)+"%")+line("Over 3.5",p.over35.toFixed(1)+"%")+line("Both teams to score",p.btts.toFixed(1)+"%"):'<span class="muted small">Insufficient data to calculate these markets.</span>';
- $("detailPanel").innerHTML='<div class="match-hero"><div class="match-hero-top"><span>'+fmtDate(m.utcDate)+' · '+esc(competitionLabel(m.competitionCode,m.competition))+'</span><span class="status">'+esc(m.status||"SCHEDULED")+'</span></div><div class="teams-hero"><div>'+crest(m.homeId,m.home,true)+'<div class="team-name">'+esc(m.home)+'</div><div class="team-caption">HOME · '+homeRank+'</div></div><div><div class="versus">'+(finished?"FULL TIME":"VS")+'</div><div class="pred-score">'+esc(score)+'</div><div class="pred-caption">'+(finished?"Actual result":p.available?"Model scoreline":"No prediction")+'</div></div><div>'+crest(m.awayId,m.away,true)+'<div class="team-name">'+esc(m.away)+'</div><div class="team-caption">AWAY · '+awayRank+'</div></div></div>'+(!finished?prediction:'<div class="notice">This fixture is finished. The displayed score is the recorded result; no pre-match prediction is presented as current.</div>')+'</div><div class="tabbar"><button class="tab active" data-tab="overview">Team form</button><button class="tab" data-tab="h2h">Head to head</button><button class="tab" data-tab="markets">Goal markets</button><button class="tab" data-tab="stats">Match stats</button></div><div id="tabContent"><div class="detail-grid">'+teamPanel(m.home,h,"Home",m.competitionCode,m) + teamPanel(m.away,a,"Away",m.competitionCode,m)+'</div></div>';
- document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));const target=$("tabContent");if(b.dataset.tab==="overview")target.innerHTML='<div class="detail-grid">'+teamPanel(m.home,h,"Home",m.competitionCode,m)+teamPanel(m.away,a,"Away",m.competitionCode,m)+'</div>';else if(b.dataset.tab==="h2h")target.innerHTML='<div class="subpanel"><h4>Last five meetings</h4>'+h2h+'</div>';else if(b.dataset.tab==="markets")target.innerHTML='<div class="subpanel"><h4>Goal markets · model probabilities</h4>'+extra+'<p class="muted small">Probabilities are model estimates based on available goals-for / goals-against averages.</p></div>';else target.innerHTML='<div class="subpanel"><h4>Shots · Corners · Cards · Real xG</h4><span class="status missing">Provider statistics unavailable in current data feed</span><p class="muted small">These fields will appear when a connected source supplies match-level statistics. Model expected goals are shown separately above.</p></div>';}));
+ const extra=p.available?line("Over 1.5",p.over15.toFixed(1)+"%")+line("Over 2.5",p.over25.toFixed(1)+"%")+line("Over 3.5",p.over35.toFixed(1)+"%")+line("Both teams to score",p.btts.toFixed(1)+"%"):'<span class="muted small">ဤခန့်မှန်းချက်များကို တွက်ချက်ရန် ဒေတာမလုံလောက်ပါ။</span>';
+ $("detailPanel").innerHTML='<div class="match-hero"><div class="match-hero-top"><span>'+fmtDate(m.utcDate)+' · '+esc(competitionLabel(m.competitionCode,m.competition))+'</span><span class="status">'+esc(m.status||"SCHEDULED")+'</span></div><div class="teams-hero"><div>'+crest(m.homeId,m.home,true)+'<div class="team-name">'+esc(m.home)+'</div><div class="team-caption">HOME · '+homeRank+'</div></div><div><div class="versus">'+(finished?"FULL TIME":"VS")+'</div><div class="pred-score">'+esc(score)+'</div><div class="pred-caption">'+(finished?"Actual result":p.available?"Model scoreline":"ခန့်မှန်းချက်မရှိပါ")+'</div></div><div>'+crest(m.awayId,m.away,true)+'<div class="team-name">'+esc(m.away)+'</div><div class="team-caption">AWAY · '+awayRank+'</div></div></div>'+(!finished?prediction:predictorScoreHtml(m))+'</div><div class="tabbar"><button class="tab active" data-tab="overview">အသင်းခြေစွမ်း</button><button class="tab" data-tab="h2h">ထိပ်တိုက်တွေ့ဆုံမှု</button><button class="tab" data-tab="markets">ဂိုးအရေအတွက် ခန့်မှန်းချက်</button><button class="tab" data-tab="stats">ပွဲအချက်အလက်</button></div><div id="tabContent"><div class="detail-grid">'+teamPanel(m.home,h,"Home",m.competitionCode,m) + teamPanel(m.away,a,"Away",m.competitionCode,m)+'</div></div>';
+ document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));const target=$("tabContent");if(b.dataset.tab==="overview")target.innerHTML='<div class="detail-grid">'+teamPanel(m.home,h,"Home",m.competitionCode,m)+teamPanel(m.away,a,"Away",m.competitionCode,m)+'</div>';else if(b.dataset.tab==="h2h")target.innerHTML='<div class="subpanel"><h4>နောက်ဆုံး ၅ ကြိမ် ထိပ်တိုက်တွေ့ဆုံမှု</h4>'+h2h+'</div>';else if(b.dataset.tab==="markets")target.innerHTML='<div class="subpanel"><h4>ဂိုးအရေအတွက် ခန့်မှန်းချက် · model probabilities</h4>'+extra+'<p class="muted small">ဖြစ်နိုင်ခြေများသည် ရရှိနိုင်သော သွင်းဂိုး / ပေးဂိုး ပျမ်းမျှများအပေါ် အခြေခံထားသည့် Model ခန့်မှန်းချက်များဖြစ်သည်။</p></div>';else target.innerHTML='<div class="subpanel"><h4>ဂိုးကန်ချက် · ထောင့်ကန်ဘော · ကတ် · အမှန်တကယ် xG</h4><span class="status missing">လက်ရှိဒေတာရင်းမြစ်တွင် ပွဲအချက်အလက် မရရှိသေးပါ</span><p class="muted small">These fields will appear when a connected source supplies match-level statistics. Model expected goals are shown separately above.</p></div>';}));
 }
 function renderCoverage(){
  const c=DATA.coverage||{},n=Number(c.matchesInDisplayWindow||MATCHES.length),rows=[
  ["Recent results",c.teamsWithRecentResults,c.teams,"teams"],
  ["Home / away form",c.teamsWithHomeAwayForm,c.teams,"teams"],
- ["League standings",c.teamsWithStandings,c.teams,"teams"],
+ ["လိဂ် standings",c.teamsWithStandings,c.teams,"teams"],
  ["Injury checks",c.teamsWithInjuryChecks,c.teams,"teams"],
  ["H2H checked",c.matchesWithH2HChecked,c.matchesInDisplayWindow,"matches"],
  ["H2H available",c.matchesWithH2H,c.matchesInDisplayWindow,"matches"]
@@ -193,20 +207,20 @@ function renderCoverage(){
  $("coverageList").innerHTML=rows.map(r=>{const v=Number(r[1]||0),total=Number(r[2]||0),pct=total?Math.min(100,v/total*100):0;return '<div><div class="coverage-row"><span>'+r[0]+'</span><strong>'+v+' / '+total+'</strong></div><div class="coverage-bar"><span style="width:'+pct+'%"></span></div></div>';}).join("");
 }
 async function loadData(){
- $("syncText").textContent="Syncing…";
+ $("syncText").textContent="ဒေတာရယူနေသည်…";
  try{
  const res=await fetch("./data.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("HTTP "+res.status);
  DATA=await res.json();TEAMS=DATA.teams||{};MATCHES=Array.isArray(DATA.matches)?DATA.matches:[];
- $("syncText").textContent="Data connected";
+ $("syncText").textContent="ဒေတာချိတ်ဆက်ပြီးပါပြီ";
  if($("metricMatches")) $("metricMatches").textContent=MATCHES.filter(isFuture).length.toLocaleString();
- if($("metricLeagues")) $("metricLeagues").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
+ if($("metricလိဂ်s")) $("metricလိဂ်s").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
  if($("metricTeams")) $("metricTeams").textContent=Object.keys(TEAMS).length.toLocaleString();
  if($("metricInjuries")) $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
  if($("injuryNote")) $("injuryNote").textContent="teams checked · not injury count";
  $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
  $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{timeZone:YANGON_TZ,weekday:"long",day:"2-digit",month:"long"});
- renderDateStrip();renderLeagues();renderMatches();renderCoverage();
- }catch(e){$("syncText").textContent="Data unavailable";$("matchList").innerHTML='<div class="empty">Could not load data.json. Please check the latest GitHub Actions sync.</div>';$("detailPanel").innerHTML='<div class="empty">Match analysis is unavailable until data.json loads.</div>';}
+ renderDateStrip();renderလိဂ်s();renderMatches();renderCoverage();
+ }catch(e){$("syncText").textContent="ဒေတာမရရှိနိုင်ပါ";$("matchList").innerHTML='<div class="empty">ဒေတာဖိုင်ကို ဖွင့်မရပါ။ GitHub Actions ၏ နောက်ဆုံး Sync အခြေအနေကို စစ်ဆေးပါ။</div>';$("detailPanel").innerHTML='<div class="empty">ဒေတာဖိုင် မရရှိမချင်း ပွဲသုံးသပ်ချက်ကို မပြသနိုင်ပါ။</div>';}
 }
 $("searchInput").addEventListener("input",renderMatches);$("dateFilter").addEventListener("change",renderMatches);$("typeFilter").addEventListener("change",renderMatches);$("refreshBtn").addEventListener("click",loadData);
 document.querySelectorAll("[data-scroll]").forEach(b=>b.addEventListener("click",()=>{document.getElementById(b.dataset.scroll).scrollIntoView({behavior:"smooth",block:"start"});document.querySelectorAll(".nav-link").forEach(x=>x.classList.toggle("active",x===b));}));

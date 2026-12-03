@@ -179,7 +179,8 @@ function predictorScoreHtml(m){
  const label=h.exactScore?'ဂိုးရလဒ် အတိအကျမှန်':h.resultCorrect?'နိုင် / သရေ / ရှုံး မှန်':'ရလဒ် မမှန်';
  return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် '+(p.home??'—')+' – '+(p.away??'—')+'　|　ရလဒ်အမှန် '+(a.home??'—')+' – '+(a.away??'—')+'</div></div><div class="predictor-score-number">'+h.predictorScore+'/100</div></div><span class="predictor-score-badge">'+label+'</span></div>';
 }
-\nfunction renderDetail(){
+
+function renderDetail(){
  const m=MATCHES.find(x=>String(x.id)===String(selectedId));if(!m)return;
  const h=teamFor(m),a=awayFor(m),p=predict(m),finished=m.status==="FINISHED";
  $("selectedComp").textContent=m.competition||"Competition";

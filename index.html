@@ -123,6 +123,12 @@ function formDetailsHtml(rows){if(!Array.isArray(rows)||!rows.length)return '';r
 function hasStats(t){return Number.isFinite(Number(t.gfAvg))&&Number.isFinite(Number(t.gaAvg))&&Number(t.played)>0;}
 function poisson(l,k){let f=1;for(let i=2;i<=k;i++)f*=i;return Math.pow(l,k)*Math.exp(-l)/f;}
 function predict(m){
+ // Prefer the immutable pre-match snapshot; never recalculate a saved prediction after results/form update.
+ const saved=m.prediction;
+ if(saved?.score&&saved?.probabilities){
+  const p=saved.probabilities, eg=saved.modelExpectedGoals||{};
+  return {available:true,home:Number(p.home)||0,draw:Number(p.draw)||0,away:Number(p.away)||0,over15:Number(p.over15)||0,over25:Number(p.over25)||0,over35:Number(p.over35)||0,btts:Number(p.btts)||0,best:{hg:saved.score.home,ag:saved.score.away,p:0},modelHome:Number(eg.home)||0,modelAway:Number(eg.away)||0};
+ }
  const h=teamFor(m),a=awayFor(m);
  if(!hasStats(h)||!hasStats(a))return {available:false,reason:"Not enough verified scoring data for both teams."};
  const lh=Math.max(.15,(Number(h.gfAvg)+Number(a.gaAvg))/2*1.10);

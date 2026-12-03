@@ -238,16 +238,28 @@ def collect_standings(competitions, teams_map):
                 played = int(row.get("playedGames") or 0)
                 gf = row.get("goalsFor")
                 ga = row.get("goalsAgainst")
-                item.update({
-                    "leagueCode": code,
-                    "leagueName": comp_name,
-                    "leagueRank": row.get("position"),
-                    "leaguePoints": row.get("points"),
+                standing_record = {
+                    "competitionCode": code,
+                    "competitionName": comp_name,
+                    "rank": row.get("position"),
+                    "points": row.get("points"),
                     "played": played,
                     "gfAvg": round(gf / played, 2) if played and isinstance(gf, (int, float)) else None,
                     "gaAvg": round(ga / played, 2) if played and isinstance(ga, (int, float)) else None,
-                })
-                item["dataCoverage"]["standings"] = True
+                }
+                item.setdefault("standingsByCompetition", {})[code] = standing_record
+                # Keep primary team statistics domestic-league-only.
+                if comp.get("type") == "LEAGUE":
+                    item.update({
+                        "leagueCode": code,
+                        "leagueName": comp_name,
+                        "leagueRank": standing_record["rank"],
+                        "leaguePoints": standing_record["points"],
+                        "played": played,
+                        "gfAvg": standing_record["gfAvg"],
+                        "gaAvg": standing_record["gaAvg"],
+                    })
+                    item["dataCoverage"]["standings"] = True
 
 
 def collect_matches(competitions, teams_map, now):
@@ -256,6 +268,7 @@ def collect_matches(competitions, teams_map, now):
     matches = []
     seen_ids = set()
     results_by_team = {}
+    results_by_team_comp = {}
     schedule_by_team = {}
 
     for comp in competitions:
@@ -307,6 +320,8 @@ def collect_matches(competitions, teams_map, now):
                 a_result = "W" if away_goals > home_goals else "L" if away_goals < home_goals else "D"
                 results_by_team.setdefault(home_id, []).append((dt, h_result, "Home", mid, away_id))
                 results_by_team.setdefault(away_id, []).append((dt, a_result, "Away", mid, home_id))
+                results_by_team_comp.setdefault(home_id, {}).setdefault(code, []).append((dt, h_result, "Home"))
+                results_by_team_comp.setdefault(away_id, {}).setdefault(code, []).append((dt, a_result, "Away"))
 
             if status in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED") and dt >= now:
                 schedule_by_team.setdefault(home_id, []).append((dt, utc_date, mid, away_name, comp_name, "Home"))
@@ -317,6 +332,14 @@ def collect_matches(competitions, teams_map, now):
         team["last5"] = [r[1] for r in rows[-5:]]
         team["homeLast5"] = [r[1] for r in rows if r[2] == "Home"][-5:]
         team["awayLast5"] = [r[1] for r in rows if r[2] == "Away"][-5:]
+        team["last5ByCompetition"] = {}
+        team["homeLast5ByCompetition"] = {}
+        team["awayLast5ByCompetition"] = {}
+        for comp_code, comp_rows in results_by_team_comp.get(tid, {}).items():
+            comp_rows.sort(key=lambda x: x[0])
+            team["last5ByCompetition"][comp_code] = [r[1] for r in comp_rows[-5:]]
+            team["homeLast5ByCompetition"][comp_code] = [r[1] for r in comp_rows if r[2] == "Home"][-5:]
+            team["awayLast5ByCompetition"][comp_code] = [r[1] for r in comp_rows if r[2] == "Away"][-5:]
         team["dataCoverage"]["recentResults"] = bool(rows)
         team["dataCoverage"]["homeAwayForm"] = bool(rows)
 
@@ -363,6 +386,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
     af_team_map = {}
     af_team_leagues = {}
     league_team_ids = {}
+    af_diagnostics = {"teamLookups": {}, "injuryLookups": {}}
     previous_matches = {
         str(m.get("id")): m for m in (previous_data or {}).get("matches", [])
         if m.get("id")
@@ -375,6 +399,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         teams_payload = af_get(f"/teams?league={league_id}&season={season}")
         if teams_payload and isinstance(teams_payload.get("response"), list):
             league_team_ids[league_id] = set()
+            af_diagnostics["teamLookups"][str(league_id)] = {"providerTeams": len(teams_payload["response"]), "matchedTeams": 0}
             for row in teams_payload["response"]:
                 info = row.get("team") or {}
                 af_id = info.get("id")
@@ -384,6 +409,9 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
                     af_team_map[tid] = af_id
                     af_team_leagues.setdefault(tid, set()).add(league_id)
                     league_team_ids[league_id].add(tid)
+                    af_diagnostics["teamLookups"][str(league_id)]["matchedTeams"] += 1
+        elif teams_payload is not None:
+            af_diagnostics["teamLookups"][str(league_id)] = {"providerTeams": None, "matchedTeams": 0, "invalidResponse": True}
 
     # Injury endpoint returns both injured and suspended / questionable players.
     # Track a successful empty response separately from an unsupported/failed lookup.
@@ -395,7 +423,9 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
             continue
         rows = payload.get("response")
         if not isinstance(rows, list):
+            af_diagnostics["injuryLookups"][str(league_id)] = {"validResponse": False, "matchedTeams": len(league_team_ids.get(league_id, set()))}
             continue
+        af_diagnostics["injuryLookups"][str(league_id)] = {"validResponse": True, "providerRecords": len(rows), "matchedTeams": len(league_team_ids.get(league_id, set()))}
         for tid in league_team_ids.get(league_id, set()):
             team = teams_map[tid]
             team["injuryLookup"] = "checked_empty"
@@ -494,6 +524,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         match["dataCoverage"] = match.get("dataCoverage") or {}
         match["dataCoverage"]["h2h"] = bool(records)
 
+    REQUEST_STATS["apiFootball"]["diagnostics"] = af_diagnostics
     print(
         f"API-Football enrichment: team mappings={len(af_team_map)}, "
         f"H2H calls={h2h_used}, injury leagues checked="

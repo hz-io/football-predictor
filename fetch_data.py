@@ -133,7 +133,9 @@ def normalize_team_name(name):
         "racingdesantander": "santander",
         "deportivolacoruna": "deportivo",
         "deportivodelacoruna": "deportivo",
+        "deportivocoruna": "deportivo",
         "rcdeportivo": "deportivo",
+        "rcdeportivodelacoruna": "deportivo",
     }
     return aliases.get(value, value)
 

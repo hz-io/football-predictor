@@ -17,7 +17,7 @@ AF_BASE = "https://v3.football.api-sports.io"
 
 # Preferred competitions are requested first. Additional competitions are discovered
 # from football-data.org when the token has access to them.
-PREFERRED_COMPETITIONS = ["PL", "PD", "BL1", "SA", "FL1", "CL"]
+PREFERRED_COMPETITIONS = ["PL", "PD", "CDR", "BL1", "SA", "FL1", "CL"]
 FD_MAX_COMPETITIONS = max(1, int(os.environ.get("FD_MAX_COMPETITIONS", "12")))
 H2H_CACHE_DAYS = max(1, int(os.environ.get("H2H_CACHE_DAYS", "7")))
 H2H_MAX_REQUESTS = max(0, int(os.environ.get("H2H_MAX_REQUESTS_PER_RUN", "8")))
@@ -289,7 +289,7 @@ def collect_matches(competitions, teams_map, now):
         if not payload or not isinstance(payload.get("matches"), list):
             continue
         comp_name = (payload.get("competition") or {}).get("name") or comp["name"]
-        is_cup = (comp.get("type") == "CUP") or code == "CL"
+        is_cup = (comp.get("type") == "CUP") or code in ("CL", "CDR")
 
         for match in payload["matches"]:
             mid = str(match.get("id") or "")
@@ -617,7 +617,7 @@ def main():
         print("WARNING: FOOTBALL_DATA_API_KEY is not configured.")
 
     competitions = discover_competitions() if FD_API_KEY else [
-        {"code": code, "name": code, "type": "CUP" if code == "CL" else "LEAGUE"}
+        {"code": code, "name": code, "type": "CUP" if code in ("CL", "CDR") else "LEAGUE"}
         for code in PREFERRED_COMPETITIONS
     ]
     print("Competitions selected:", ", ".join(x["code"] for x in competitions))

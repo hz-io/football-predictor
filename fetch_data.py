@@ -613,6 +613,118 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         f"{sum(1 for t in teams_map.values() if t['dataCoverage']['injuriesChecked'])}"
     )
 
+
+def poisson_probability(lam, goals):
+    value = 1.0
+    for n in range(2, goals + 1):
+        value *= n
+    return (lam ** goals) * __import__("math").exp(-lam) / value
+
+
+def build_prediction_snapshot(match, teams_map, created_at):
+    """Freeze the pre-match model output so later result updates cannot rewrite it."""
+    home = teams_map.get(str(match.get("homeId")), {})
+    away = teams_map.get(str(match.get("awayId")), {})
+    required = (home.get("gfAvg"), home.get("gaAvg"), away.get("gfAvg"), away.get("gaAvg"))
+    try:
+        values = [float(x) for x in required]
+        if int(home.get("played") or 0) <= 0 or int(away.get("played") or 0) <= 0:
+            return None
+        if not all(__import__("math").isfinite(x) for x in values):
+            return None
+    except (TypeError, ValueError):
+        return None
+
+    hgf, hga, agf, aga = values
+    lam_home = max(0.15, (hgf + aga) / 2 * 1.10)
+    lam_away = max(0.15, (agf + hga) / 2 * 0.94)
+    home_win = draw = away_win = over15 = over25 = over35 = btts = 0.0
+    best = {"home": 0, "away": 0, "probability": 0.0}
+    for hg in range(8):
+        for ag in range(8):
+            probability = poisson_probability(lam_home, hg) * poisson_probability(lam_away, ag)
+            if hg > ag:
+                home_win += probability
+            elif hg == ag:
+                draw += probability
+            else:
+                away_win += probability
+            if hg + ag >= 2:
+                over15 += probability
+            if hg + ag >= 3:
+                over25 += probability
+            if hg + ag >= 4:
+                over35 += probability
+            if hg > 0 and ag > 0:
+                btts += probability
+            if probability > best["probability"]:
+                best = {"home": hg, "away": ag, "probability": probability}
+
+    total = home_win + draw + away_win or 1.0
+    return {
+        "createdAt": created_at,
+        "model": "poisson-v1",
+        "score": {"home": best["home"], "away": best["away"]},
+        "probabilities": {
+            "home": round(home_win / total * 100, 3),
+            "draw": round(draw / total * 100, 3),
+            "away": round(away_win / total * 100, 3),
+            "over15": round(over15 * 100, 3),
+            "over25": round(over25 * 100, 3),
+            "over35": round(over35 * 100, 3),
+            "btts": round(btts * 100, 3),
+        },
+        "modelExpectedGoals": {"home": round(lam_home, 3), "away": round(lam_away, 3)},
+    }
+
+
+def finalize_prediction_history(display_matches, previous_data, teams_map, now):
+    previous_by_id = {
+        str(m.get("id")): m for m in (previous_data or {}).get("matches", [])
+        if m.get("id")
+    }
+    history_by_id = {
+        str(item.get("matchId")): item
+        for item in (previous_data or {}).get("predictionHistory", [])
+        if item.get("matchId")
+    }
+
+    for match in display_matches:
+        mid = str(match.get("id") or "")
+        old = previous_by_id.get(mid, {})
+        prediction = old.get("prediction") or history_by_id.get(mid, {}).get("prediction")
+        if prediction:
+            match["prediction"] = prediction
+        elif match.get("status") not in ("FINISHED", "CANCELLED", "POSTPONED", "SUSPENDED"):
+            prediction = build_prediction_snapshot(match, teams_map, now.isoformat())
+            if prediction:
+                match["prediction"] = prediction
+
+        if match.get("status") == "FINISHED" and prediction:
+            score = match.get("score") or {}
+            actual_home, actual_away = score.get("home"), score.get("away")
+            if actual_home is None or actual_away is None:
+                continue
+            predicted = prediction.get("score") or {}
+            exact = predicted.get("home") == actual_home and predicted.get("away") == actual_away
+            predicted_result = "H" if predicted.get("home", 0) > predicted.get("away", 0) else "A" if predicted.get("home", 0) < predicted.get("away", 0) else "D"
+            actual_result = "H" if actual_home > actual_away else "A" if actual_home < actual_away else "D"
+            history_by_id[mid] = {
+                "matchId": mid,
+                "utcDate": match.get("utcDate"),
+                "competition": match.get("competition"),
+                "home": match.get("home"),
+                "away": match.get("away"),
+                "prediction": prediction,
+                "actualScore": {"home": actual_home, "away": actual_away},
+                "predictorScore": 100 if exact else 70 if predicted_result == actual_result else 0,
+                "exactScore": exact,
+                "resultCorrect": predicted_result == actual_result,
+                "gradedAt": now.isoformat(),
+            }
+
+    return sorted(history_by_id.values(), key=lambda x: parse_iso_dt(x.get("utcDate")), reverse=True)
+
 def main():
     now = datetime.now(timezone.utc)
     teams_map = {}
@@ -644,6 +756,7 @@ def main():
     display_matches.sort(key=lambda x: parse_iso_dt(x.get("utcDate")))
 
     enrich_with_api_football(teams_map, display_matches, now, previous_data)
+    prediction_history = finalize_prediction_history(display_matches, previous_data, teams_map, now)
 
     # Ensure no internal provider identifiers leak into the public JSON.
     for team in teams_map.values():
@@ -684,6 +797,7 @@ def main():
         "sourceErrors": SOURCE_ERRORS[:20],
         "teams": teams_map,
         "matches": display_matches,
+        "predictionHistory": prediction_history,
     }
 
     with open("data.json", "w", encoding="utf-8") as output_file:

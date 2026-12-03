@@ -93,7 +93,7 @@ function addCalendarDays(key,days){
  const [y,m,d]=key.split("-").map(Number);
  return new Date(Date.UTC(y,m-1,d+days)).toISOString().slice(0,10);
 }
-let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedလိဂ်="ALL",selectedDate=dateKeyInYangon(new Date());
+let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=dateKeyInYangon(new Date());
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier လိဂ်",CL:"UEFA Champions လိဂ်"};
@@ -134,14 +134,14 @@ function predict(m){
 }
 function filteredMatches(){
  const q=$("searchInput").value.trim().toLowerCase(),date=$("dateFilter").value,type=$("typeFilter").value;
- return MATCHES.filter(m=>(selectedလိဂ်==="ALL"||m.competitionCode===selectedလိဂ်)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||dateKeyInYangon(m.utcDate)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
+ return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||dateKeyInYangon(m.utcDate)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
 }
-function renderလိဂ်s(){
+function renderLeagues(){
  const counts={};MATCHES.forEach(m=>{const k=m.competitionCode||m.competition||"Other";counts[k]=(counts[k]||0)+1;});
  const names={};MATCHES.forEach(m=>names[m.competitionCode||m.competition||"Other"]=m.competition||m.competitionCode||"Other");
  const keys=Object.keys(counts).sort((a,b)=>String(names[a]).localeCompare(String(names[b])));
- $("leagueList").innerHTML='<button class="league-option '+(selectedလိဂ်==="ALL"?"active":"")+'" data-league="ALL"><span>ပြိုင်ပွဲအားလုံး</span><span class="count">'+MATCHES.length+'</span></button>'+keys.map(k=>'<button class="league-option '+(selectedလိဂ်===k?"active":"")+'" data-league="'+esc(k)+'"><span>'+esc(names[k])+'</span><span class="count">'+counts[k]+'</span></button>').join("");
- document.querySelectorAll("[data-league]").forEach(b=>b.addEventListener("click",()=>{selectedလိဂ်=b.dataset.league;renderလိဂ်s();renderMatches();}));
+ $("leagueList").innerHTML='<button class="league-option '+(selectedLeague==="ALL"?"active":"")+'" data-league="ALL"><span>ပြိုင်ပွဲအားလုံး</span><span class="count">'+MATCHES.length+'</span></button>'+keys.map(k=>'<button class="league-option '+(selectedLeague===k?"active":"")+'" data-league="'+esc(k)+'"><span>'+esc(names[k])+'</span><span class="count">'+counts[k]+'</span></button>').join("");
+ document.querySelectorAll("[data-league]").forEach(b=>b.addEventListener("click",()=>{selectedLeague=b.dataset.league;renderLeagues();renderMatches();}));
 }
 function renderMatches(){
  const list=filteredMatches();$("matchCount").textContent=list.length+" matches";$("fixtureSub").textContent=list.length+" fixtures · select one for details";
@@ -159,17 +159,17 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
  const last5=Array.isArray(t.last5)?t.last5:[];
  const home5=Array.isArray(t.homeLast5)?t.homeLast5:[];
  const away5=Array.isArray(t.awayLast5)?t.awayLast5:[];
- const isဖလားပြိုင်ပွဲ=matchContext?.type==="ဖလားပြိုင်ပွဲ";
+ const isCup=matchContext?.type==="Cup";
  const competitionStanding=standing?.rank
    ? "#"+esc(standing.rank)+" · "+esc(standing.points??"—")+" pts"
-   : isဖလားပြိုင်ပွဲ
+   : isCup
      ? "ဖလားပြိုင်ပွဲ stage · "+esc(matchContext?.stage||matchContext?.matchday||"မရရှိသေးပါ")
      : "ဤပြိုင်ပွဲအတွက် မရရှိသေးပါ";
  const stats=standing&&Number(standing.played)>0&&Number.isFinite(Number(standing.gfAvg))&&Number.isFinite(Number(standing.gaAvg));
  let availability='<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
  if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">ဒေတာရင်းမြစ်မှ စစ်ဆေးပြီး</span>';
  if(inj.length||sus.length)availability='<span class="status missing">'+(inj.length+sus.length)+' unavailable records</span>';
- return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line(isဖလားပြိုင်ပွဲ?"ပြိုင်ပွဲအဆင့်":"Competition position",competitionStanding)+line("Goals for / against per game",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
+ return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line(isCup?"ပြိုင်ပွဲအဆင့်":"Competition position",competitionStanding)+line("Goals for / against per game",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
 }
 
 function predictorScoreHtml(m){
@@ -186,8 +186,8 @@ function predictorScoreHtml(m){
  const score=finished&&m.score?m.score.home+" – "+m.score.away:(p.available?p.best.hg+" – "+p.best.ag:"—");
  const homeStanding=h.standingsByCompetition?.[m.competitionCode]||(h.leagueCode===m.competitionCode?{rank:h.leagueRank}:null);
  const awayStanding=a.standingsByCompetition?.[m.competitionCode]||(a.leagueCode===m.competitionCode?{rank:a.leagueRank}:null);
- const homeRank=homeStanding?.rank?"#"+esc(homeStanding.rank):(m.type==="ဖလားပြိုင်ပွဲ"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
- const awayRank=awayStanding?.rank?"#"+esc(awayStanding.rank):(m.type==="ဖလားပြိုင်ပွဲ"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
+ const homeRank=homeStanding?.rank?"#"+esc(homeStanding.rank):(m.type==="Cup"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
+ const awayRank=awayStanding?.rank?"#"+esc(awayStanding.rank):(m.type==="Cup"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
  let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">Model အခြေပြု ခန့်မှန်းချက်သာ ဖြစ်သည်။ ခန့်မှန်းဂိုး (Model λ): '+p.modelHome.toFixed(2)+' – '+p.modelAway.toFixed(2)+'. ဤတန်ဖိုးများသည် ဒေတာရင်းမြစ်မှ ရရှိသော အမှန်တကယ် xG မဟုတ်ပါ။</div>':'<div class="data-note">ခန့်မှန်းချက် မရရှိနိုင်ပါ: '+esc(p.reason)+' အသင်းပျမ်းမျှကိန်းဂဏန်းများကို အစားထိုးဖန်တီးမထားပါ။</div>';
  const cov=m.dataCoverage||{},h2hRows=Array.isArray(m.h2hRecent)?m.h2hRecent:(Array.isArray(m.h2h)?m.h2h:[]),h2hOk=Boolean(cov.h2h)||h2hRows.length>0;
  let h2h=h2hOk?h2hRows.slice(0,5).map(x=>line(fmtDate(x.date,{day:"2-digit",month:"short",year:"numeric"}),esc(x.home)+" "+esc(x.score?.home??"–")+" – "+esc(x.score?.away??"–")+" "+esc(x.away))).join(""):'<span class="status missing">H2H data unavailable</span>';
@@ -213,13 +213,13 @@ async function loadData(){
  DATA=await res.json();TEAMS=DATA.teams||{};MATCHES=Array.isArray(DATA.matches)?DATA.matches:[];
  $("syncText").textContent="ဒေတာချိတ်ဆက်ပြီးပါပြီ";
  if($("metricMatches")) $("metricMatches").textContent=MATCHES.filter(isFuture).length.toLocaleString();
- if($("metricလိဂ်s")) $("metricလိဂ်s").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
+ if($("metricLeagues")) $("metricLeagues").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
  if($("metricTeams")) $("metricTeams").textContent=Object.keys(TEAMS).length.toLocaleString();
  if($("metricInjuries")) $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
  if($("injuryNote")) $("injuryNote").textContent="teams checked · not injury count";
  $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
  $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{timeZone:YANGON_TZ,weekday:"long",day:"2-digit",month:"long"});
- renderDateStrip();renderလိဂ်s();renderMatches();renderCoverage();
+ renderDateStrip();renderLeagues();renderMatches();renderCoverage();
  }catch(e){$("syncText").textContent="ဒေတာမရရှိနိုင်ပါ";$("matchList").innerHTML='<div class="empty">ဒေတာဖိုင်ကို ဖွင့်မရပါ။ GitHub Actions ၏ နောက်ဆုံး Sync အခြေအနေကို စစ်ဆေးပါ။</div>';$("detailPanel").innerHTML='<div class="empty">ဒေတာဖိုင် မရရှိမချင်း ပွဲသုံးသပ်ချက်ကို မပြသနိုင်ပါ။</div>';}
 }
 $("searchInput").addEventListener("input",renderMatches);$("dateFilter").addEventListener("change",renderMatches);$("typeFilter").addEventListener("change",renderMatches);$("refreshBtn").addEventListener("click",loadData);

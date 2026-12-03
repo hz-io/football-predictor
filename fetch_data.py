@@ -3,6 +3,7 @@ import os
 import re
 import time
 import hashlib
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
 import urllib.request
@@ -109,6 +110,7 @@ def af_get(path):
 def normalize_team_name(name):
     """Normalize spelling conservatively and apply only explicit, reviewed aliases."""
     value = (name or "").lower().replace("&", " and ")
+    value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
     value = re.sub(r"\b(fc|cf|afc|sc|club)\b", " ", value)
     value = re.sub(r"[^a-z0-9]", "", value)
     aliases = {
@@ -126,6 +128,12 @@ def normalize_team_name(name):
         "bayern": "bayernmunich",
         "rbleipzig": "rasenballsportleipzig",
         "monchengladbach": "borussiamonchengladbach",
+        # Explicit aliases for the LaLiga fixture clubs in football-data.org.
+        "racingsantander": "santander",
+        "racingdesantander": "santander",
+        "deportivolacoruna": "deportivo",
+        "deportivodelacoruna": "deportivo",
+        "rcdeportivo": "deportivo",
     }
     return aliases.get(value, value)
 
@@ -329,11 +337,40 @@ def collect_matches(competitions, teams_map, now):
                 schedule_by_team.setdefault(home_id, []).append((dt, utc_date, mid, away_name, comp_name, "Home"))
                 schedule_by_team.setdefault(away_id, []).append((dt, utc_date, mid, home_name, comp_name, "Away"))
 
+    matches_by_id = {str(match["id"]): match for match in matches}
+
+    def result_detail(team_id, row):
+        match = matches_by_id.get(str(row[3]))
+        if not match:
+            return None
+        is_home = str(match.get("homeId")) == str(team_id)
+        score = match.get("score") or {}
+        goals_for = score.get("home") if is_home else score.get("away")
+        goals_against = score.get("away") if is_home else score.get("home")
+        return {
+            "date": (match.get("utcDate") or "")[:10],
+            "result": row[1],
+            "venue": row[2],
+            "opponent": match.get("away") if is_home else match.get("home"),
+            "opponentId": row[4],
+            "competition": match.get("competition"),
+            "competitionCode": match.get("competitionCode"),
+            "score": score,
+            "goalsFor": goals_for,
+            "goalsAgainst": goals_against,
+            "matchId": str(match.get("id")),
+        }
+
     for tid, team in teams_map.items():
         rows = sorted(results_by_team.get(tid, []), key=lambda x: x[0])
+        home_rows = [r for r in rows if r[2] == "Home"]
+        away_rows = [r for r in rows if r[2] == "Away"]
         team["last5"] = [r[1] for r in rows[-5:]]
-        team["homeLast5"] = [r[1] for r in rows if r[2] == "Home"][-5:]
-        team["awayLast5"] = [r[1] for r in rows if r[2] == "Away"][-5:]
+        team["homeLast5"] = [r[1] for r in home_rows[-5:]]
+        team["awayLast5"] = [r[1] for r in away_rows[-5:]]
+        team["last5Details"] = [d for d in (result_detail(tid, r) for r in rows[-5:]) if d]
+        team["homeLast5Details"] = [d for d in (result_detail(tid, r) for r in home_rows[-5:]) if d]
+        team["awayLast5Details"] = [d for d in (result_detail(tid, r) for r in away_rows[-5:]) if d]
         team["last5ByCompetition"] = {}
         team["homeLast5ByCompetition"] = {}
         team["awayLast5ByCompetition"] = {}
@@ -378,6 +415,15 @@ def collect_matches(competitions, teams_map, now):
     return matches, start_date, end_date
 
 
+def provider_error_summary(payload):
+    errors = (payload or {}).get("errors") or {}
+    if isinstance(errors, dict):
+        return {str(key): str(value)[:180] for key, value in errors.items()}
+    if isinstance(errors, list):
+        return [str(value)[:180] for value in errors[:10]]
+    return str(errors)[:500] if errors else {}
+
+
 def enrich_with_api_football(teams_map, matches, now, previous_data=None):
     if not AF_API_KEY or AF_MAX_REQUESTS <= 0:
         print("API-Football enrichment disabled (missing key or zero request budget).")
@@ -401,7 +447,14 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         teams_payload = af_get(f"/teams?league={league_id}&season={season}")
         if teams_payload and isinstance(teams_payload.get("response"), list):
             league_team_ids[league_id] = set()
-            af_diagnostics["teamLookups"][str(league_id)] = {"providerTeams": len(teams_payload["response"]), "matchedTeams": 0}
+            provider_errors = provider_error_summary(teams_payload)
+            af_diagnostics["teamLookups"][str(league_id)] = {
+                "providerTeams": len(teams_payload["response"]),
+                "matchedTeams": 0,
+                "providerResults": teams_payload.get("results"),
+                "providerErrors": provider_errors,
+                "status": "provider_error" if provider_errors else ("empty_response" if not teams_payload["response"] else "ok"),
+            }
             for row in teams_payload["response"]:
                 info = row.get("team") or {}
                 af_id = info.get("id")
@@ -424,10 +477,26 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         if payload is None:
             continue
         rows = payload.get("response")
+        provider_errors = provider_error_summary(payload)
         if not isinstance(rows, list):
-            af_diagnostics["injuryLookups"][str(league_id)] = {"validResponse": False, "matchedTeams": len(league_team_ids.get(league_id, set()))}
+            af_diagnostics["injuryLookups"][str(league_id)] = {
+                "validResponse": False,
+                "matchedTeams": len(league_team_ids.get(league_id, set())),
+                "providerResults": payload.get("results"),
+                "providerErrors": provider_errors,
+                "status": "invalid_response",
+            }
             continue
-        af_diagnostics["injuryLookups"][str(league_id)] = {"validResponse": True, "providerRecords": len(rows), "matchedTeams": len(league_team_ids.get(league_id, set()))}
+        af_diagnostics["injuryLookups"][str(league_id)] = {
+            "validResponse": not bool(provider_errors),
+            "providerRecords": len(rows),
+            "matchedTeams": len(league_team_ids.get(league_id, set())),
+            "providerResults": payload.get("results"),
+            "providerErrors": provider_errors,
+            "status": "provider_error" if provider_errors else ("empty_response" if not rows else "ok"),
+        }
+        if provider_errors:
+            continue
         for tid in league_team_ids.get(league_id, set()):
             team = teams_map[tid]
             team["injuryLookup"] = "checked_empty"

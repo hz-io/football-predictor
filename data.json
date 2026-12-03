@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:44:15.255599+00:00",
+  "updatedAt": "2026-12-03T07:59:00.173064+00:00",
   "dateRange": {
     "from": "2026-11-30",
     "to": "2027-01-02"
@@ -565,8 +565,8 @@
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -589,10 +589,10 @@
       "gaAvg": 0.93,
       "last5": [
         "L",
-        "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-06",
@@ -666,9 +666,9 @@
       "gfAvg": 1.67,
       "gaAvg": 2.07,
       "last5": [
-        "W",
         "L",
         "W",
+        "L",
         "L",
         "L"
       ],
@@ -2945,7 +2945,7 @@
     {
       "id": "564855",
       "utcDate": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -2954,8 +2954,8 @@
       "awayId": "86",
       "away": "Real Madrid",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       }
     },
     {
@@ -3089,7 +3089,7 @@
     {
       "id": "564857",
       "utcDate": "2026-12-02T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -3098,8 +3098,8 @@
       "awayId": "78",
       "away": "Atleti",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {

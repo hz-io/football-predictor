@@ -33,6 +33,18 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 .team-badge{display:block;width:28px;height:28px;object-fit:contain;flex:0 0 28px;margin:0}.team-badge.large{width:58px;height:58px;flex:0 0 58px;margin:0 auto 10px;padding:4px;background:#fff;border:1px solid #f0c4c8;border-radius:16px}.team-badge.fallback{display:grid;place-items:center;border-radius:9px;background:#fff0f1;border:1px solid #f0c4c8;color:#d92d3a;font-size:10px;font-weight:800}.team-badge.large.fallback{border-radius:16px;font-size:17px}.match-teams .team-inline{display:flex;align-items:center;gap:8px;min-width:0;line-height:1.25}.match-teams .team-inline.home{justify-content:flex-start}.match-teams .team-inline.away{justify-content:flex-end}.match-teams .team-inline .team-label{min-width:0;overflow-wrap:anywhere}.match-teams .vs{white-space:nowrap}
 @media(max-width:760px){.date-strip{gap:6px}.date-item{flex-basis:66px;padding:8px 5px}.date-item .num{font-size:18px}}
 
+
+/* Independent sidebar scrolling */
+.sidebar{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);display:flex;flex-direction:column;gap:12px;min-height:0}
+.sidebar .side-card{margin:0;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#d5a0a4 transparent}
+.sidebar .side-card:first-child{flex:0 0 auto;max-height:190px}
+.sidebar .side-card:nth-child(2){flex:1 1 auto;max-height:calc(100vh - 240px)}
+.league-list{max-height:100%;overflow-y:auto;overscroll-behavior:contain;padding-right:4px;scrollbar-width:thin;scrollbar-color:#d5a0a4 transparent}
+.sidebar .side-card::-webkit-scrollbar,.league-list::-webkit-scrollbar{width:6px}
+.sidebar .side-card::-webkit-scrollbar-thumb,.league-list::-webkit-scrollbar-thumb{background:#e5b7bb;border-radius:8px}
+@media(max-width:1050px){.sidebar{position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;align-items:start}.sidebar .side-card:first-child{max-height:190px}.sidebar .side-card:nth-child(2){max-height:360px}.league-list{max-height:300px}}
+@media(max-width:760px){.sidebar{grid-template-columns:1fr}.sidebar .side-card:first-child{display:block;max-height:160px}.sidebar .side-card:nth-child(2){max-height:300px}.league-list{max-height:245px}}
+
 </style>
 </head>
 <body>
@@ -48,12 +60,7 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 </aside>
 <main class="content">
   <section class="welcome"><div><div class="eyebrow">Season 2026 / 27 · Match intelligence</div><h1>Read the game.<br><span style="color:var(--green)">See what’s next.</span></h1><p>Fixtures, team form and data-led match insights in one place.</p></div><div class="date-chip" id="todayLabel">Matchday</div></section>
-  <section class="stats-grid">
-    <div class="metric"><div class="metric-label">Upcoming fixtures</div><div class="metric-value" id="metricMatches">—</div><div class="metric-note">In current data window</div></div>
-    <div class="metric"><div class="metric-label">Competitions</div><div class="metric-value" id="metricLeagues">—</div><div class="metric-note">Discovered from sources</div></div>
-    <div class="metric"><div class="metric-label">Teams indexed</div><div class="metric-value" id="metricTeams">—</div><div class="metric-note">Team records in data</div></div>
-    <div class="metric"><div class="metric-label">Injury checks</div><div class="metric-value" id="metricInjuries">—</div><div class="metric-note" id="injuryNote">Coverage status</div></div>
-  </section>
+  
   <section id="fixtures">
     <div class="section-head"><div><div class="eyebrow">Matchday schedule</div><h2>Fixtures & analysis</h2></div><span class="muted small" id="fixtureSub">Select a fixture to inspect its data</span></div>
     <div class="date-strip" id="dateStrip" aria-label="Choose match date"></div><div class="toolbar"><input class="search" id="searchInput" type="search" placeholder="Search team or competition…" autocomplete="off"><select class="filter" id="dateFilter"><option value="upcoming">Upcoming</option><option value="all">All fixtures</option><option value="finished">Finished</option></select><select class="filter" id="typeFilter"><option value="ALL">All types</option><option value="League">League</option><option value="Cup">Cup</option></select></div>
@@ -162,11 +169,11 @@ async function loadData(){
  const res=await fetch("./data.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("HTTP "+res.status);
  DATA=await res.json();TEAMS=DATA.teams||{};MATCHES=Array.isArray(DATA.matches)?DATA.matches:[];
  $("syncText").textContent="Data connected";
- $("metricMatches").textContent=MATCHES.filter(isFuture).length.toLocaleString();
- $("metricLeagues").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
- $("metricTeams").textContent=Object.keys(TEAMS).length.toLocaleString();
- $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
- $("injuryNote").textContent="teams checked · not injury count";
+ if($("metricMatches")) $("metricMatches").textContent=MATCHES.filter(isFuture).length.toLocaleString();
+ if($("metricLeagues")) $("metricLeagues").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
+ if($("metricTeams")) $("metricTeams").textContent=Object.keys(TEAMS).length.toLocaleString();
+ if($("metricInjuries")) $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
+ if($("injuryNote")) $("injuryNote").textContent="teams checked · not injury count";
  $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
  $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"2-digit",month:"long"});
  renderDateStrip();renderLeagues();renderMatches();renderCoverage();

@@ -75,20 +75,30 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 </div>
 </div>
 <script>
-let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=new Date().toISOString().slice(0,10);
+const YANGON_TZ="Asia/Yangon";
+function dateKeyInYangon(value){
+ const d=value instanceof Date?value:new Date(value);
+ if(Number.isNaN(d.getTime()))return "";
+ const p=new Intl.DateTimeFormat("en-CA",{timeZone:YANGON_TZ,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d);
+ const part=type=>p.find(x=>x.type===type)?.value||"";
+ return part("year")+"-"+part("month")+"-"+part("day");
+}
+function addCalendarDays(key,days){
+ const [y,m,d]=key.split("-").map(Number);
+ return new Date(Date.UTC(y,m-1,d+days)).toISOString().slice(0,10);
+}
+let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=dateKeyInYangon(new Date());
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier League",CL:"UEFA Champions League"};
 const competitionLabel=(code,name)=>COMPETITION_LABELS[String(code||"").toUpperCase()]||name||code||"Competition";
 const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
 function renderDateStrip(){
- const base=new Date();base.setHours(0,0,0,0);const dates=[];
- for(let i=-7;i<=8;i++){const d=new Date(base);d.setDate(base.getDate()+i);dates.push(d);}
- const fmt=(d,o)=>d.toLocaleDateString("en-GB",o);
- const todayKey=base.getFullYear()+"-"+String(base.getMonth()+1).padStart(2,"0")+"-"+String(base.getDate()).padStart(2,"0");
- $("dateStrip").innerHTML='<button class="date-item all-date '+(selectedDate==="ALL"?"active":"")+'" data-date="ALL">All dates</button>'+dates.map(d=>{
- const key=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
- return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===todayKey?"Today":fmt(d,{weekday:"short"}))+'</span><span class="num">'+fmt(d,{day:"2-digit"})+'</span><span class="month">'+fmt(d,{month:"short"})+'</span></button>';
+ const todayKey=dateKeyInYangon(new Date()),dates=[];
+ for(let i=-7;i<=8;i++)dates.push(addCalendarDays(todayKey,i));
+ const fmt=(key,o)=>new Intl.DateTimeFormat("en-GB",{timeZone:YANGON_TZ,...o}).format(new Date(key+"T12:00:00Z"));
+ $("dateStrip").innerHTML='<button class="date-item all-date '+(selectedDate==="ALL"?"active":"")+'" data-date="ALL">All dates</button>'+dates.map(key=>{
+ return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===todayKey?"Today":fmt(key,{weekday:"short"}))+'</span><span class="num">'+fmt(key,{day:"2-digit"})+'</span><span class="month">'+fmt(key,{month:"short"})+'</span></button>';
  }).join("");
  document.querySelectorAll("[data-date]").forEach(b=>b.addEventListener("click",()=>{selectedDate=b.dataset.date;$("dateFilter").value="all";renderDateStrip();renderMatches();}));
 }
@@ -100,7 +110,7 @@ function crest(id,name,large=false){
  return fallback.replace(' fallback"',' fallback" style="display:none"')+'<img class="'+cls+'" src="https://crests.football-data.org/'+encodeURIComponent(id)+'.png" alt="'+esc(name)+' logo" loading="lazy" onerror="this.previousElementSibling.style.display=&quot;grid&quot;;this.remove()">';
 }
 
-function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});}
+function fmtDate(s,opts){if(!s)return "Date unavailable";const d=new Date(s);if(Number.isNaN(d.getTime()))return esc(s);return d.toLocaleString("en-GB",{timeZone:YANGON_TZ,...(opts||{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})});}
 function isFuture(m){return m.status!=="FINISHED"&&m.status!=="CANCELLED"&&new Date(m.utcDate)>=new Date(Date.now()-60*60*1000);}
 function formHtml(arr){if(!Array.isArray(arr)||!arr.length)return '<span class="muted">Unavailable</span>';return '<span class="form-pills">'+arr.slice(-5).map(x=>'<span class="form-pill form-'+esc(x)+'">'+esc(x)+'</span>').join("")+'</span>';}
 function formDetailsHtml(rows){if(!Array.isArray(rows)||!rows.length)return '';return '<details class="form-details"><summary>View last 5 match details</summary><div class="form-details-list">'+rows.slice().reverse().map(x=>'<div class="form-detail-row"><span>'+fmtDate(x.date)+' · '+(x.venue==="Home"?"vs ":"at ")+esc(x.opponent||"Unknown")+' <small>('+esc(x.competition||"") +')</small></span><strong>'+esc(x.goalsFor??"—")+'–'+esc(x.goalsAgainst??"—")+' · '+esc(x.result||"—")+'</strong></div>').join("")+'</div></details>';}
@@ -118,7 +128,7 @@ function predict(m){
 }
 function filteredMatches(){
  const q=$("searchInput").value.trim().toLowerCase(),date=$("dateFilter").value,type=$("typeFilter").value;
- return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||String(m.utcDate||"").slice(0,10)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
+ return MATCHES.filter(m=>(selectedLeague==="ALL"||m.competitionCode===selectedLeague)&&(!q||[m.home,m.away,m.competition].some(x=>String(x||"").toLowerCase().includes(q)))&&(type==="ALL"||m.type===type)&&(selectedDate==="ALL"||dateKeyInYangon(m.utcDate)===selectedDate)&&(date==="all"||(date==="upcoming"?isFuture(m):m.status==="FINISHED"))).sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
 }
 function renderLeagues(){
  const counts={};MATCHES.forEach(m=>{const k=m.competitionCode||m.competition||"Other";counts[k]=(counts[k]||0)+1;});
@@ -194,7 +204,7 @@ async function loadData(){
  if($("metricInjuries")) $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
  if($("injuryNote")) $("injuryNote").textContent="teams checked · not injury count";
  $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
- $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"2-digit",month:"long"});
+ $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{timeZone:YANGON_TZ,weekday:"long",day:"2-digit",month:"long"});
  renderDateStrip();renderLeagues();renderMatches();renderCoverage();
  }catch(e){$("syncText").textContent="Data unavailable";$("matchList").innerHTML='<div class="empty">Could not load data.json. Please check the latest GitHub Actions sync.</div>';$("detailPanel").innerHTML='<div class="empty">Match analysis is unavailable until data.json loads.</div>';}
 }

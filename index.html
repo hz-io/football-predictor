@@ -74,13 +74,14 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
 function renderDateStrip(){
  const base=new Date();base.setHours(0,0,0,0);const dates=[];
- for(let i=0;i<8;i++){const d=new Date(base);d.setDate(base.getDate()+i);dates.push(d);}
+ for(let i=-7;i<=8;i++){const d=new Date(base);d.setDate(base.getDate()+i);dates.push(d);}
  const fmt=(d,o)=>d.toLocaleDateString("en-GB",o);
+ const todayKey=base.getFullYear()+"-"+String(base.getMonth()+1).padStart(2,"0")+"-"+String(base.getDate()).padStart(2,"0");
  $("dateStrip").innerHTML='<button class="date-item all-date '+(selectedDate==="ALL"?"active":"")+'" data-date="ALL">All dates</button>'+dates.map(d=>{
  const key=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
- return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===new Date().toISOString().slice(0,10)?"Today":fmt(d,{weekday:"short"}))+'</span><span class="num">'+fmt(d,{day:"2-digit"})+'</span><span class="month">'+fmt(d,{month:"short"})+'</span></button>';
+ return '<button class="date-item '+(selectedDate===key?"active":"")+'" data-date="'+key+'"><span class="day">'+(key===todayKey?"Today":fmt(d,{weekday:"short"}))+'</span><span class="num">'+fmt(d,{day:"2-digit"})+'</span><span class="month">'+fmt(d,{month:"short"})+'</span></button>';
  }).join("");
- document.querySelectorAll("[data-date]").forEach(b=>b.addEventListener("click",()=>{selectedDate=b.dataset.date;renderDateStrip();renderMatches();}));
+ document.querySelectorAll("[data-date]").forEach(b=>b.addEventListener("click",()=>{selectedDate=b.dataset.date;$("dateFilter").value="all";renderDateStrip();renderMatches();}));
 }
 function crest(id,name,large=false){
  const initials=String(name||"?").trim().split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();

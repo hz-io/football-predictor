@@ -108,7 +108,7 @@ function addCalendarDays(key,days){
 let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=dateKeyInYangon(new Date());
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier လိဂ်",CL:"UEFA Champions လိဂ်"};
+const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier League",CL:"UEFA Champions League"};
 const competitionLabel=(code,name)=>COMPETITION_LABELS[String(code||"").toUpperCase()]||name||code||"Competition";
 const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
 function renderDateStrip(){
@@ -191,7 +191,7 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
  let availability='<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
  if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">ဒေတာရင်းမြစ်မှ စစ်ဆေးပြီး</span>';
  if(inj.length||sus.length)availability='<span class="status missing">'+(inj.length+sus.length)+' unavailable records</span>';
- return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line(isCup?"ပြိုင်ပွဲအဆင့်":"Competition position",competitionStanding)+line("Goals for / against per game",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
+ return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line("ပြိုင်ပွဲအတွင်း အဆင့်",competitionStanding)+line("Goals for / against per game",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
 }
 
 function predictorScoreHtml(m){

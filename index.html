@@ -68,7 +68,7 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 </header>
 <div class="layout">
 <aside class="sidebar">
-  <div class="side-card"><p class="side-title">လုပ်ငန်းခွင်</p><div class="nav-list"><button class="nav-link active" data-scroll="fixtures"><span class="nav-icon">▦</span> ပွဲစဉ်များ</button><button class="nav-link" data-scroll="analysis"><span class="nav-icon">◈</span> ပွဲသုံးသပ်ချက်</button><button class="nav-link" data-scroll="dataHealth"><span class="nav-icon">⌁</span> ဒေတာရရှိမှု</button></div></div>
+  <div class="side-card"><p class="side-title">လုပ်ငန်းခွင်</p><div class="nav-list"><button class="nav-link active" data-scroll="fixtures"><span class="nav-icon">▦</span> ပွဲစဉ်များ</button><button class="nav-link" data-scroll="analysis"><span class="nav-icon">◈</span> ပွဲသုံးသပ်ချက်</button><button class="nav-link" data-scroll="dataHealth"><span class="nav-icon">⌁</span> ဒေတာစနစ်အခြေအနေ</button></div></div>
   <div class="side-card"><p class="side-title">ပြိုင်ပွဲများ</p><div id="leagueList" class="league-list"><div class="muted small">Loading competitions…</div></div></div>
 </aside>
 <main class="content view-matches">
@@ -82,7 +82,7 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
       <section class="panel" id="analysis"><div class="panel-head"><h3>ရွေးချယ်ထားသောပွဲ</h3><span class="pill" id="selectedComp">Awaiting data</span></div><div class="detail" id="detailPanel"><div class="empty">ပွဲအသေးစိတ်ကို ဤနေရာတွင် ဖော်ပြပါမည်။</div></div></section>
     </div>
   </section>
-  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">ဒေတာစနစ်အခြေအနေ</div><h2>ဒေတာရရှိမှု အခြေအနေ</h2></div><span class="muted small" id="lastUpdated">Not synced yet</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">ဒေတာရရှိလာသည့်အခါ အသေးစိတ်ကို ဖော်ပြပါမည်။</div></div><div class="notice">ဒေတာရင်းမြစ်မှ အတည်ပြုရရှိသော အချက်အလက်များကိုသာ ဖော်ပြပါသည်။ ဒဏ်ရာ၊ ထိပ်တိုက်တွေ့ဆုံမှု၊ xG နှင့် ပွဲအချက်အလက် မရရှိပါက မဖန်တီးဘဲ မရရှိသေးကြောင်း ဖော်ပြပါသည်။ Model ခန့်မှန်းဂိုးတန်ဖိုးကို အမှန်တကယ် xG နှင့် သီးခြားဖော်ပြပါသည်။</div></div></div></section>
+  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">ဒေတာစနစ်အခြေအနေ</div><h2>ဒေတာရရှိမှု အခြေအနေ</h2></div><span class="muted small" id="lastUpdated">မ Sync ရသေးပါ</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">ဒေတာရရှိလာသည့်အခါ အသေးစိတ်ကို ဖော်ပြပါမည်။</div></div><div class="notice">ဒေတာရင်းမြစ်မှ အတည်ပြုရရှိသော အချက်အလက်များကိုသာ ဖော်ပြပါသည်။ ဒဏ်ရာ၊ ထိပ်တိုက်တွေ့ဆုံမှု၊ xG နှင့် ပွဲအချက်အလက် မရရှိပါက မဖန်တီးဘဲ မရရှိသေးကြောင်း ဖော်ပြပါသည်။ Model ခန့်မှန်းဂိုးတန်ဖိုးကို အမှန်တကယ် xG နှင့် သီးခြားဖော်ပြပါသည်။</div></div></div></section>
   <div class="footer">TOUCHLINE AI · ပြိုင်ပွဲနှင့် ဒေတာရင်းမြစ်အလိုက် အချက်အလက်ရရှိမှု ကွဲပြားနိုင်ပါသည် · ခန့်မှန်းချက်များသည် အာမခံချက်မဟုတ်ပါ။</div>
 </main>
 </div>
@@ -230,8 +230,8 @@ async function loadData(){
  if($("metricLeagues")) $("metricLeagues").textContent=Number(DATA.coverage?.competitionsDiscovered||0).toLocaleString();
  if($("metricTeams")) $("metricTeams").textContent=Object.keys(TEAMS).length.toLocaleString();
  if($("metricInjuries")) $("metricInjuries").textContent=(DATA.coverage?.teamsWithInjuryChecks??0).toLocaleString();
- if($("injuryNote")) $("injuryNote").textContent="teams checked · not injury count";
- $("lastUpdated").textContent="Last sync: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
+ if($("injuryNote")) $("injuryNote").textContent="စစ်ဆေးပြီးသော အသင်းအရေအတွက် · ဒဏ်ရာရသူအရေအတွက် မဟုတ်ပါ";
+ $("lastUpdated").textContent="နောက်ဆုံး ဒေတာရယူချိန်: "+fmtDate(DATA.updatedAt,{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
  $("todayLabel").textContent=new Date().toLocaleDateString("en-GB",{timeZone:YANGON_TZ,weekday:"long",day:"2-digit",month:"long"});
  renderDateStrip();renderLeagues();renderMatches();renderCoverage();
  }catch(e){$("syncText").textContent="ဒေတာမရရှိနိုင်ပါ";$("matchList").innerHTML='<div class="empty">ဒေတာဖိုင်ကို ဖွင့်မရပါ။ GitHub Actions ၏ နောက်ဆုံး Sync အခြေအနေကို စစ်ဆေးပါ။</div>';$("detailPanel").innerHTML='<div class="empty">ဒေတာဖိုင် မရရှိမချင်း ပွဲသုံးသပ်ချက်ကို မပြသနိုင်ပါ။</div>';}

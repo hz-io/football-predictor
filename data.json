@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:56:17.259889+00:00",
+  "updatedAt": "2026-12-04T18:47:17.353298+00:00",
   "dateRange": {
     "from": "2026-12-01",
     "to": "2027-01-03"
@@ -5231,22 +5231,6 @@
       }
     },
     {
-      "id": "564789",
-      "utcDate": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "82",
-      "home": "Getafe",
-      "awayId": "88",
-      "away": "Levante",
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
       "id": "558484",
       "utcDate": "2026-12-20T11:30:00Z",
       "status": "TIMED",
@@ -5433,6 +5417,22 @@
       "home": "Genoa",
       "awayId": "115",
       "away": "Udinese",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "564789",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "homeId": "82",
+      "home": "Getafe",
+      "awayId": "88",
+      "away": "Levante",
       "score": {
         "home": null,
         "away": null

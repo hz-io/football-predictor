@@ -176,7 +176,7 @@ function renderMatches(){
 function injuryProviderNotice(){
  const lookups=DATA?.sources?.apiFootball?.requests?.diagnostics?.injuryLookups||{};
  const blocked=Object.values(lookups).some(x=>/Free plans do not have access to this season/i.test(String(x?.providerErrors?.plan||"")));
- return blocked?"API-Football Free Plan က လက်ရှိရာသီ ဒဏ်ရာ/ပွဲပယ်ဒေတာကို ခွင့်မပြုထားပါ။ အချက်အလက် မရရှိသေးပါ။":"";
+ return blocked?"Season filter က Free Plan မှာ ပိတ်ထားပါတယ်။ Date query နဲ့ ဒေတာရနိုင်တာ စမ်းသပ်အောင်မြင်ပေမဲ့ Public Website မှာ ပြသခွင့်ကို မအတည်ပြုရသေးလို့ မဖော်ပြသေးပါ။":"";
 }
 function line(label,value){return '<div class="form-line"><span class="muted">'+label+'</span><span>'+value+'</span></div>';}
 function teamPanel(name,t,venue,competitionCode,matchContext=null){
@@ -194,7 +194,7 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
      : "ဤပြိုင်ပွဲအတွက် မရရှိသေးပါ";
  const stats=standing&&Number(standing.played)>0&&Number.isFinite(Number(standing.gfAvg))&&Number.isFinite(Number(standing.gaAvg));
  const injuryNotice=injuryProviderNotice();
- let availability=injuryNotice?'<span class="status missing">'+esc(injuryNotice)+'</span>':'<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
+ let availability=injuryNotice?'<span class="status missing">Public display ခွင့်ပြုချက် မအတည်ပြုရသေးပါ</span>':'<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
  if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">ဒေတာရင်းမြစ်မှ စစ်ဆေးပြီး</span>';
  if(inj.length||sus.length)availability='<span class="status missing">'+(inj.length+sus.length)+' unavailable records</span>';
  return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line("ပြိုင်ပွဲအတွင်း အဆင့်",competitionStanding)+line("တစ်ပွဲပျမ်းမျှ သွင်းဂိုး / ပေးဂိုး",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';

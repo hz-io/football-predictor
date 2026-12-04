@@ -87,7 +87,7 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
       <section class="panel" id="analysis"><div class="panel-head"><h3>ရွေးချယ်ထားသောပွဲ</h3><span class="pill" id="selectedComp">Awaiting data</span></div><div class="detail" id="detailPanel"><div class="empty">ပွဲအသေးစိတ်ကို ဤနေရာတွင် ဖော်ပြပါမည်။</div></div></section>
     </div>
   </section>
-  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">ဒေတာစနစ်အခြေအနေ</div><h2>ဒေတာရရှိမှု အခြေအနေ</h2></div><span class="muted small" id="lastUpdated">မ Sync ရသေးပါ</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">ဒေတာရရှိလာသည့်အခါ အသေးစိတ်ကို ဖော်ပြပါမည်။</div></div><div class="notice">ဒေတာရင်းမြစ်မှ အတည်ပြုရရှိသော အချက်အလက်များကိုသာ ဖော်ပြပါသည်။ ဒဏ်ရာ၊ ထိပ်တိုက်တွေ့ဆုံမှု၊ xG နှင့် ပွဲအချက်အလက် မရရှိပါက မဖန်တီးဘဲ မရရှိသေးကြောင်း ဖော်ပြပါသည်။ Model ခန့်မှန်းဂိုးတန်ဖိုးကို အမှန်တကယ် xG နှင့် သီးခြားဖော်ပြပါသည်။</div></div></div></section>
+  <section id="dataHealth" style="margin-top:20px"><div class="section-head"><div><div class="eyebrow">ဒေတာစနစ်အခြေအနေ</div><h2>ဒေတာရရှိမှု အခြေအနေ</h2></div><span class="muted small" id="lastUpdated">မ Sync ရသေးပါ</span></div><div class="panel"><div class="detail"><div class="coverage-list" id="coverageList"><div class="muted small">ဒေတာရရှိလာသည့်အခါ အသေးစိတ်ကို ဖော်ပြပါမည်။</div></div><div class="notice" id="injurySourceNotice" hidden></div><div class="notice">ဒေတာရင်းမြစ်မှ အတည်ပြုရရှိသော အချက်အလက်များကိုသာ ဖော်ပြပါသည်။ ဒဏ်ရာ၊ ထိပ်တိုက်တွေ့ဆုံမှု၊ xG နှင့် ပွဲအချက်အလက် မရရှိပါက မဖန်တီးဘဲ မရရှိသေးကြောင်း ဖော်ပြပါသည်။ Model ခန့်မှန်းဂိုးတန်ဖိုးကို အမှန်တကယ် xG နှင့် သီးခြားဖော်ပြပါသည်။</div></div></div></section>
   <div class="footer">TOUCHLINE AI · ပြိုင်ပွဲနှင့် ဒေတာရင်းမြစ်အလိုက် အချက်အလက်ရရှိမှု ကွဲပြားနိုင်ပါသည် · ခန့်မှန်းချက်များသည် အာမခံချက်မဟုတ်ပါ။</div>
 </main>
 </div>
@@ -173,6 +173,11 @@ function renderMatches(){
  document.querySelectorAll("[data-match]").forEach(b=>b.addEventListener("click",()=>{selectedId=b.dataset.match;renderMatches();}));
  renderDetail();
 }
+function injuryProviderNotice(){
+ const lookups=DATA?.sources?.apiFootball?.requests?.diagnostics?.injuryLookups||{};
+ const blocked=Object.values(lookups).some(x=>/Free plans do not have access to this season/i.test(String(x?.providerErrors?.plan||"")));
+ return blocked?"API-Football Free Plan က လက်ရှိ 2026 ရာသီ Injury/Suspension ဒေတာကို ခွင့်မပြုထားပါ။ လက်ရှိစာရင်းအဖြစ် အတည်မပြုနိုင်သေးပါ။":"";
+}
 function line(label,value){return '<div class="form-line"><span class="muted">'+label+'</span><span>'+value+'</span></div>';}
 function teamPanel(name,t,venue,competitionCode,matchContext=null){
  const inj=Array.isArray(t.injuries)?t.injuries:[],sus=Array.isArray(t.suspensions)?t.suspensions:[];
@@ -188,7 +193,8 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
      ? "ဖလားပြိုင်ပွဲ stage · "+esc(matchContext?.stage||matchContext?.matchday||"မရရှိသေးပါ")
      : "ဤပြိုင်ပွဲအတွက် မရရှိသေးပါ";
  const stats=standing&&Number(standing.played)>0&&Number.isFinite(Number(standing.gfAvg))&&Number.isFinite(Number(standing.gaAvg));
- let availability='<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
+ const injuryNotice=injuryProviderNotice();
+ let availability=injuryNotice?'<span class="status missing">'+esc(injuryNotice)+'</span>':'<span class="status missing">မစစ်ဆေးရသေး / မရရှိသေးပါ</span>';
  if(t.injuryLookup==="checked"||t.dataCoverage?.injuriesChecked)availability='<span class="status ok">ဒေတာရင်းမြစ်မှ စစ်ဆေးပြီး</span>';
  if(inj.length||sus.length)availability='<span class="status missing">'+(inj.length+sus.length)+' unavailable records</span>';
  return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line("ပြိုင်ပွဲအတွင်း အဆင့်",competitionStanding)+line("တစ်ပွဲပျမ်းမျှ သွင်းဂိုး / ပေးဂိုး",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
@@ -228,6 +234,8 @@ function renderCoverage(){
  ["ထိပ်တိုက်တွေ့ဆုံမှု ရရှိမှု",c.matchesWithH2H,c.matchesInDisplayWindow,"matches"]
  ];
  $("coverageList").innerHTML=rows.map(r=>{const v=Number(r[1]||0),total=Number(r[2]||0),pct=total?Math.min(100,v/total*100):0;return '<div><div class="coverage-row"><span>'+r[0]+'</span><strong>'+v+' / '+total+'</strong></div><div class="coverage-bar"><span style="width:'+pct+'%"></span></div></div>';}).join("");
+ const injuryNote=$( "injurySourceNotice" );
+ if(injuryNote){const msg=injuryProviderNotice();injuryNote.textContent=msg;injuryNote.hidden=!msg;}
 }
 async function loadData(){
  $("syncText").textContent="ဒေတာရယူနေသည်…";

@@ -248,6 +248,8 @@ async function loadData(){
 $("searchInput").addEventListener("input",renderMatches);$("dateFilter").addEventListener("change",renderMatches);$("typeFilter").addEventListener("change",renderMatches);$("refreshBtn").addEventListener("click",loadData);
 document.querySelectorAll("[data-scroll]").forEach(b=>b.addEventListener("click",()=>{const dataView=b.dataset.scroll==="dataHealth";document.querySelector(".content").classList.toggle("view-data",dataView);document.querySelector(".content").classList.toggle("view-matches",!dataView);document.querySelectorAll(".nav-link").forEach(x=>x.classList.toggle("active",x===b));if(dataView)window.scrollTo({top:0,behavior:"smooth"});else if(b.dataset.scroll==="analysis")document.getElementById("analysis").scrollIntoView({behavior:"smooth",block:"start"});else window.scrollTo({top:0,behavior:"smooth"});}));
 loadData();
+// Refresh the published match data in the background without requiring a manual page reload.
+setInterval(loadData, 60 * 1000);
 </script>
 </body>
 </html>

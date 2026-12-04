@@ -176,7 +176,7 @@ function renderMatches(){
 function injuryProviderNotice(){
  const lookups=DATA?.sources?.apiFootball?.requests?.diagnostics?.injuryLookups||{};
  const blocked=Object.values(lookups).some(x=>/Free plans do not have access to this season/i.test(String(x?.providerErrors?.plan||"")));
- return blocked?"API-Football Free Plan က လက်ရှိ 2026 ရာသီ Injury/Suspension ဒေတာကို ခွင့်မပြုထားပါ။ လက်ရှိစာရင်းအဖြစ် အတည်မပြုနိုင်သေးပါ။":"";
+ return blocked?"API-Football Free Plan က လက်ရှိရာသီ ဒဏ်ရာ/ပွဲပယ်ဒေတာကို ခွင့်မပြုထားပါ။ အချက်အလက် မရရှိသေးပါ။":"";
 }
 function line(label,value){return '<div class="form-line"><span class="muted">'+label+'</span><span>'+value+'</span></div>';}
 function teamPanel(name,t,venue,competitionCode,matchContext=null){

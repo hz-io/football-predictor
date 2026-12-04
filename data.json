@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T19:33:29.297202+00:00",
+  "updatedAt": "2026-12-04T01:48:13.271339+00:00",
   "dateRange": {
-    "from": "2026-11-30",
-    "to": "2027-01-02"
+    "from": "2026-12-01",
+    "to": "2027-01-03"
   },
   "teams": {
     "57": {
@@ -187,12 +187,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "73": {
+      "id": "73",
+      "name": "Tottenham",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 8,
+      "leaguePoints": 19,
+      "played": 13,
+      "gfAvg": 1.15,
+      "gaAvg": 0.92,
+      "last5": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-06",
+        "opponent": "Arsenal",
+        "comp": "Premier League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "61": {
       "id": "61",
       "name": "Chelsea",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 8,
+      "leagueRank": 9,
       "leaguePoints": 19,
       "played": 13,
       "gfAvg": 1.85,
@@ -218,7 +244,7 @@
       "name": "Newcastle",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 9,
+      "leagueRank": 10,
       "leaguePoints": 19,
       "played": 13,
       "gfAvg": 1.38,
@@ -244,7 +270,7 @@
       "name": "Hull City",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 10,
+      "leagueRank": 11,
       "leaguePoints": 18,
       "played": 13,
       "gfAvg": 1.31,
@@ -261,32 +287,6 @@
         "opponent": "Bournemouth",
         "comp": "Premier League",
         "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "73": {
-      "id": "73",
-      "name": "Tottenham",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 11,
-      "leaguePoints": 18,
-      "played": 12,
-      "gfAvg": 1.17,
-      "gaAvg": 0.92,
-      "last5": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-03",
-        "opponent": "Fulham",
-        "comp": "Premier League",
-        "venue": "Home"
       },
       "injuries": [],
       "suspensions": []
@@ -395,12 +395,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "63": {
+      "id": "63",
+      "name": "Fulham",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 16,
+      "leaguePoints": 12,
+      "played": 13,
+      "gfAvg": 1.0,
+      "gaAvg": 1.23,
+      "last5": [
+        "D",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-06",
+        "opponent": "Everton",
+        "comp": "Premier League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "349": {
       "id": "349",
       "name": "Ipswich Town",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 16,
+      "leagueRank": 17,
       "leaguePoints": 12,
       "played": 13,
       "gfAvg": 1.31,
@@ -415,32 +441,6 @@
       "nextMatch": {
         "date": "2026-12-05",
         "opponent": "Leeds United",
-        "comp": "Premier League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "63": {
-      "id": "63",
-      "name": "Fulham",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 17,
-      "leaguePoints": 11,
-      "played": 12,
-      "gfAvg": 1.0,
-      "gaAvg": 1.25,
-      "last5": [
-        "W",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-03",
-        "opponent": "Tottenham",
         "comp": "Premier League",
         "venue": "Away"
       },
@@ -2879,54 +2879,6 @@
   },
   "matches": [
     {
-      "id": "558516",
-      "utcDate": "2026-11-30T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "homeId": "5890",
-      "home": "Lecce",
-      "awayId": "102",
-      "away": "Atalanta",
-      "score": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
-      "id": "558510",
-      "utcDate": "2026-11-30T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "homeId": "104",
-      "home": "Cagliari",
-      "awayId": "98",
-      "away": "Milan",
-      "score": {
-        "home": 0,
-        "away": 1
-      }
-    },
-    {
-      "id": "564763",
-      "utcDate": "2026-11-30T20:00:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "homeId": "80",
-      "home": "Espanyol",
-      "awayId": "82",
-      "away": "Getafe",
-      "score": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
       "id": "560668",
       "utcDate": "2026-12-01T20:00:00Z",
       "status": "FINISHED",
@@ -3105,7 +3057,7 @@
     {
       "id": "560662",
       "utcDate": "2026-12-03T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -3114,8 +3066,8 @@
       "awayId": "63",
       "away": "Fulham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -6345,6 +6297,182 @@
       "home": "Rayo Vallecano",
       "awayId": "78",
       "away": "Atleti",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "558476",
+      "utcDate": "2027-01-03T11:30:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "homeId": "108",
+      "home": "Inter",
+      "awayId": "471",
+      "away": "Sassuolo",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "560728",
+      "utcDate": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "type": "League",
+      "homeId": "61",
+      "home": "Chelsea",
+      "awayId": "67",
+      "away": "Newcastle",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "558469",
+      "utcDate": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "homeId": "115",
+      "home": "Udinese",
+      "awayId": "102",
+      "away": "Atalanta",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "558470",
+      "utcDate": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "homeId": "7397",
+      "home": "Como 1907",
+      "awayId": "5890",
+      "away": "Lecce",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "559586",
+      "utcDate": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "type": "League",
+      "homeId": "535",
+      "home": "Le Mans",
+      "awayId": "523",
+      "away": "Olympique Lyon",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "559591",
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "type": "League",
+      "homeId": "1045",
+      "home": "Paris FC",
+      "awayId": "533",
+      "away": "Le Havre",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "559593",
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "type": "League",
+      "homeId": "521",
+      "home": "Lille",
+      "awayId": "576",
+      "away": "Strasbourg",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "560731",
+      "utcDate": "2027-01-03T16:30:00Z",
+      "status": "TIMED",
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "type": "League",
+      "homeId": "65",
+      "home": "Man City",
+      "awayId": "73",
+      "away": "Tottenham",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "558472",
+      "utcDate": "2027-01-03T17:00:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "homeId": "112",
+      "home": "Parma",
+      "awayId": "113",
+      "away": "Napoli",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "558477",
+      "utcDate": "2027-01-03T19:45:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "homeId": "103",
+      "home": "Bologna",
+      "awayId": "109",
+      "away": "Juventus",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "559585",
+      "utcDate": "2027-01-03T19:45:00Z",
+      "status": "TIMED",
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "type": "League",
+      "homeId": "546",
+      "home": "RC Lens",
+      "awayId": "524",
+      "away": "PSG",
       "score": {
         "home": null,
         "away": null

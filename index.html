@@ -108,7 +108,7 @@ function addCalendarDays(key,days){
 let DATA=null,TEAMS={},MATCHES=[],selectedId=null,selectedLeague="ALL",selectedDate=dateKeyInYangon(new Date());
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const COMPETITION_LABELS={PD:"LaLiga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier League",CL:"UEFA Champions League"};
+const COMPETITION_LABELS={PD:"La Liga",BL1:"Bundesliga",SA:"Serie A",FL1:"Ligue 1",PL:"Premier League",CL:"UEFA Champions League"};
 const competitionLabel=(code,name)=>COMPETITION_LABELS[String(code||"").toUpperCase()]||name||code||"Competition";
 const teamFor=m=>TEAMS[String(m.homeId)]||{},awayFor=m=>TEAMS[String(m.awayId)]||{};
 function renderDateStrip(){
@@ -160,7 +160,7 @@ function filteredMatches(){
 }
 function renderLeagues(){
  const counts={};MATCHES.forEach(m=>{const k=m.competitionCode||m.competition||"Other";counts[k]=(counts[k]||0)+1;});
- const names={};MATCHES.forEach(m=>names[m.competitionCode||m.competition||"Other"]=m.competition||m.competitionCode||"Other");
+ const names={};MATCHES.forEach(m=>names[m.competitionCode||m.competition||"Other"]=competitionLabel(m.competitionCode,m.competition));
  const keys=Object.keys(counts).sort((a,b)=>String(names[a]).localeCompare(String(names[b])));
  $("leagueList").innerHTML='<button class="league-option '+(selectedLeague==="ALL"?"active":"")+'" data-league="ALL"><span>ပြိုင်ပွဲအားလုံး</span><span class="count">'+MATCHES.length+'</span></button>'+keys.map(k=>'<button class="league-option '+(selectedLeague===k?"active":"")+'" data-league="'+esc(k)+'"><span>'+esc(names[k])+'</span><span class="count">'+counts[k]+'</span></button>').join("");
  document.querySelectorAll("[data-league]").forEach(b=>b.addEventListener("click",()=>{selectedLeague=b.dataset.league;renderLeagues();renderMatches();}));
@@ -205,7 +205,7 @@ function predictorScoreHtml(m){
 function renderDetail(){
  const m=MATCHES.find(x=>String(x.id)===String(selectedId));if(!m)return;
  const h=teamFor(m),a=awayFor(m),p=predict(m),finished=m.status==="FINISHED";
- $("selectedComp").textContent=m.competition||"Competition";
+ $("selectedComp").textContent=competitionLabel(m.competitionCode,m.competition);
  const score=finished&&m.score?m.score.home+" – "+m.score.away:(p.available?p.best.hg+" – "+p.best.ag:"—");
  const homeStanding=h.standingsByCompetition?.[m.competitionCode]||(h.leagueCode===m.competitionCode?{rank:h.leagueRank}:null);
  const awayStanding=a.standingsByCompetition?.[m.competitionCode]||(a.leagueCode===m.competitionCode?{rank:a.leagueRank}:null);

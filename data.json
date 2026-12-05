@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:47:30.020331+00:00",
+  "updatedAt": "2026-12-05T12:43:06.498796+00:00",
   "dateRange": {
     "from": "2026-12-02",
     "to": "2027-01-04"
@@ -63,10 +63,10 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 3,
-      "leaguePoints": 25,
-      "played": 13,
-      "gfAvg": 1.62,
-      "gaAvg": 0.92,
+      "leaguePoints": 26,
+      "played": 14,
+      "gfAvg": 1.5,
+      "gaAvg": 0.86,
       "last5": [
         "W",
         "W",
@@ -187,12 +187,38 @@
       "injuries": [],
       "suspensions": []
     },
+    "61": {
+      "id": "61",
+      "name": "Chelsea",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 8,
+      "leaguePoints": 20,
+      "played": 14,
+      "gfAvg": 1.71,
+      "gaAvg": 1.71,
+      "last5": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2026-12-05",
+        "opponent": "Liverpool",
+        "comp": "Premier League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": []
+    },
     "73": {
       "id": "73",
       "name": "Tottenham",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 8,
+      "leagueRank": 9,
       "leaguePoints": 19,
       "played": 13,
       "gfAvg": 1.15,
@@ -207,32 +233,6 @@
       "nextMatch": {
         "date": "2026-12-06",
         "opponent": "Arsenal",
-        "comp": "Premier League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": []
-    },
-    "61": {
-      "id": "61",
-      "name": "Chelsea",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 9,
-      "leaguePoints": 19,
-      "played": 13,
-      "gfAvg": 1.85,
-      "gaAvg": 1.85,
-      "last5": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "W"
-      ],
-      "nextMatch": {
-        "date": "2026-12-05",
-        "opponent": "Liverpool",
         "comp": "Premier League",
         "venue": "Home"
       },

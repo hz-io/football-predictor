@@ -65,6 +65,43 @@ class PredictionModelTests(unittest.TestCase):
         self.assertEqual(prediction["modelInputs"]["recentVenueMatchesUsed"], {"home": 0, "away": 0})
         self.assertEqual(prediction["modelInputs"]["realXG"], "unavailable")
 
+    def test_future_fixture_is_recomputed_when_model_version_changes(self):
+        from datetime import datetime, timezone
+        from fetch_data import finalize_prediction_history
+
+        teams = {
+            "home": {"played": 10, "gfAvg": 1.5, "gaAvg": 1.0},
+            "away": {"played": 10, "gfAvg": 1.0, "gaAvg": 1.4},
+        }
+        old_prediction = {
+            "model": "poisson-v1",
+            "score": {"home": 0, "away": 0},
+            "probabilities": {"home": 30, "draw": 40, "away": 30},
+        }
+        matches = [{
+            "id": "future", "homeId": "home", "awayId": "away",
+            "status": "TIMED", "score": {"home": None, "away": None},
+            "prediction": old_prediction,
+        }]
+        previous = {"matches": [{"id": "future", "prediction": old_prediction}], "predictionHistory": []}
+        finalize_prediction_history(matches, previous, teams, datetime(2026, 12, 5, tzinfo=timezone.utc))
+        self.assertEqual(matches[0]["prediction"]["model"], "form-aware-poisson-v2")
+        self.assertNotEqual(matches[0]["prediction"], old_prediction)
+
+    def test_finished_fixture_keeps_frozen_old_prediction(self):
+        from datetime import datetime, timezone
+        from fetch_data import finalize_prediction_history
+
+        old_prediction = {"model": "poisson-v1", "score": {"home": 1, "away": 0}}
+        matches = [{
+            "id": "finished", "homeId": "home", "awayId": "away",
+            "status": "FINISHED", "score": {"home": 1, "away": 1},
+            "prediction": old_prediction,
+        }]
+        previous = {"matches": [{"id": "finished", "prediction": old_prediction}], "predictionHistory": []}
+        finalize_prediction_history(matches, previous, {}, datetime(2026, 12, 5, tzinfo=timezone.utc))
+        self.assertEqual(matches[0]["prediction"], old_prediction)
+
 
 if __name__ == "__main__":
     unittest.main()

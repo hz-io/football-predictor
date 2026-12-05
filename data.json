@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:49:24.136743+00:00",
+  "updatedAt": "2026-12-05T06:47:30.020331+00:00",
   "dateRange": {
     "from": "2026-12-02",
     "to": "2027-01-04"
@@ -1057,10 +1057,10 @@
       "gaAvg": 0.83,
       "last5": [
         "W",
-        "W",
         "D",
         "L",
-        "D"
+        "D",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-08",
@@ -1316,11 +1316,11 @@
       "gfAvg": 1.33,
       "gaAvg": 1.42,
       "last5": [
-        "W",
         "D",
         "D",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -3057,7 +3057,7 @@
     {
       "id": "565882",
       "utcDate": "2026-12-04T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -3066,8 +3066,8 @@
       "awayId": "29",
       "away": "SC Paderborn",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {

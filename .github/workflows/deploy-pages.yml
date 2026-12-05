@@ -30,12 +30,15 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      # Use a fresh workflow run for retries; rerunning only this job can leave
-      # multiple github-pages artifacts attached to the same run.
+      # Use a distinct artifact name for each run attempt. This prevents
+      # deploy-pages from finding duplicate artifacts when a job is re-run.
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: .
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

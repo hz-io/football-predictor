@@ -786,16 +786,21 @@ def apply_match_result_refresh(previous_data, payload, now):
             current["resultSource"] = "football-data.org"
             updated += 1
 
+    old_history = data.get("predictionHistory") if isinstance(data.get("predictionHistory"), list) else []
     history = finalize_prediction_history(matches, data, teams, now)
+    history_changed = history != old_history
     data["predictionHistory"] = history
-    data["updatedAt"] = now.isoformat()
-    data["resultRefresh"] = {
-        "checkedAt": now.isoformat(),
-        "provider": "football-data.org",
-        "providerFixturesReturned": len(payload["matches"]),
-        "knownFixturesUpdated": updated,
-        "mode": "results_only",
-    }
+
+    # Avoid rewriting data.json on every poll when the provider has no new result.
+    if updated or history_changed:
+        data["updatedAt"] = now.isoformat()
+        data["resultRefresh"] = {
+            "checkedAt": now.isoformat(),
+            "provider": "football-data.org",
+            "providerFixturesReturned": len(payload["matches"]),
+            "knownFixturesUpdated": updated,
+            "mode": "results_only",
+        }
     return data, updated
 
 

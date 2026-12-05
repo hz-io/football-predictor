@@ -355,8 +355,10 @@ def collect_matches(competitions, teams_map, now):
         is_home = str(match.get("homeId")) == str(team_id)
         score = match.get("score") or {}
         goals_for = score.get("home") if is_home else score.get("away")
-        goals_against = score.get("away") if is_home else score.get("home")        return {
-            "date": (match.get("utcDate") or "")[:10],            "result": row[1],
+        goals_against = score.get("away") if is_home else score.get("home")
+        return {
+            "date": (match.get("utcDate") or "")[:10],
+            "result": row[1],
             "venue": row[2],
             "opponent": match.get("away") if is_home else match.get("home"),
             "opponentId": row[4],

@@ -3,14 +3,14 @@ name: Result Refresh Tests
 on:
   push:
     branches:
-      - main
+      - upgrade/match-analysis-v1
     paths:
       - "fetch_data.py"
       - "tests/**"
       - ".github/workflows/result-refresh-tests.yml"
   pull_request:
     branches:
-      - upgrade/match-analysis-v1
+      - main
     paths:
       - "fetch_data.py"
       - "tests/**"

@@ -177,8 +177,7 @@ def empty_team(team_id, name, competition_code="", competition_name=""):
         "injuries": [],
         "suspensions": [],
         "injuryLookup": "not_checked",
-        "injuryCheckedAt": None,        "dataCoverage": {
-            "standings": False,
+        "injuryCheckedAt": None,        "dataCoverage": {            "standings": False,
             "recentResults": False,
             "homeAwayForm": False,
             "injuries": False,
@@ -357,8 +356,7 @@ def collect_matches(competitions, teams_map, now):
         score = match.get("score") or {}
         goals_for = score.get("home") if is_home else score.get("away")
         goals_against = score.get("away") if is_home else score.get("home")        return {
-            "date": (match.get("utcDate") or "")[:10],
-            "result": row[1],
+            "date": (match.get("utcDate") or "")[:10],            "result": row[1],
             "venue": row[2],
             "opponent": match.get("away") if is_home else match.get("home"),
             "opponentId": row[4],
@@ -537,8 +535,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
             matched["injuryLookup"] = "checked_with_records"
             matched["dataCoverage"]["injuries"] = True
     # H2H is queried per upcoming fixture, with a strict per-run sub-budget.
-    # Reuse previous H2H records for seven days to avoid repeatedly spending requests.
-    h2h_used = 0
+    # Reuse previous H2H records for seven days to avoid repeatedly spending requests.    h2h_used = 0
     upcoming = sorted(
         [m for m in matches if m.get("status") in ("SCHEDULED", "TIMED")],
         key=lambda m: parse_iso_dt(m.get("utcDate")),
@@ -717,8 +714,7 @@ def build_prediction_snapshot(match, teams_map, created_at):
             "away": round(away_win * scale, 3),
             "over15": round(over15 * scale, 3),
             "over25": round(over25 * scale, 3),
-            "over35": round(over35 * scale, 3),
-            "btts": round(btts * scale, 3),
+            "over35": round(over35 * scale, 3),            "btts": round(btts * scale, 3),
         },
         "modelExpectedGoals": {"home": round(lam_home, 3), "away": round(lam_away, 3)},
         "modelInputs": {
@@ -747,9 +743,17 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
         mid = str(match.get("id") or "")
         old = previous_by_id.get(mid, {})
         prediction = old.get("prediction") or history_by_id.get(mid, {}).get("prediction")
-        if prediction:
+        is_upcoming = match.get("status") in ("SCHEDULED", "TIMED")
+        model_is_outdated = bool(prediction) and prediction.get("model") != "form-aware-poisson-v2"
+        if is_upcoming and (not prediction or model_is_outdated):
+            # Rebuild only future, not-yet-started fixtures when the model version changes.
+            # In-play and finished matches keep their original frozen prediction snapshot.
+            prediction = build_prediction_snapshot(match, teams_map, now.isoformat())
+            if prediction:
+                match["prediction"] = prediction
+        elif prediction:
             match["prediction"] = prediction
-        elif match.get("status") not in ("FINISHED", "CANCELLED", "POSTPONED", "SUSPENDED"):
+        elif match.get("status") not in ("FINISHED", "CANCELLED", "POSTPONED", "SUSPENDED", "IN_PLAY", "PAUSED"):
             prediction = build_prediction_snapshot(match, teams_map, now.isoformat())
             if prediction:
                 match["prediction"] = prediction
@@ -898,7 +902,6 @@ def main():
             previous_data = json.load(previous_file)
     except (OSError, json.JSONDecodeError):
         previous_data = {}
-
     if not FD_API_KEY:
         print("WARNING: FOOTBALL_DATA_API_KEY is not configured.")
 

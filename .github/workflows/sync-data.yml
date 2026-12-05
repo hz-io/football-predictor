@@ -2,7 +2,7 @@ name: Sync Football Data
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -52,6 +52,8 @@ jobs:
     steps:
       - name: Checkout latest branch data
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

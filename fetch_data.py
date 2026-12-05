@@ -725,6 +725,106 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
 
     return sorted(history_by_id.values(), key=lambda x: parse_iso_dt(x.get("utcDate")), reverse=True)
 
+def apply_match_result_refresh(previous_data, payload, now):
+    """Apply provider-confirmed status/final scores to already-known fixtures.
+
+    This deliberately does not rebuild fixtures, team form, standings or
+    provider enrichments. It preserves the frozen pre-match prediction and
+    grades it only when a FINISHED fixture has a complete full-time score.
+    """
+    if not isinstance(payload, dict) or not isinstance(payload.get("matches"), list):
+        raise ValueError("Malformed football-data.org matches response")
+
+    data = previous_data if isinstance(previous_data, dict) else {}
+    matches = data.get("matches")
+    if not isinstance(matches, list):
+        matches = []
+        data["matches"] = matches
+    teams = data.get("teams") if isinstance(data.get("teams"), dict) else {}
+    known = {str(item.get("id")): item for item in matches if isinstance(item, dict) and item.get("id")}
+    updated = 0
+
+    for provider_match in payload["matches"]:
+        if not isinstance(provider_match, dict):
+            continue
+        match_id = str(provider_match.get("id") or "")
+        current = known.get(match_id)
+        if not current:
+            continue
+
+        status = provider_match.get("status")
+        score = provider_match.get("score") or {}
+        full_time = score.get("fullTime") or {}
+        home_goals, away_goals = full_time.get("home"), full_time.get("away")
+
+        # Do not mark a fixture FINISHED until both final scores are present.
+        if status == "FINISHED" and (
+            not isinstance(home_goals, int) or not isinstance(away_goals, int)
+        ):
+            continue
+
+        changed = False
+        if status and current.get("status") != status:
+            current["status"] = status
+            changed = True
+
+        if isinstance(home_goals, int) and isinstance(away_goals, int):
+            final_score = {"home": home_goals, "away": away_goals}
+            if current.get("score") != final_score:
+                current["score"] = final_score
+                changed = True
+
+        if changed:
+            current["resultUpdatedAt"] = now.isoformat()
+            current["resultSource"] = "football-data.org"
+            updated += 1
+
+    history = finalize_prediction_history(matches, data, teams, now)
+    data["predictionHistory"] = history
+    data["updatedAt"] = now.isoformat()
+    data["resultRefresh"] = {
+        "checkedAt": now.isoformat(),
+        "provider": "football-data.org",
+        "providerFixturesReturned": len(payload["matches"]),
+        "knownFixturesUpdated": updated,
+        "mode": "results_only",
+    }
+    return data, updated
+
+
+def refresh_results_only():
+    """One-request result refresh for already published fixtures."""
+    now = datetime.now(timezone.utc)
+    try:
+        with open("data.json", "r", encoding="utf-8") as previous_file:
+            previous_data = json.load(previous_file)
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Cannot load existing data.json: {exc}") from exc
+
+    if not FD_API_KEY:
+        raise RuntimeError("FOOTBALL_DATA_API_KEY is not configured; refusing to overwrite data")
+
+    date_from = (now - timedelta(days=3)).strftime("%Y-%m-%d")
+    date_to = (now + timedelta(days=1)).strftime("%Y-%m-%d")
+    payload = fd_get(f"/matches?{urlencode({'dateFrom': date_from, 'dateTo': date_to})}")
+    if payload is None:
+        raise RuntimeError("football-data.org result refresh request failed; existing data.json kept")
+
+    updated_data, updated_count = apply_match_result_refresh(previous_data, payload, now)
+    sources = updated_data.setdefault("sources", {})
+    fd_source = sources.setdefault("footballData", {})
+    fd_source["enabled"] = True
+    fd_source["lastResultRefreshRequests"] = REQUEST_STATS["footballData"]
+    with open("data.json", "w", encoding="utf-8") as output_file:
+        json.dump(updated_data, output_file, ensure_ascii=False, indent=2)
+
+    print(
+        f"Result-only refresh complete: provider fixtures={len(payload.get('matches', []))}, "
+        f"known fixtures updated={updated_count}, "
+        f"prediction history={len(updated_data.get('predictionHistory', []))}"
+    )
+
+
 def main():
     now = datetime.now(timezone.utc)
     teams_map = {}
@@ -811,4 +911,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if os.environ.get("RESULTS_ONLY", "").strip().lower() in ("1", "true", "yes"):
+        refresh_results_only()
+    else:
+        main()

@@ -537,7 +537,8 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
             matched["injuryLookup"] = "checked_with_records"
             matched["dataCoverage"]["injuries"] = True
     # H2H is queried per upcoming fixture, with a strict per-run sub-budget.
-    # Reuse previous H2H records for seven days to avoid repeatedly spending requests.    h2h_used = 0
+    # Reuse previous H2H records for seven days to avoid repeatedly spending requests.
+    h2h_used = 0
     upcoming = sorted(
         [m for m in matches if m.get("status") in ("SCHEDULED", "TIMED")],
         key=lambda m: parse_iso_dt(m.get("utcDate")),

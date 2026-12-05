@@ -30,7 +30,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      # Each fresh workflow run should produce exactly one github-pages artifact.
+      # Use a fresh workflow run for retries; rerunning only this job can leave
+      # multiple github-pages artifacts attached to the same run.
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:

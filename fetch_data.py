@@ -177,8 +177,7 @@ def empty_team(team_id, name, competition_code="", competition_name=""):
         "injuries": [],
         "suspensions": [],
         "injuryLookup": "not_checked",
-        "injuryCheckedAt": None,
-        "dataCoverage": {
+        "injuryCheckedAt": None,        "dataCoverage": {
             "standings": False,
             "recentResults": False,
             "homeAwayForm": False,
@@ -357,8 +356,7 @@ def collect_matches(competitions, teams_map, now):
         is_home = str(match.get("homeId")) == str(team_id)
         score = match.get("score") or {}
         goals_for = score.get("home") if is_home else score.get("away")
-        goals_against = score.get("away") if is_home else score.get("home")
-        return {
+        goals_against = score.get("away") if is_home else score.get("home")        return {
             "date": (match.get("utcDate") or "")[:10],
             "result": row[1],
             "venue": row[2],
@@ -538,7 +536,6 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
                 matched[bucket].append(entry)
             matched["injuryLookup"] = "checked_with_records"
             matched["dataCoverage"]["injuries"] = True
-
     # H2H is queried per upcoming fixture, with a strict per-run sub-budget.
     # Reuse previous H2H records for seven days to avoid repeatedly spending requests.
     h2h_used = 0
@@ -615,34 +612,79 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
 
 
 def poisson_probability(lam, goals):
-    value = 1.0
-    for n in range(2, goals + 1):
-        value *= n
-    return (lam ** goals) * __import__("math").exp(-lam) / value
+    """Poisson probability mass for a non-negative goal count."""
+    import math
+    if lam < 0 or goals < 0:
+        return 0.0
+    return (lam ** goals) * math.exp(-lam) / math.factorial(goals)
+
+
+def _recent_goal_rates(team, venue_key):
+    """Return recent goals-for/against rates from verified finished-match records."""
+    rows = team.get(venue_key) or []
+    valid = [
+        row for row in rows
+        if isinstance(row, dict)
+        and isinstance(row.get("goalsFor"), (int, float))
+        and isinstance(row.get("goalsAgainst"), (int, float))
+    ][-5:]
+    if not valid:
+        return None
+    weights = list(range(1, len(valid) + 1))
+    total_weight = sum(weights)
+    gf = sum(row["goalsFor"] * weight for row, weight in zip(valid, weights)) / total_weight
+    ga = sum(row["goalsAgainst"] * weight for row, weight in zip(valid, weights)) / total_weight
+    return gf, ga, len(valid)
+
+
+def _blend_rate(season_rate, recent_rate, recent_weight=0.30):
+    if recent_rate is None:
+        return season_rate
+    sample_count = recent_rate[2]
+    # Reduce the recent-form influence when the sample is incomplete.
+    weight = recent_weight * min(1.0, sample_count / 5.0)
+    return season_rate * (1.0 - weight) + recent_rate[0] * weight
 
 
 def build_prediction_snapshot(match, teams_map, created_at):
-    """Freeze the pre-match model output so later result updates cannot rewrite it."""
+    """Build a form-aware Poisson snapshot from season and recent venue form.
+
+    This is a model estimate, not provider xG. Recent form has deliberately
+    limited weight so five matches cannot overwhelm the season sample.
+    """
     home = teams_map.get(str(match.get("homeId")), {})
     away = teams_map.get(str(match.get("awayId")), {})
     required = (home.get("gfAvg"), home.get("gaAvg"), away.get("gfAvg"), away.get("gaAvg"))
     try:
-        values = [float(x) for x in required]
-        if int(home.get("played") or 0) <= 0 or int(away.get("played") or 0) <= 0:
+        hgf, hga, agf, aga = [float(x) for x in required]
+        home_played, away_played = int(home.get("played") or 0), int(away.get("played") or 0)
+        if home_played <= 0 or away_played <= 0:
             return None
-        if not all(__import__("math").isfinite(x) for x in values):
+        import math
+        if not all(math.isfinite(x) and x >= 0 for x in (hgf, hga, agf, aga)):
             return None
     except (TypeError, ValueError):
         return None
 
-    hgf, hga, agf, aga = values
-    lam_home = max(0.15, (hgf + aga) / 2 * 1.10)
-    lam_away = max(0.15, (agf + hga) / 2 * 0.94)
+    # Prefer venue-specific recent records where available; otherwise use all-venue form.
+    home_recent = _recent_goal_rates(home, "homeLast5Details") or _recent_goal_rates(home, "last5Details")
+    away_recent = _recent_goal_rates(away, "awayLast5Details") or _recent_goal_rates(away, "last5Details")
+    home_attack = _blend_rate(hgf, home_recent)
+    home_defence = _blend_rate(hga, (home_recent[1], home_recent[0], home_recent[2]) if home_recent else None)
+    away_attack = _blend_rate(agf, (away_recent[1], away_recent[0], away_recent[2]) if away_recent else None)
+    away_defence = _blend_rate(aga, away_recent)
+
+    # Keep a modest home advantage, while allowing verified recent venue form to matter.
+    lam_home = max(0.15, (home_attack + away_defence) / 2 * 1.08)
+    lam_away = max(0.15, (away_attack + home_defence) / 2 * 0.96)
+
     home_win = draw = away_win = over15 = over25 = over35 = btts = 0.0
-    best = {"home": 0, "away": 0, "probability": 0.0}
-    for hg in range(8):
-        for ag in range(8):
+    best = {"home": 0, "away": 0, "probability": -1.0}
+    score_grid = []
+    for hg in range(10):
+        for ag in range(10):
             probability = poisson_probability(lam_home, hg) * poisson_probability(lam_away, ag)
+            score_grid.append((probability, hg, ag))
             if hg > ag:
                 home_win += probability
             elif hg == ag:
@@ -660,23 +702,35 @@ def build_prediction_snapshot(match, teams_map, created_at):
             if probability > best["probability"]:
                 best = {"home": hg, "away": ag, "probability": probability}
 
-    total = home_win + draw + away_win or 1.0
+    total = home_win + draw + away_win
+    if total <= 0:
+        return None
+    # Grid probabilities are normalized to account for the tiny truncated tail.
+    scale = 100.0 / total
     return {
         "createdAt": created_at,
-        "model": "poisson-v1",
+        "model": "form-aware-poisson-v2",
         "score": {"home": best["home"], "away": best["away"]},
         "probabilities": {
-            "home": round(home_win / total * 100, 3),
-            "draw": round(draw / total * 100, 3),
-            "away": round(away_win / total * 100, 3),
-            "over15": round(over15 * 100, 3),
-            "over25": round(over25 * 100, 3),
-            "over35": round(over35 * 100, 3),
-            "btts": round(btts * 100, 3),
+            "home": round(home_win * scale, 3),
+            "draw": round(draw * scale, 3),
+            "away": round(away_win * scale, 3),
+            "over15": round(over15 * scale, 3),
+            "over25": round(over25 * scale, 3),
+            "over35": round(over35 * scale, 3),
+            "btts": round(btts * scale, 3),
         },
         "modelExpectedGoals": {"home": round(lam_home, 3), "away": round(lam_away, 3)},
+        "modelInputs": {
+            "seasonGoalsPerMatch": {"homeFor": hgf, "homeAgainst": hga, "awayFor": agf, "awayAgainst": aga},
+            "recentVenueMatchesUsed": {
+                "home": home_recent[2] if home_recent else 0,
+                "away": away_recent[2] if away_recent else 0,
+            },
+            "recentFormWeight": 0.30,
+            "realXG": "unavailable",
+        },
     }
-
 
 def finalize_prediction_history(display_matches, previous_data, teams_map, now):
     previous_by_id = {
@@ -717,8 +771,7 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
                 and existing_grade.get("predictorScore") == (100 if exact else 70 if predicted_result == actual_result else 0)
             )
             history_by_id[mid] = {
-                "matchId": mid,
-                "utcDate": match.get("utcDate"),
+                "matchId": mid,                "utcDate": match.get("utcDate"),
                 "competition": match.get("competition"),
                 "home": match.get("home"),
                 "away": match.get("away"),
@@ -897,8 +950,7 @@ def main():
                 "enabled": bool(FD_API_KEY),
                 "requests": REQUEST_STATS["footballData"],
             },
-            "apiFootball": {
-                "enabled": bool(AF_API_KEY),
+            "apiFootball": {                "enabled": bool(AF_API_KEY),
                 "requests": REQUEST_STATS["apiFootball"],
                 "configuredLeagueIds": AF_LEAGUES,
                 "requestBudgetPerRun": AF_MAX_REQUESTS,

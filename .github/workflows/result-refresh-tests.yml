@@ -3,7 +3,7 @@ name: Result Refresh Tests
 on:
   push:
     branches:
-      - upgrade/match-analysis-v1
+      - main
     paths:
       - "fetch_data.py"
       - "tests/**"

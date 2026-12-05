@@ -709,6 +709,13 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
             exact = predicted.get("home") == actual_home and predicted.get("away") == actual_away
             predicted_result = "H" if predicted.get("home", 0) > predicted.get("away", 0) else "A" if predicted.get("home", 0) < predicted.get("away", 0) else "D"
             actual_result = "H" if actual_home > actual_away else "A" if actual_home < actual_away else "D"
+            existing_grade = history_by_id.get(mid, {})
+            actual_score = {"home": actual_home, "away": actual_away}
+            grade_is_unchanged = (
+                existing_grade.get("actualScore") == actual_score
+                and existing_grade.get("prediction") == prediction
+                and existing_grade.get("predictorScore") == (100 if exact else 70 if predicted_result == actual_result else 0)
+            )
             history_by_id[mid] = {
                 "matchId": mid,
                 "utcDate": match.get("utcDate"),
@@ -716,11 +723,11 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
                 "home": match.get("home"),
                 "away": match.get("away"),
                 "prediction": prediction,
-                "actualScore": {"home": actual_home, "away": actual_away},
+                "actualScore": actual_score,
                 "predictorScore": 100 if exact else 70 if predicted_result == actual_result else 0,
                 "exactScore": exact,
                 "resultCorrect": predicted_result == actual_result,
-                "gradedAt": now.isoformat(),
+                "gradedAt": existing_grade.get("gradedAt") if grade_is_unchanged else now.isoformat(),
             }
 
     return sorted(history_by_id.values(), key=lambda x: parse_iso_dt(x.get("utcDate")), reverse=True)

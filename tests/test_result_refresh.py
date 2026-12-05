@@ -18,7 +18,7 @@ class ResultRefreshTests(unittest.TestCase):
             "updatedAt": "2026-12-05T11:00:00+00:00",
             "teams": {},
             "matches": [{
-                "id": "match-1",
+                "id": "1",
                 "status": "IN_PLAY",
                 "home": "Home FC",
                 "away": "Away FC",

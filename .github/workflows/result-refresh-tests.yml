@@ -1,0 +1,34 @@
+name: Result Refresh Tests
+
+on:
+  push:
+    branches:
+      - upgrade/match-analysis-v1
+    paths:
+      - "fetch_data.py"
+      - "tests/**"
+      - ".github/workflows/result-refresh-tests.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "fetch_data.py"
+      - "tests/**"
+      - ".github/workflows/result-refresh-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run result refresh tests
+        run: python -m unittest discover -s tests -v

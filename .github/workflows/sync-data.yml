@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - upgrade/match-analysis-v1
+    paths:
+      - "fetch_data.py"
+      - ".github/workflows/sync-data.yml"
 
 permissions:
   contents: write

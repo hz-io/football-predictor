@@ -139,6 +139,8 @@ function formDetailsHtml(rows){if(!Array.isArray(rows)||!rows.length)return '';r
 function hasStats(t){return Number.isFinite(Number(t.gfAvg))&&Number.isFinite(Number(t.gaAvg))&&Number(t.played)>0;}
 function poisson(l,k){let f=1;for(let i=2;i<=k;i++)f*=i;return Math.pow(l,k)*Math.exp(-l)/f;}
 function predict(m){
+ // Never show a legacy/saved prediction when this fixture failed the current data-quality gate.
+ if(m.predictionUnavailable?.status==="unavailable")return {available:false,reason:"ဤပြိုင်ပွဲအတွက် အတည်ပြုနိုင်သော အသင်းဒေတာ မလုံလောက်ပါ။ ခန့်မှန်းချက်ကို မပြသပါ။"};
  // Prefer the immutable pre-match snapshot; never recalculate a saved prediction after results/form update.
  const saved=m.prediction;
  if(saved?.score&&saved?.probabilities){

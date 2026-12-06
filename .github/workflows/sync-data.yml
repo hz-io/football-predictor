@@ -16,6 +16,12 @@ permissions:
   pages: write
   id-token: write
 
+# Serialize every workflow that writes data.json on this branch.
+# This prevents full sync and result refresh from racing and conflicting.
+concurrency:
+  group: football-data-write-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-data:
     runs-on: ubuntu-latest

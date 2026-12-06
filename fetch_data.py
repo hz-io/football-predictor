@@ -279,7 +279,32 @@ def collect_standings(competitions, teams_map):
                     item["dataCoverage"]["standings"] = True
 
 
-def collect_matches(competitions, teams_map, now):
+
+def preserve_previous_finished_result(match, previous_matches):
+    """Keep a previously provider-confirmed final score if a later full sync regresses it."""
+    previous = (previous_matches or {}).get(str(match.get("id")))
+    if not isinstance(previous, dict) or previous.get("status") != "FINISHED":
+        return False
+    old_score = previous.get("score") or {}
+    old_home, old_away = old_score.get("home"), old_score.get("away")
+    if not isinstance(old_home, int) or not isinstance(old_away, int):
+        return False
+
+    current_score = match.get("score") or {}
+    current_home, current_away = current_score.get("home"), current_score.get("away")
+    if match.get("status") == "FINISHED" and isinstance(current_home, int) and isinstance(current_away, int):
+        return False
+
+    match["status"] = "FINISHED"
+    match["score"] = {"home": old_home, "away": old_away}
+    for key in ("resultUpdatedAt", "resultSource"):
+        if previous.get(key):
+            match[key] = previous[key]
+    match["resultPreservedFromPreviousSync"] = True
+    return True
+
+
+def collect_matches(competitions, teams_map, now, previous_data=None):
     start_date = (now - timedelta(days=FD_HISTORY_DAYS)).strftime("%Y-%m-%d")
     end_date = (now + timedelta(days=FD_FUTURE_DAYS)).strftime("%Y-%m-%d")
     matches = []
@@ -287,6 +312,10 @@ def collect_matches(competitions, teams_map, now):
     results_by_team = {}
     results_by_team_comp = {}
     schedule_by_team = {}
+    previous_matches = {
+        str(m.get("id")): m for m in (previous_data or {}).get("matches", [])
+        if isinstance(m, dict) and m.get("id")
+    }
 
     for comp in competitions:
         code = comp["code"]
@@ -330,6 +359,11 @@ def collect_matches(competitions, teams_map, now):
                 "away": away_name,
                 "score": full_time,
             }
+            preserve_previous_finished_result(item, previous_matches)
+            # Downstream form/H2H calculations must use the preserved final status and score.
+            status = item["status"]
+            full_time = item.get("score") or {}
+            home_goals, away_goals = full_time.get("home"), full_time.get("away")
             matches.append(item)
             seen_ids.add(mid)
 
@@ -954,7 +988,7 @@ def main():
 
     if FD_API_KEY:
         collect_standings(competitions, teams_map)
-    matches, history_from, future_to = collect_matches(competitions, teams_map, now)
+    matches, history_from, future_to = collect_matches(competitions, teams_map, now, previous_data)
 
     # Keep recent completed games for context, plus all upcoming games in the requested window.
     display_from = (now - timedelta(days=3)).strftime("%Y-%m-%d")

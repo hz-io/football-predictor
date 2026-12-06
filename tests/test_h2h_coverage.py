@@ -128,7 +128,7 @@ class H2HCoverageTests(unittest.TestCase):
         ]
         matches = [{
             "id": "3", "homeId": "10", "awayId": "20", "status": "TIMED",
-            "utcDate": "2026-12-07T12:00:00Z", "h2hRecent": local[:1],
+            "utcDate": "2026-12-07T12:00:00Z", "h2hRecent": local,
             "dataCoverage": {"h2h": True},
         }]
         stats = {

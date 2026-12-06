@@ -788,7 +788,7 @@ def build_prediction_snapshot(match, teams_map, created_at):
     away_recent = _recent_goal_rates(away, "awayLast5Details", code) or _recent_goal_rates(away, "last5Details", code)
     home_attack = _blend_rate(hgf, home_recent)
     home_defence = _blend_rate(hga, (home_recent[1], home_recent[0], home_recent[2]) if home_recent else None)
-    away_attack = _blend_rate(agf, (away_recent[1], away_recent[0], away_recent[2]) if away_recent else None)
+    away_attack = _blend_rate(agf, away_recent)
     away_defence = _blend_rate(aga, (away_recent[1], away_recent[0], away_recent[2]) if away_recent else None)
 
     # Keep a modest home advantage, while allowing verified recent venue form to matter.

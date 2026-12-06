@@ -77,6 +77,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # A fresh workflow run uploads a single github-pages artifact.
+      # Avoid re-running only the deploy job within the same run after an artifact exists.
 
       - name: Deploy website
         id: deployment

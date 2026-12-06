@@ -1,41 +1,65 @@
 import unittest
+from datetime import datetime, timezone
 
-from fetch_data import build_prediction_snapshot
+from fetch_data import (
+    build_prediction_snapshot,
+    finalize_prediction_history,
+    prediction_data_quality,
+)
 
 
 class PredictionModelTests(unittest.TestCase):
     def setUp(self):
         self.teams = {
             "home": {
-                "played": 14, "gfAvg": 1.4, "gaAvg": 1.0,
+                "leagueCode": "L1",
+                "played": 14,
+                "gfAvg": 1.4,
+                "gaAvg": 1.0,
+                "standingsByCompetition": {
+                    "L1": {"played": 14, "gfAvg": 1.4, "gaAvg": 1.0}
+                },
                 "homeLast5Details": [
-                    {"goalsFor": 2, "goalsAgainst": 0},
-                    {"goalsFor": 2, "goalsAgainst": 1},
-                    {"goalsFor": 3, "goalsAgainst": 0},
-                    {"goalsFor": 1, "goalsAgainst": 0},
-                    {"goalsFor": 2, "goalsAgainst": 1},
+                    {"competitionCode": "L1", "goalsFor": 2, "goalsAgainst": 0},
+                    {"competitionCode": "L1", "goalsFor": 2, "goalsAgainst": 1},
+                    {"competitionCode": "L1", "goalsFor": 3, "goalsAgainst": 0},
+                    {"competitionCode": "L1", "goalsFor": 1, "goalsAgainst": 0},
+                    {"competitionCode": "L1", "goalsFor": 2, "goalsAgainst": 1},
                 ],
             },
             "away": {
-                "played": 14, "gfAvg": 1.1, "gaAvg": 1.3,
+                "leagueCode": "L1",
+                "played": 14,
+                "gfAvg": 1.1,
+                "gaAvg": 1.3,
+                "standingsByCompetition": {
+                    "L1": {"played": 14, "gfAvg": 1.1, "gaAvg": 1.3}
+                },
                 "awayLast5Details": [
-                    {"goalsFor": 0, "goalsAgainst": 2},
-                    {"goalsFor": 1, "goalsAgainst": 2},
-                    {"goalsFor": 0, "goalsAgainst": 3},
-                    {"goalsFor": 1, "goalsAgainst": 1},
-                    {"goalsFor": 0, "goalsAgainst": 2},
+                    {"competitionCode": "L1", "goalsFor": 0, "goalsAgainst": 2},
+                    {"competitionCode": "L1", "goalsFor": 1, "goalsAgainst": 2},
+                    {"competitionCode": "L1", "goalsFor": 0, "goalsAgainst": 3},
+                    {"competitionCode": "L1", "goalsFor": 1, "goalsAgainst": 1},
+                    {"competitionCode": "L1", "goalsFor": 0, "goalsAgainst": 2},
                 ],
             },
         }
-        self.match = {"homeId": "home", "awayId": "away"}
+        self.match = {
+            "homeId": "home",
+            "awayId": "away",
+            "competitionCode": "L1",
+            "type": "League",
+        }
+        self.now = datetime(2026, 12, 5, tzinfo=timezone.utc)
 
-    def test_uses_recent_home_and_away_goal_form(self):
+    def test_uses_only_same_competition_recent_home_and_away_goal_form(self):
         prediction = build_prediction_snapshot(self.match, self.teams, "2026-12-05T00:00:00Z")
         self.assertIsNotNone(prediction)
-        self.assertEqual(prediction["model"], "form-aware-poisson-v2")
+        self.assertEqual(prediction["model"], "competition-gated-poisson-v3")
         self.assertGreater(prediction["modelExpectedGoals"]["home"], 1.4 * 1.08)
         self.assertLess(prediction["modelExpectedGoals"]["away"], 1.1 * 0.96)
         self.assertEqual(prediction["modelInputs"]["recentVenueMatchesUsed"], {"home": 5, "away": 5})
+        self.assertEqual(prediction["modelInputs"]["dataQuality"]["status"], "verified")
 
     def test_probabilities_are_normalized_and_have_valid_ranges(self):
         prediction = build_prediction_snapshot(self.match, self.teams, "2026-12-05T00:00:00Z")
@@ -49,57 +73,84 @@ class PredictionModelTests(unittest.TestCase):
             self.assertGreaterEqual(probabilities[key], 0)
             self.assertLessEqual(probabilities[key], 100)
 
-    def test_missing_season_baseline_does_not_invent_prediction(self):
+    def test_missing_competition_profile_does_not_fall_back_to_other_league(self):
+        cup_match = {**self.match, "competitionCode": "CUP", "type": "Cup"}
+        self.assertIsNone(build_prediction_snapshot(cup_match, self.teams, "2026-12-05T00:00:00Z"))
+        quality = prediction_data_quality(cup_match, self.teams)
+        self.assertEqual(quality["status"], "unavailable")
+        self.assertIn("home_competition_stats", quality["missingFields"])
+        self.assertIn("away_competition_stats", quality["missingFields"])
+
+    def test_cup_requires_at_least_three_competition_matches_for_each_team(self):
         teams = {
-            "home": {"played": 0, "gfAvg": None, "gaAvg": None},
-            "away": {"played": 0, "gfAvg": None, "gaAvg": None},
+            "home": {"standingsByCompetition": {"CUP": {"played": 3, "gfAvg": 1.2, "gaAvg": 0.8}}},
+            "away": {"standingsByCompetition": {"CUP": {"played": 3, "gfAvg": 1.0, "gaAvg": 1.1}}},
+        }
+        cup_match = {**self.match, "competitionCode": "CUP", "type": "Cup"}
+        self.assertIsNotNone(build_prediction_snapshot(cup_match, teams, "2026-12-05T00:00:00Z"))
+        teams["away"]["standingsByCompetition"]["CUP"]["played"] = 2
+        self.assertIsNone(build_prediction_snapshot(cup_match, teams, "2026-12-05T00:00:00Z"))
+
+    def test_league_requires_five_competition_matches(self):
+        teams = {
+            "home": {"standingsByCompetition": {"L1": {"played": 4, "gfAvg": 1.2, "gaAvg": 0.8}}},
+            "away": {"standingsByCompetition": {"L1": {"played": 10, "gfAvg": 1.0, "gaAvg": 1.1}}},
         }
         self.assertIsNone(build_prediction_snapshot(self.match, teams, "2026-12-05T00:00:00Z"))
 
-    def test_missing_recent_form_falls_back_to_season_rates(self):
+    def test_missing_recent_form_uses_same_competition_season_rates(self):
         teams = {
-            "home": {"played": 10, "gfAvg": 1.5, "gaAvg": 1.0},
-            "away": {"played": 10, "gfAvg": 1.0, "gaAvg": 1.4},
+            "home": {"standingsByCompetition": {"L1": {"played": 10, "gfAvg": 1.5, "gaAvg": 1.0}}},
+            "away": {"standingsByCompetition": {"L1": {"played": 10, "gfAvg": 1.0, "gaAvg": 1.4}}},
         }
         prediction = build_prediction_snapshot(self.match, teams, "2026-12-05T00:00:00Z")
         self.assertEqual(prediction["modelInputs"]["recentVenueMatchesUsed"], {"home": 0, "away": 0})
         self.assertEqual(prediction["modelInputs"]["realXG"], "unavailable")
 
-    def test_future_fixture_is_recomputed_when_model_version_changes(self):
-        from datetime import datetime, timezone
-        from fetch_data import finalize_prediction_history
-
+    def test_future_fixture_is_recomputed_under_competition_gate(self):
         teams = {
-            "home": {"played": 10, "gfAvg": 1.5, "gaAvg": 1.0},
-            "away": {"played": 10, "gfAvg": 1.0, "gaAvg": 1.4},
+            "home": {"standingsByCompetition": {"L1": {"played": 10, "gfAvg": 1.5, "gaAvg": 1.0}}},
+            "away": {"standingsByCompetition": {"L1": {"played": 10, "gfAvg": 1.0, "gaAvg": 1.4}}},
         }
         old_prediction = {
-            "model": "poisson-v1",
+            "model": "form-aware-poisson-v2",
             "score": {"home": 0, "away": 0},
             "probabilities": {"home": 30, "draw": 40, "away": 30},
         }
         matches = [{
-            "id": "future", "homeId": "home", "awayId": "away",
+            **self.match, "id": "future", "status": "TIMED",
+            "score": {"home": None, "away": None}, "prediction": old_prediction,
+        }]
+        previous = {"matches": [{"id": "future", "prediction": old_prediction}], "predictionHistory": []}
+        finalize_prediction_history(matches, previous, teams, self.now)
+        self.assertEqual(matches[0]["prediction"]["model"], "competition-gated-poisson-v3")
+        self.assertNotEqual(matches[0]["prediction"], old_prediction)
+        self.assertNotIn("predictionUnavailable", matches[0])
+
+    def test_future_fixture_with_insufficient_data_loses_old_prediction(self):
+        old_prediction = {
+            "model": "form-aware-poisson-v2",
+            "score": {"home": 1, "away": 0},
+            "probabilities": {"home": 50, "draw": 25, "away": 25},
+        }
+        matches = [{
+            **self.match, "id": "cup-future", "competitionCode": "CUP", "type": "Cup",
             "status": "TIMED", "score": {"home": None, "away": None},
             "prediction": old_prediction,
         }]
-        previous = {"matches": [{"id": "future", "prediction": old_prediction}], "predictionHistory": []}
-        finalize_prediction_history(matches, previous, teams, datetime(2026, 12, 5, tzinfo=timezone.utc))
-        self.assertEqual(matches[0]["prediction"]["model"], "form-aware-poisson-v2")
-        self.assertNotEqual(matches[0]["prediction"], old_prediction)
+        previous = {"matches": [{"id": "cup-future", "prediction": old_prediction}], "predictionHistory": []}
+        finalize_prediction_history(matches, previous, self.teams, self.now)
+        self.assertNotIn("prediction", matches[0])
+        self.assertEqual(matches[0]["predictionUnavailable"]["status"], "unavailable")
 
     def test_finished_fixture_keeps_frozen_old_prediction(self):
-        from datetime import datetime, timezone
-        from fetch_data import finalize_prediction_history
-
-        old_prediction = {"model": "poisson-v1", "score": {"home": 1, "away": 0}}
+        old_prediction = {"model": "form-aware-poisson-v2", "score": {"home": 1, "away": 0}}
         matches = [{
-            "id": "finished", "homeId": "home", "awayId": "away",
-            "status": "FINISHED", "score": {"home": 1, "away": 1},
-            "prediction": old_prediction,
+            **self.match, "id": "finished", "status": "FINISHED",
+            "score": {"home": 1, "away": 1}, "prediction": old_prediction,
         }]
         previous = {"matches": [{"id": "finished", "prediction": old_prediction}], "predictionHistory": []}
-        finalize_prediction_history(matches, previous, {}, datetime(2026, 12, 5, tzinfo=timezone.utc))
+        finalize_prediction_history(matches, previous, {}, self.now)
         self.assertEqual(matches[0]["prediction"], old_prediction)
 
 

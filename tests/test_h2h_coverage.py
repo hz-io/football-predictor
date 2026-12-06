@@ -48,7 +48,7 @@ class H2HCoverageTests(unittest.TestCase):
     def test_missing_api_team_mapping_does_not_hide_local_h2h(self):
         teams = {
             "10": {"id": "10", "name": "Home", "injuries": [], "suspensions": [], "dataCoverage": {"injuriesChecked": False, "h2h": False}},
-            "20": {"id": "20", "name": "Away", "injuries": [], "suspensions": []},
+            "20": {"id": "20", "name": "Away", "injuries": [], "suspensions": [], "dataCoverage": {"injuriesChecked": False, "h2h": False}},
         }
         local = [{"date": "2026-12-01T12:00:00Z", "home": "Home", "away": "Away",
                   "score": {"home": 2, "away": 0}, "competition": "Test League"}]
@@ -74,8 +74,8 @@ class H2HCoverageTests(unittest.TestCase):
 
     def test_empty_api_h2h_response_does_not_erase_local_history(self):
         teams = {
-            "10": {"id": "10", "name": "Home", "injuries": [], "suspensions": []},
-            "20": {"id": "20", "name": "Away", "injuries": [], "suspensions": []},
+            "10": {"id": "10", "name": "Home", "injuries": [], "suspensions": [], "dataCoverage": {"injuriesChecked": False, "h2h": False}},
+            "20": {"id": "20", "name": "Away", "injuries": [], "suspensions": [], "dataCoverage": {"injuriesChecked": False, "h2h": False}},
         }
         local = [{"date": "2026-12-01T12:00:00Z", "home": "Home", "away": "Away",
                   "score": {"home": 2, "away": 0}, "competition": "Test League"}]

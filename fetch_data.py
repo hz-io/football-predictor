@@ -419,7 +419,15 @@ def collect_matches(competitions, teams_map, now):
 
     for match in matches:
         pair = tuple(sorted([match["homeId"], match["awayId"]]))
-        match["h2hRecent"] = h2h_by_pair.get(pair, [])[:5]
+        local_h2h = h2h_by_pair.get(pair, [])[:5]
+        match["h2hRecent"] = local_h2h
+        match["dataCoverage"] = match.get("dataCoverage") or {}
+        match["dataCoverage"]["h2h"] = bool(local_h2h)
+        if local_h2h:
+            match["h2hSource"] = "football-data.org-history"
+            match["h2hStatus"] = "found_local_history"
+        else:
+            match["h2hStatus"] = "not_found_in_available_window"
 
     return matches, start_date, end_date
 
@@ -559,7 +567,16 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         home_af = af_team_map.get(str(match.get("homeId")))
         away_af = af_team_map.get(str(match.get("awayId")))
         if not home_af or not away_af:
-            match["h2hStatus"] = "team_mapping_unavailable"
+            # Keep verified H2H already assembled from football-data.org history.
+            # A missing API-Football team mapping must not hide existing records.
+            match["dataCoverage"] = match.get("dataCoverage") or {}
+            has_local_h2h = bool(match.get("h2hRecent"))
+            match["dataCoverage"]["h2h"] = has_local_h2h
+            if has_local_h2h:
+                match["h2hStatus"] = "found_local_history"
+                match["h2hSource"] = match.get("h2hSource") or "football-data.org-history"
+            else:
+                match["h2hStatus"] = "team_mapping_unavailable"
             continue
         if h2h_used >= H2H_MAX_REQUESTS or REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
             match["h2hStatus"] = "request_budget_deferred"
@@ -568,7 +585,16 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         payload = af_get(f"/fixtures/headtohead?h2h={home_af}-{away_af}&last=5")
         h2h_used += 1
         if payload is None:
-            match["h2hStatus"] = "provider_error"
+            # Preserve local H2H if the optional API-Football request fails.
+            match["dataCoverage"] = match.get("dataCoverage") or {}
+            has_local_h2h = bool(match.get("h2hRecent"))
+            match["dataCoverage"]["h2h"] = has_local_h2h
+            match["h2hProviderStatus"] = "provider_error"
+            if has_local_h2h:
+                match["h2hStatus"] = "found_local_history"
+                match["h2hSource"] = match.get("h2hSource") or "football-data.org-history"
+            else:
+                match["h2hStatus"] = "provider_error"
             continue
         response = payload.get("response")
         if not isinstance(response, list):
@@ -596,12 +622,24 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
                 "competition": ((fixture.get("league") or {}).get("name")),
             })
         records.sort(key=lambda x: parse_iso_dt(x.get("date")), reverse=True)
-        match["h2hRecent"] = records[:5]
+        local_h2h = (match.get("h2hRecent") or [])[:5]
+        # Replace local history only when the provider returned verified records.
+        # An empty provider response is not evidence that known history does not exist.
+        if records:
+            match["h2hRecent"] = records[:5]
+            match["h2hSource"] = "api-football"
+            match["h2hStatus"] = "found"
+        elif local_h2h:
+            match["h2hRecent"] = local_h2h
+            match["h2hSource"] = match.get("h2hSource") or "football-data.org-history"
+            match["h2hStatus"] = "found_local_history"
+        else:
+            match["h2hRecent"] = []
+            match["h2hSource"] = "api-football"
+            match["h2hStatus"] = "checked_no_history"
         match["h2hCheckedAt"] = now.isoformat()
-        match["h2hSource"] = "api-football"
-        match["h2hStatus"] = "found" if records else "checked_no_history"
         match["dataCoverage"] = match.get("dataCoverage") or {}
-        match["dataCoverage"]["h2h"] = bool(records)
+        match["dataCoverage"]["h2h"] = bool(match.get("h2hRecent"))
 
     REQUEST_STATS["apiFootball"]["diagnostics"] = af_diagnostics
     print(

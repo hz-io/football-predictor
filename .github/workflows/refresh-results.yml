@@ -15,8 +15,9 @@ permissions:
   pages: write
   id-token: write
 
+# Use the same lock as the full sync workflow because both write data.json.
 concurrency:
-  group: finished-match-result-refresh
+  group: football-data-write-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

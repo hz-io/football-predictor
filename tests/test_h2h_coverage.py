@@ -47,7 +47,7 @@ class H2HCoverageTests(unittest.TestCase):
 
     def test_missing_api_team_mapping_does_not_hide_local_h2h(self):
         teams = {
-            "10": {"id": "10", "name": "Home", "injuries": [], "suspensions": []},
+            "10": {"id": "10", "name": "Home", "injuries": [], "suspensions": [], "dataCoverage": {"injuriesChecked": False, "h2h": False}},
             "20": {"id": "20", "name": "Away", "injuries": [], "suspensions": []},
         }
         local = [{"date": "2026-12-01T12:00:00Z", "home": "Home", "away": "Away",

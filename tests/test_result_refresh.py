@@ -2,7 +2,7 @@ import copy
 import unittest
 from datetime import datetime, timezone
 
-from fetch_data import apply_match_result_refresh
+from fetch_data import apply_match_result_refresh, preserve_previous_finished_result
 
 
 class ResultRefreshTests(unittest.TestCase):
@@ -28,6 +28,40 @@ class ResultRefreshTests(unittest.TestCase):
             }],
             "predictionHistory": [],
         }
+
+    def test_full_sync_preserves_previously_confirmed_finished_result(self):
+        previous_matches = {
+            "1": {
+                "id": "1",
+                "status": "FINISHED",
+                "score": {"home": 3, "away": 1},
+                "resultUpdatedAt": "2026-12-05T12:00:00+00:00",
+                "resultSource": "football-data.org",
+            }
+        }
+        fresh_match = {
+            "id": "1",
+            "status": "TIMED",
+            "score": {"home": None, "away": None},
+        }
+        preserved = preserve_previous_finished_result(fresh_match, previous_matches)
+        self.assertTrue(preserved)
+        self.assertEqual(fresh_match["status"], "FINISHED")
+        self.assertEqual(fresh_match["score"], {"home": 3, "away": 1})
+        self.assertEqual(fresh_match["resultSource"], "football-data.org")
+
+    def test_full_sync_does_not_override_a_new_complete_provider_result(self):
+        previous_matches = {
+            "1": {"id": "1", "status": "FINISHED", "score": {"home": 3, "away": 1}}
+        }
+        fresh_match = {
+            "id": "1",
+            "status": "FINISHED",
+            "score": {"home": 2, "away": 0},
+        }
+        preserved = preserve_previous_finished_result(fresh_match, previous_matches)
+        self.assertFalse(preserved)
+        self.assertEqual(fresh_match["score"], {"home": 2, "away": 0})
 
     def test_finished_score_updates_match_and_grades_frozen_prediction(self):
         payload = {"matches": [{

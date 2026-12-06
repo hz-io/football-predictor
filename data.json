@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:47:01.711352+00:00",
+  "updatedAt": "2026-12-06T12:40:17.281324+00:00",
   "dateRange": {
     "from": "2026-12-03",
     "to": "2027-01-05"
@@ -1577,10 +1577,10 @@
       "gaAvg": 1.5,
       "last5": [
         "W",
+        "W",
         "D",
         "W",
-        "W",
-        "D"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-09",
@@ -1628,11 +1628,11 @@
       "gfAvg": 1.64,
       "gaAvg": 0.86,
       "last5": [
+        "W",
         "L",
         "W",
         "W",
-        "W",
-        "L"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-09",
@@ -1655,10 +1655,10 @@
       "gaAvg": 1.71,
       "last5": [
         "W",
-        "L",
-        "L",
         "W",
-        "D"
+        "L",
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-11",
@@ -1732,11 +1732,11 @@
       "gfAvg": 1.36,
       "gaAvg": 1.07,
       "last5": [
+        "L",
         "D",
         "W",
         "D",
-        "D",
-        "L"
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-08",
@@ -1779,10 +1779,10 @@
       "leagueCode": "SA",
       "leagueName": "Serie A",
       "leagueRank": 11,
-      "leaguePoints": 16,
-      "played": 13,
+      "leaguePoints": 17,
+      "played": 14,
       "gfAvg": 1.0,
-      "gaAvg": 1.54,
+      "gaAvg": 1.5,
       "last5": [
         "W",
         "W",
@@ -1831,10 +1831,10 @@
       "leagueCode": "SA",
       "leagueName": "Serie A",
       "leagueRank": 13,
-      "leaguePoints": 14,
-      "played": 13,
-      "gfAvg": 1.23,
-      "gaAvg": 1.54,
+      "leaguePoints": 15,
+      "played": 14,
+      "gfAvg": 1.21,
+      "gaAvg": 1.5,
       "last5": [
         "L",
         "L",
@@ -1864,9 +1864,9 @@
       "last5": [
         "L",
         "L",
-        "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-14",
@@ -1889,10 +1889,10 @@
       "gaAvg": 1.93,
       "last5": [
         "L",
+        "L",
         "D",
         "L",
-        "L",
-        "W"
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -2993,7 +2993,7 @@
     {
       "id": "558507",
       "utcDate": "2026-12-05T14:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3002,8 +3002,8 @@
       "awayId": "7397",
       "away": "Como 1907",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -3185,7 +3185,7 @@
     {
       "id": "558501",
       "utcDate": "2026-12-05T17:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3194,8 +3194,8 @@
       "awayId": "108",
       "away": "Inter",
       "score": {
-        "home": 4,
-        "away": 4
+        "home": null,
+        "away": null
       }
     },
     {
@@ -3249,7 +3249,7 @@
     {
       "id": "558508",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -3258,8 +3258,8 @@
       "awayId": "5890",
       "away": "Lecce",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {

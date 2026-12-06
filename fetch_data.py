@@ -481,11 +481,21 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         return
 
     season = now.year if now.month >= 7 else now.year - 1
+    # The configured free API-Football plan only exposes seasons through 2024.
+    # Use that supported season solely to map stable team IDs for H2H lookups.
+    # Injury lookups must continue using the current season so stale records are
+    # never presented as current injuries or suspensions.
+    team_mapping_season = max(2022, min(2024, int(os.environ.get("AF_TEAM_MAPPING_SEASON", "2024"))))
     name_index = build_team_name_index(teams_map)
     af_team_map = {}
     af_team_leagues = {}
     league_team_ids = {}
-    af_diagnostics = {"teamLookups": {}, "injuryLookups": {}}
+    af_diagnostics = {
+        "teamLookups": {},
+        "injuryLookups": {},
+        "teamMappingSeason": team_mapping_season,
+        "injurySeason": season,
+    }
     previous_matches = {
         str(m.get("id")): m for m in (previous_data or {}).get("matches", [])
         if m.get("id")
@@ -495,7 +505,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
     for league_id in AF_LEAGUES:
         if REQUEST_STATS["apiFootball"]["calls"] >= AF_MAX_REQUESTS:
             break
-        teams_payload = af_get(f"/teams?league={league_id}&season={season}")
+        teams_payload = af_get(f"/teams?league={league_id}&season={team_mapping_season}")
         if teams_payload and isinstance(teams_payload.get("response"), list):
             league_team_ids[league_id] = set()
             provider_errors = provider_error_summary(teams_payload)
@@ -616,6 +626,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
             match["h2hStatus"] = "request_budget_deferred"
             continue
 
+        match["h2hAttemptedAt"] = now.isoformat()
         payload = af_get(f"/fixtures/headtohead?h2h={home_af}-{away_af}&last=5")
         h2h_used += 1
         if payload is None:
@@ -634,6 +645,7 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
         if not isinstance(response, list):
             match["h2hStatus"] = "invalid_provider_response"
             continue
+        match["h2hCheckedAt"] = now.isoformat()
 
         records = []
         for fixture in response:
@@ -657,11 +669,32 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
             })
         records.sort(key=lambda x: parse_iso_dt(x.get("date")), reverse=True)
         local_h2h = (match.get("h2hRecent") or [])[:5]
-        # Replace local history only when the provider returned verified records.
-        # An empty provider response is not evidence that known history does not exist.
+        # Combine verified provider records with local history when the provider
+        # returns fewer than five. Deduplicate exact fixture records and retain
+        # only the five most recent; never manufacture missing meetings.
         if records:
-            match["h2hRecent"] = records[:5]
-            match["h2hSource"] = "api-football"
+            combined = []
+            seen = set()
+            for row in records + local_h2h:
+                score = row.get("score") or {}
+                key = (
+                    str(row.get("date") or "")[:10],
+                    str(row.get("home") or "").strip().casefold(),
+                    str(row.get("away") or "").strip().casefold(),
+                    score.get("home"),
+                    score.get("away"),
+                )
+                if key in seen:
+                    continue
+                seen.add(key)
+                combined.append(row)
+            combined.sort(key=lambda x: parse_iso_dt(x.get("date")), reverse=True)
+            match["h2hRecent"] = combined[:5]
+            match["h2hSource"] = (
+                "api-football+football-data.org-history"
+                if len(combined) > len(records)
+                else "api-football"
+            )
             match["h2hStatus"] = "found"
         elif local_h2h:
             match["h2hRecent"] = local_h2h
@@ -671,7 +704,6 @@ def enrich_with_api_football(teams_map, matches, now, previous_data=None):
             match["h2hRecent"] = []
             match["h2hSource"] = "api-football"
             match["h2hStatus"] = "checked_no_history"
-        match["h2hCheckedAt"] = now.isoformat()
         match["dataCoverage"] = match.get("dataCoverage") or {}
         match["dataCoverage"]["h2h"] = bool(match.get("h2hRecent"))
 
@@ -1077,6 +1109,8 @@ def main():
         "teamsWithInjuryChecks": sum(1 for t in teams_map.values() if t["dataCoverage"]["injuriesChecked"]),
         "matchesWithH2H": sum(1 for m in display_matches if m.get("dataCoverage", {}).get("h2h")),
         "matchesWithH2HChecked": sum(1 for m in display_matches if m.get("h2hCheckedAt")),
+        "matchesWithH2HAttempts": sum(1 for m in display_matches if m.get("h2hAttemptedAt")),
+        "matchesWithH2HLocalChecked": sum(1 for m in display_matches if m.get("h2hStatus")),
     }
 
     output = {

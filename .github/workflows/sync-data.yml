@@ -47,8 +47,6 @@ jobs:
           git add data.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: update football data.json"
-            # The branch may advance while the data sync is running.
-            # Rebase the generated data commit onto the latest working branch before pushing.
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           else
@@ -61,9 +59,10 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    # Share the same non-cancelling lock with deploy-pages.yml.
     concurrency:
       group: pages
-      cancel-in-progress: true
+      cancel-in-progress: false
     steps:
       - name: Checkout latest branch data
         uses: actions/checkout@v4
@@ -77,8 +76,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      # A fresh workflow run uploads a single github-pages artifact.
-      # Avoid re-running only the deploy job within the same run after an artifact exists.
 
       - name: Deploy website
         id: deployment

@@ -691,12 +691,59 @@ def poisson_probability(lam, goals):
     return (lam ** goals) * math.exp(-lam) / math.factorial(goals)
 
 
-def _recent_goal_rates(team, venue_key):
-    """Return recent goals-for/against rates from verified finished-match records."""
+def prediction_data_quality(match, teams_map):
+    """Require verified scoring data from the exact competition being predicted."""
+    code = str(match.get("competitionCode") or "")
+    is_cup = match.get("type") == "Cup"
+    minimum_played = 3 if is_cup else 5
+    missing = []
+    profiles = {}
+
+    if not code:
+        missing.append("competition_code")
+
+    for side, team_id in (("home", match.get("homeId")), ("away", match.get("awayId"))):
+        team = teams_map.get(str(team_id), {})
+        profile = (team.get("standingsByCompetition") or {}).get(code)
+        if not profile and str(team.get("leagueCode") or "") == code:
+            profile = team
+        if not isinstance(profile, dict):
+            missing.append(f"{side}_competition_stats")
+            continue
+
+        try:
+            played = int(profile.get("played") or 0)
+            gf_avg = float(profile.get("gfAvg"))
+            ga_avg = float(profile.get("gaAvg"))
+        except (TypeError, ValueError):
+            missing.append(f"{side}_competition_stats")
+            continue
+
+        import math
+        if played < minimum_played:
+            missing.append(f"{side}_competition_sample")
+        if not all(math.isfinite(value) and value >= 0 for value in (gf_avg, ga_avg)):
+            missing.append(f"{side}_competition_goal_rates")
+        profiles[side] = {"played": played, "gfAvg": gf_avg, "gaAvg": ga_avg}
+
+    return {
+        "status": "verified" if not missing else "unavailable",
+        "competitionCode": code or None,
+        "minimumPlayed": minimum_played,
+        "homePlayed": profiles.get("home", {}).get("played", 0),
+        "awayPlayed": profiles.get("away", {}).get("played", 0),
+        "missingFields": missing,
+        "reason": None if not missing else "Insufficient verified data for this competition.",
+    }
+
+
+def _recent_goal_rates(team, venue_key, competition_code):
+    """Return recent goals rates only from the same competition as the fixture."""
     rows = team.get(venue_key) or []
     valid = [
         row for row in rows
         if isinstance(row, dict)
+        and str(row.get("competitionCode") or "") == str(competition_code)
         and isinstance(row.get("goalsFor"), (int, float))
         and isinstance(row.get("goalsAgainst"), (int, float))
     ][-5:]
@@ -724,23 +771,21 @@ def build_prediction_snapshot(match, teams_map, created_at):
     This is a model estimate, not provider xG. Recent form has deliberately
     limited weight so five matches cannot overwhelm the season sample.
     """
-    home = teams_map.get(str(match.get("homeId")), {})
-    away = teams_map.get(str(match.get("awayId")), {})
-    required = (home.get("gfAvg"), home.get("gaAvg"), away.get("gfAvg"), away.get("gaAvg"))
-    try:
-        hgf, hga, agf, aga = [float(x) for x in required]
-        home_played, away_played = int(home.get("played") or 0), int(away.get("played") or 0)
-        if home_played <= 0 or away_played <= 0:
-            return None
-        import math
-        if not all(math.isfinite(x) and x >= 0 for x in (hgf, hga, agf, aga)):
-            return None
-    except (TypeError, ValueError):
+    quality = prediction_data_quality(match, teams_map)
+    if quality["status"] != "verified":
         return None
 
-    # Prefer venue-specific recent records where available; otherwise use all-venue form.
-    home_recent = _recent_goal_rates(home, "homeLast5Details") or _recent_goal_rates(home, "last5Details")
-    away_recent = _recent_goal_rates(away, "awayLast5Details") or _recent_goal_rates(away, "last5Details")
+    home = teams_map.get(str(match.get("homeId")), {})
+    away = teams_map.get(str(match.get("awayId")), {})
+    code = str(match.get("competitionCode") or "")
+    home_profile = (home.get("standingsByCompetition") or {}).get(code) or home
+    away_profile = (away.get("standingsByCompetition") or {}).get(code) or away
+    hgf, hga = float(home_profile["gfAvg"]), float(home_profile["gaAvg"])
+    agf, aga = float(away_profile["gfAvg"]), float(away_profile["gaAvg"])
+
+    # Recent venue form is blended only when it belongs to this exact competition.
+    home_recent = _recent_goal_rates(home, "homeLast5Details", code) or _recent_goal_rates(home, "last5Details", code)
+    away_recent = _recent_goal_rates(away, "awayLast5Details", code) or _recent_goal_rates(away, "last5Details", code)
     home_attack = _blend_rate(hgf, home_recent)
     home_defence = _blend_rate(hga, (home_recent[1], home_recent[0], home_recent[2]) if home_recent else None)
     away_attack = _blend_rate(agf, (away_recent[1], away_recent[0], away_recent[2]) if away_recent else None)
@@ -781,7 +826,7 @@ def build_prediction_snapshot(match, teams_map, created_at):
     scale = 100.0 / total
     return {
         "createdAt": created_at,
-        "model": "form-aware-poisson-v2",
+        "model": "competition-gated-poisson-v3",
         "score": {"home": best["home"], "away": best["away"]},
         "probabilities": {
             "home": round(home_win * scale, 3),
@@ -799,6 +844,7 @@ def build_prediction_snapshot(match, teams_map, created_at):
                 "away": away_recent[2] if away_recent else 0,
             },
             "recentFormWeight": 0.30,
+            "dataQuality": quality,
             "realXG": "unavailable",
         },
     }
@@ -819,14 +865,28 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
         old = previous_by_id.get(mid, {})
         prediction = old.get("prediction") or history_by_id.get(mid, {}).get("prediction")
         is_upcoming = match.get("status") in ("SCHEDULED", "TIMED")
-        model_is_outdated = bool(prediction) and prediction.get("model") != "form-aware-poisson-v2"
-        if is_upcoming and (not prediction or model_is_outdated):
-            # Rebuild only future, not-yet-started fixtures when the model version changes.
-            # In-play and finished matches keep their original frozen prediction snapshot.
-            prediction = build_prediction_snapshot(match, teams_map, now.isoformat())
-            if prediction:
+        model_is_outdated = bool(prediction) and prediction.get("model") != "competition-gated-poisson-v3"
+        if is_upcoming:
+            # Every upcoming fixture must pass the competition-specific data gate,
+            # including fixtures that already have an older saved prediction.
+            quality = prediction_data_quality(match, teams_map)
+            if quality["status"] != "verified":
+                prediction = None
+                match.pop("prediction", None)
+                match["predictionUnavailable"] = quality
+            elif not prediction or model_is_outdated:
+                prediction = build_prediction_snapshot(match, teams_map, now.isoformat())
+                if prediction:
+                    match["prediction"] = prediction
+                    match.pop("predictionUnavailable", None)
+                else:
+                    match.pop("prediction", None)
+                    match["predictionUnavailable"] = quality
+            else:
                 match["prediction"] = prediction
+                match.pop("predictionUnavailable", None)
         elif prediction:
+            # In-play and finished fixtures retain their immutable pre-match snapshot.
             match["prediction"] = prediction
         elif match.get("status") not in ("FINISHED", "CANCELLED", "POSTPONED", "SUSPENDED", "IN_PLAY", "PAUSED"):
             prediction = build_prediction_snapshot(match, teams_map, now.isoformat())

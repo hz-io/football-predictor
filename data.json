@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-06T09:21:59.212161+00:00",
+  "updatedAt": "2026-12-06T09:58:58.255087+00:00",
   "dateRange": {
     "historyFrom": "2025-12-06",
     "from": "2026-12-03",
@@ -11,27 +11,67 @@
       "enabled": true,
       "requests": {
         "calls": 25,
-        "success": 22,
-        "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
+        "success": 23,
+        "errors": 2
       }
     },
     "apiFootball": {
       "enabled": true,
       "requests": {
-        "calls": 12,
-        "success": 12,
+        "calls": 20,
+        "success": 20,
         "errors": 0,
         "skippedByBudget": 0,
         "diagnostics": {
           "teamLookups": {
             "39": {
-              "providerTeams": 0,
-              "matchedTeams": 0,
+              "providerTeams": 20,
+              "matchedTeams": 14,
+              "providerResults": 20,
+              "providerErrors": {},
+              "status": "ok"
+            },
+            "2": {
+              "providerTeams": 81,
+              "matchedTeams": 21,
+              "providerResults": 81,
+              "providerErrors": {},
+              "status": "ok"
+            },
+            "140": {
+              "providerTeams": 20,
+              "matchedTeams": 15,
+              "providerResults": 20,
+              "providerErrors": {},
+              "status": "ok"
+            },
+            "78": {
+              "providerTeams": 19,
+              "matchedTeams": 5,
+              "providerResults": 19,
+              "providerErrors": {},
+              "status": "ok"
+            },
+            "135": {
+              "providerTeams": 20,
+              "matchedTeams": 16,
+              "providerResults": 20,
+              "providerErrors": {},
+              "status": "ok"
+            },
+            "61": {
+              "providerTeams": 19,
+              "matchedTeams": 11,
+              "providerResults": 19,
+              "providerErrors": {},
+              "status": "ok"
+            }
+          },
+          "injuryLookups": {
+            "39": {
+              "validResponse": false,
+              "providerRecords": 0,
+              "matchedTeams": 14,
               "providerResults": 0,
               "providerErrors": {
                 "plan": "Free plans do not have access to this season, try from 2022 to 2024."
@@ -39,8 +79,9 @@
               "status": "provider_error"
             },
             "2": {
-              "providerTeams": 0,
-              "matchedTeams": 0,
+              "validResponse": false,
+              "providerRecords": 0,
+              "matchedTeams": 21,
               "providerResults": 0,
               "providerErrors": {
                 "plan": "Free plans do not have access to this season, try from 2022 to 2024."
@@ -48,8 +89,9 @@
               "status": "provider_error"
             },
             "140": {
-              "providerTeams": 0,
-              "matchedTeams": 0,
+              "validResponse": false,
+              "providerRecords": 0,
+              "matchedTeams": 15,
               "providerResults": 0,
               "providerErrors": {
                 "plan": "Free plans do not have access to this season, try from 2022 to 2024."
@@ -57,8 +99,9 @@
               "status": "provider_error"
             },
             "78": {
-              "providerTeams": 0,
-              "matchedTeams": 0,
+              "validResponse": false,
+              "providerRecords": 0,
+              "matchedTeams": 5,
               "providerResults": 0,
               "providerErrors": {
                 "plan": "Free plans do not have access to this season, try from 2022 to 2024."
@@ -66,8 +109,9 @@
               "status": "provider_error"
             },
             "135": {
-              "providerTeams": 0,
-              "matchedTeams": 0,
+              "validResponse": false,
+              "providerRecords": 0,
+              "matchedTeams": 16,
               "providerResults": 0,
               "providerErrors": {
                 "plan": "Free plans do not have access to this season, try from 2022 to 2024."
@@ -75,8 +119,9 @@
               "status": "provider_error"
             },
             "61": {
-              "providerTeams": 0,
-              "matchedTeams": 0,
+              "validResponse": false,
+              "providerRecords": 0,
+              "matchedTeams": 11,
               "providerResults": 0,
               "providerErrors": {
                 "plan": "Free plans do not have access to this season, try from 2022 to 2024."
@@ -84,68 +129,8 @@
               "status": "provider_error"
             }
           },
-          "injuryLookups": {
-            "39": {
-              "validResponse": false,
-              "providerRecords": 0,
-              "matchedTeams": 0,
-              "providerResults": 0,
-              "providerErrors": {
-                "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-              },
-              "status": "provider_error"
-            },
-            "2": {
-              "validResponse": false,
-              "providerRecords": 0,
-              "matchedTeams": 0,
-              "providerResults": 0,
-              "providerErrors": {
-                "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-              },
-              "status": "provider_error"
-            },
-            "140": {
-              "validResponse": false,
-              "providerRecords": 0,
-              "matchedTeams": 0,
-              "providerResults": 0,
-              "providerErrors": {
-                "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-              },
-              "status": "provider_error"
-            },
-            "78": {
-              "validResponse": false,
-              "providerRecords": 0,
-              "matchedTeams": 0,
-              "providerResults": 0,
-              "providerErrors": {
-                "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-              },
-              "status": "provider_error"
-            },
-            "135": {
-              "validResponse": false,
-              "providerRecords": 0,
-              "matchedTeams": 0,
-              "providerResults": 0,
-              "providerErrors": {
-                "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-              },
-              "status": "provider_error"
-            },
-            "61": {
-              "validResponse": false,
-              "providerRecords": 0,
-              "matchedTeams": 0,
-              "providerResults": 0,
-              "providerErrors": {
-                "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-              },
-              "status": "provider_error"
-            }
-          }
+          "teamMappingSeason": 2024,
+          "injurySeason": 2026
         }
       },
       "configuredLeagueIds": [
@@ -184,18 +169,15 @@
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
     "matchesWithH2H": 271,
-    "matchesWithH2HChecked": 0
+    "matchesWithH2HChecked": 8,
+    "matchesWithH2HAttempts": 8,
+    "matchesWithH2HLocalChecked": 380
   },
   "sourceErrors": [
     {
       "source": "footballData",
       "status": 403,
       "url": "https://api.football-data.org/v4/competitions/CDR/standings"
-    },
-    {
-      "source": "footballData",
-      "status": 404,
-      "url": "https://api.football-data.org/v4/competitions/CLI/standings"
     },
     {
       "source": "footballData",
@@ -80751,6 +80733,7 @@
         "home": 3,
         "away": 0
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-05T12:30:00Z",
@@ -81637,6 +81620,63 @@
       }
     },
     {
+      "id": "560673",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 14,
+      "homeId": "66",
+      "home": "Man United",
+      "awayId": "1076",
+      "away": "Coventry City",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "resultPreservedFromPreviousSync": true,
+      "h2hRecent": [
+        {
+          "date": "2026-12-05T15:00:00Z",
+          "home": "Man United",
+          "away": "Coventry City",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "competition": "Premier League"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-03T14:55:16.310084+00:00",
+        "model": "poisson-v1",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 39.666,
+          "draw": 23.271,
+          "away": 37.063,
+          "over15": 83.32,
+          "over25": 62.753,
+          "over35": 40.549,
+          "btts": 64.25
+        },
+        "modelExpectedGoals": {
+          "home": 1.65,
+          "away": 1.589
+        }
+      }
+    },
+    {
       "id": "560674",
       "utcDate": "2026-12-05T15:00:00Z",
       "status": "FINISHED",
@@ -81653,6 +81693,7 @@
         "home": 2,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-05T15:00:00Z",
@@ -81709,6 +81750,7 @@
         "home": 0,
         "away": 2
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-05T15:00:00Z",
@@ -81765,6 +81807,7 @@
         "home": 3,
         "away": 3
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-05T15:00:00Z",
@@ -82577,62 +82620,6 @@
       }
     },
     {
-      "id": "560673",
-      "utcDate": "2026-12-05T16:35:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "66",
-      "home": "Man United",
-      "awayId": "1076",
-      "away": "Coventry City",
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-05T16:35:00Z",
-          "home": "Man United",
-          "away": "Coventry City",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "competition": "Premier League"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-03T14:55:16.310084+00:00",
-        "model": "poisson-v1",
-        "score": {
-          "home": 1,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 39.666,
-          "draw": 23.271,
-          "away": 37.063,
-          "over15": 83.32,
-          "over25": 62.753,
-          "over35": 40.549,
-          "btts": 64.25
-        },
-        "modelExpectedGoals": {
-          "home": 1.65,
-          "away": 1.589
-        }
-      }
-    },
-    {
       "id": "558501",
       "utcDate": "2026-12-05T17:00:00Z",
       "status": "FINISHED",
@@ -82705,6 +82692,7 @@
         "home": 0,
         "away": 0
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-05T17:30:00Z",
@@ -83595,6 +83583,7 @@
         "home": 1,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-05T20:00:00Z",
@@ -84009,6 +83998,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -84491,6 +84482,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -84570,6 +84563,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -84783,6 +84778,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -85186,6 +85183,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -85332,6 +85331,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -85411,6 +85412,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -85569,6 +85572,8 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
+      "h2hAttemptedAt": "2026-12-06T09:58:58.255087+00:00",
+      "h2hCheckedAt": "2026-12-06T09:58:58.255087+00:00",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -85647,7 +85652,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -85939,7 +85944,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -86791,7 +86796,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -87059,7 +87064,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -87485,7 +87490,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -87777,7 +87782,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -88483,7 +88488,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -89079,7 +89084,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -89618,7 +89623,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -90202,7 +90207,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -90617,7 +90622,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -92175,7 +92180,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -92254,7 +92259,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93097,7 +93102,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93186,7 +93191,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93423,7 +93428,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93569,7 +93574,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93727,7 +93732,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93905,7 +93910,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -93972,7 +93977,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -94509,7 +94514,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -94677,7 +94682,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -96214,7 +96219,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -96560,7 +96565,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -97269,7 +97274,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -97492,7 +97497,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -97816,7 +97821,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -97883,7 +97888,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -98278,7 +98283,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -98446,7 +98451,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -98896,7 +98901,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -99210,7 +99215,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -99289,7 +99294,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -99976,7 +99981,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -100931,7 +100936,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -101235,7 +101240,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -102723,7 +102728,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -102802,7 +102807,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -102960,7 +102965,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -103264,7 +103269,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -104533,7 +104538,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -104758,7 +104763,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -104847,7 +104852,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -104926,7 +104931,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -105520,7 +105525,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -105599,7 +105604,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -105666,7 +105671,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -105980,7 +105985,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -106296,7 +106301,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -106385,7 +106390,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -106464,7 +106469,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -106699,7 +106704,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -106934,7 +106939,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -107013,7 +107018,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -107102,7 +107107,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -107325,7 +107330,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -107639,7 +107644,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T09:21:59.212161+00:00",
         "model": "competition-gated-poisson-v3",
@@ -107773,7 +107778,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -107929,7 +107934,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -108186,7 +108191,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -108265,7 +108270,7 @@
         "h2h": true
       },
       "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
+      "h2hStatus": "request_budget_deferred",
       "prediction": {
         "createdAt": "2026-12-06T08:59:15.063665+00:00",
         "model": "competition-gated-poisson-v3",
@@ -109189,42 +109194,6 @@
       "gradedAt": "2026-12-06T04:01:49.455944+00:00"
     },
     {
-      "matchId": "560673",
-      "utcDate": "2026-12-05T16:35:00Z",
-      "competition": "Premier League",
-      "home": "Man United",
-      "away": "Coventry City",
-      "prediction": {
-        "createdAt": "2026-12-03T14:55:16.310084+00:00",
-        "model": "poisson-v1",
-        "score": {
-          "home": 1,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 39.666,
-          "draw": 23.271,
-          "away": 37.063,
-          "over15": 83.32,
-          "over25": 62.753,
-          "over35": 40.549,
-          "btts": 64.25
-        },
-        "modelExpectedGoals": {
-          "home": 1.65,
-          "away": 1.589
-        }
-      },
-      "actualScore": {
-        "home": 3,
-        "away": 1
-      },
-      "predictorScore": 0,
-      "exactScore": false,
-      "resultCorrect": false,
-      "gradedAt": "2026-12-06T04:01:49.455944+00:00"
-    },
-    {
       "matchId": "559606",
       "utcDate": "2026-12-05T16:15:00Z",
       "competition": "Ligue 1",
@@ -109389,6 +109358,42 @@
       },
       "actualScore": {
         "home": 2,
+        "away": 1
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-06T04:01:49.455944+00:00"
+    },
+    {
+      "matchId": "560673",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "competition": "Premier League",
+      "home": "Man United",
+      "away": "Coventry City",
+      "prediction": {
+        "createdAt": "2026-12-03T14:55:16.310084+00:00",
+        "model": "poisson-v1",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 39.666,
+          "draw": 23.271,
+          "away": 37.063,
+          "over15": 83.32,
+          "over25": 62.753,
+          "over35": 40.549,
+          "btts": 64.25
+        },
+        "modelExpectedGoals": {
+          "home": 1.65,
+          "away": 1.589
+        }
+      },
+      "actualScore": {
+        "home": 3,
         "away": 1
       },
       "predictorScore": 0,

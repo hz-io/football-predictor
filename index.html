@@ -211,6 +211,7 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
 }
 
 function resultName(code){return code==="H"?"အိမ်ကွင်းအသင်းအနိုင်":code==="A"?"အဝေးကွင်းအသင်းအနိုင်":"သရေ";}
+function resultNarrative(code){return code==="H"?"အိမ်ကွင်းအသင်း အနိုင်ရနိုင်ခြေရှိပြီး":code==="A"?"အဝေးကွင်းအသင်း အနိုင်ရနိုင်ခြေရှိပြီး":"သရေကျနိုင်ခြေရှိပြီး";}
 function resultCode(home,away){return home>away?"H":home<away?"A":"D";}
 function predictorScoreHtml(m){
  const h=DATA?.predictionHistory?.find(x=>String(x.matchId)===String(m.id));
@@ -218,7 +219,7 @@ function predictorScoreHtml(m){
  const p=h.prediction?.score||{}, a=h.actualScore||{};
  const predicted=h.predictedResult||h.prediction?.predictedResult||resultCode(p.home??0,p.away??0);
  const label=h.resultCorrect?"နိုင် / သရေ / ရှုံး မှန်":"နိုင် / သရေ / ရှုံး မမှန်";
- return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · 1X2 ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် · '+resultName(predicted)+'　|　ခန့်မှန်းဂိုးရလဒ် '+(p.home??'—')+' – '+(p.away??'—')+'<br>ရလဒ်အမှန် '+(a.home??'—')+' – '+(a.away??'—')+'</div></div><div class="predictor-score-number">'+(h.resultCorrect?100:0)+'/100</div></div><span class="predictor-score-badge">'+label+(h.exactScore?" · ဂိုးရလဒ်လည်း အတိအကျမှန်":"")+'</span></div>';
+ return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · 1X2 ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် · '+resultName(predicted)+'　|　ခန့်မှန်းဂိုးရလဒ် '+(p.home??'—')+' – '+(p.away??'—')+'<br>ရလဒ်အမှန် · '+resultName(h.actualResult||resultCode(a.home??0,a.away??0))+' ('+(a.home??'—')+' – '+(a.away??'—')+')</div></div><div class="predictor-score-number">'+(h.resultCorrect?100:0)+'/100</div></div><span class="predictor-score-badge">'+label+(h.exactScore?" · ဂိုးရလဒ်လည်း အတိအကျမှန်":"")+'</span></div>';
 }
 
 function renderDetail(){
@@ -230,7 +231,7 @@ function renderDetail(){
  const awayStanding=a.standingsByCompetition?.[m.competitionCode]||(a.leagueCode===m.competitionCode?{rank:a.leagueRank}:null);
  const homeRank=homeStanding?.rank?"#"+esc(homeStanding.rank):(m.type==="Cup"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
  const awayRank=awayStanding?.rank?"#"+esc(awayStanding.rank):(m.type==="Cup"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
- let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">ဒီပွဲသည် ခန့်မှန်းတွက်ချက်မှုအရ '+resultName(p.predictedResult)+' ရနိုင်ခြေရှိပြီး ခန့်မှန်းဂိုးရလဒ်အနေဖြင့် '+p.best.hg+'–'+p.best.ag+' ဖြစ်နိုင်ပါသည်။ ဤရလဒ်သည် အခြေပြု ခန့်မှန်းချက်သာ ဖြစ်ပြီး ဒေတာရင်းမြစ်မှ ရရှိသော အမှန်တကယ် xG မဟုတ်ပါ။</div>':'<div class="data-note">ခန့်မှန်းချက် မရရှိနိုင်ပါ: '+esc(p.reason)+' အသင်းပျမ်းမျှကိန်းဂဏန်းများကို အစားထိုးဖန်တီးမထားပါ။</div>';
+ let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">ဒီပွဲသည် ခန့်မှန်းတွက်ချက်မှုအရ '+resultNarrative(p.predictedResult)+' ခန့်မှန်းဂိုးရလဒ်အနေဖြင့် '+p.best.hg+'–'+p.best.ag+' ဖြစ်နိုင်ပါသည်။ ဤရလဒ်သည် အခြေပြု ခန့်မှန်းချက်သာ ဖြစ်ပြီး ဒေတာရင်းမြစ်မှ ရရှိသော အမှန်တကယ် xG မဟုတ်ပါ။</div>':'<div class="data-note">ခန့်မှန်းချက် မရရှိနိုင်ပါ: '+esc(p.reason)+' အသင်းပျမ်းမျှကိန်းဂဏန်းများကို အစားထိုးဖန်တီးမထားပါ။</div>';
  const cov=m.dataCoverage||{},h2hRows=Array.isArray(m.h2hRecent)?m.h2hRecent:(Array.isArray(m.h2h)?m.h2h:[]),h2hOk=Boolean(cov.h2h)||h2hRows.length>0;
  let h2h=h2hOk?h2hRows.slice(0,5).map(x=>line(fmtDate(x.date,{day:"2-digit",month:"short",year:"numeric"}),esc(x.home)+" "+esc(x.score?.home??"–")+" – "+esc(x.score?.away??"–")+" "+esc(x.away))).join(""):'<span class="status missing">H2H data unavailable</span>';
  const extra=p.available?line("Over 1.5",p.over15.toFixed(1)+"%")+line("Over 2.5",p.over25.toFixed(1)+"%")+line("Over 3.5",p.over35.toFixed(1)+"%")+line("Both teams to score",p.btts.toFixed(1)+"%"):'<span class="muted small">ဤခန့်မှန်းချက်များကို တွက်ချက်ရန် ဒေတာမလုံလောက်ပါ။</span>';

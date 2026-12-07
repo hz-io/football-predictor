@@ -17,7 +17,7 @@ permissions:
 
 # Use the same lock as the full sync workflow because both write data.json.
 concurrency:
-  group: football-data-write-${{ github.ref }}
+  group: football-data-write-upgrade-match-analysis-v1
   cancel-in-progress: false
 
 jobs:

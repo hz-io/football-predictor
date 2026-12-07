@@ -151,7 +151,8 @@ function predict(m){
  const saved=m.prediction;
  if(saved?.score&&saved?.probabilities){
   const p=saved.probabilities, eg=saved.modelExpectedGoals||{};
-  return {available:true,home:Number(p.home)||0,draw:Number(p.draw)||0,away:Number(p.away)||0,over15:Number(p.over15)||0,over25:Number(p.over25)||0,over35:Number(p.over35)||0,btts:Number(p.btts)||0,best:{hg:saved.score.home,ag:saved.score.away,p:0},modelHome:Number(eg.home)||0,modelAway:Number(eg.away)||0};
+  const predictedResult=saved.predictedResult||(saved.score.home>saved.score.away?"H":saved.score.home<saved.score.away?"A":"D");
+  return {available:true,home:Number(p.home)||0,draw:Number(p.draw)||0,away:Number(p.away)||0,over15:Number(p.over15)||0,over25:Number(p.over25)||0,over35:Number(p.over35)||0,btts:Number(p.btts)||0,predictedResult,best:{hg:saved.score.home,ag:saved.score.away,p:0},modelHome:Number(eg.home)||0,modelAway:Number(eg.away)||0};
  }
  const h=teamFor(m),a=awayFor(m);
  if(!hasStats(h)||!hasStats(a))return {available:false,reason:"Not enough verified scoring data for both teams."};
@@ -160,7 +161,8 @@ function predict(m){
  let hw=0,dr=0,aw=0,over15=0,over25=0,over35=0,btts=0,best={hg:0,ag:0,p:0};
  for(let x=0;x<=7;x++)for(let y=0;y<=7;y++){const p=poisson(lh,x)*poisson(la,y);if(x>y)hw+=p;else if(x===y)dr+=p;else aw+=p;if(x+y>=2)over15+=p;if(x+y>=3)over25+=p;if(x+y>=4)over35+=p;if(x>0&&y>0)btts+=p;if(p>best.p)best={hg:x,ag:y,p};}
  const sum=hw+dr+aw||1;
- return {available:true,home:100*hw/sum,draw:100*dr/sum,away:100*aw/sum,over15:100*over15,over25:100*over25,over35:100*over35,btts:100*btts,best,modelHome:lh,modelAway:la};
+ const predictedResult=hw>=dr&&hw>=aw?"H":dr>=aw?"D":"A";
+ return {available:true,home:100*hw/sum,draw:100*dr/sum,away:100*aw/sum,over15:100*over15,over25:100*over25,over35:100*over35,btts:100*btts,predictedResult,best,modelHome:lh,modelAway:la};
 }
 function filteredMatches(){
  const q=$("searchInput").value.trim().toLowerCase(),date=$("dateFilter").value,type=$("typeFilter").value;
@@ -208,12 +210,15 @@ function teamPanel(name,t,venue,competitionCode,matchContext=null){
  return '<div class="subpanel"><h4>'+esc(name)+' <span class="muted">· '+venue+'</span></h4>'+line("နောက်ဆုံး ၅ ပွဲ ခြေစွမ်း",formHtml(last5))+formDetailsHtml(t.last5Details)+line("အိမ်ကွင်းခြေစွမ်း",formHtml(home5))+line("အဝေးကွင်းခြေစွမ်း",formHtml(away5))+line("ပြိုင်ပွဲအတွင်း အဆင့်",competitionStanding)+line("တစ်ပွဲပျမ်းမျှ သွင်းဂိုး / ပေးဂိုး",stats?Number(standing.gfAvg).toFixed(2)+" / "+Number(standing.gaAvg).toFixed(2):"မရရှိသေးပါ")+line("ဒဏ်ရာ / ပွဲပယ်",availability)+(inj.length||sus.length?'<div class="muted small" style="margin-top:8px">'+inj.map(x=>esc(x.name||x)).concat(sus.map(x=>esc(x.name||x))).join(", ")+'</div>':"")+'</div>';
 }
 
+function resultName(code){return code==="H"?"အိမ်ကွင်းအသင်းအနိုင်":code==="A"?"အဝေးကွင်းအသင်းအနိုင်":"သရေ";}
+function resultCode(home,away){return home>away?"H":home<away?"A":"D";}
 function predictorScoreHtml(m){
  const h=DATA?.predictionHistory?.find(x=>String(x.matchId)===String(m.id));
  if(!h)return '<div class="predictor-score-card"><strong>ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">ဤပွဲအတွက် မူလခန့်မှန်းချက်ကို မသိမ်းထားနိုင်ခဲ့ပါ။ နောက်လာမည့်ပွဲများမှ စတင်မှတ်တမ်းတင်ပါမည်။</div></div>';
  const p=h.prediction?.score||{}, a=h.actualScore||{};
- const label=h.exactScore?'ဂိုးရလဒ် အတိအကျမှန်':h.resultCorrect?'နိုင် / သရေ / ရှုံး မှန်':'ရလဒ် မမှန်';
- return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် '+(p.home??'—')+' – '+(p.away??'—')+'　|　ရလဒ်အမှန် '+(a.home??'—')+' – '+(a.away??'—')+'</div></div><div class="predictor-score-number">'+h.predictorScore+'/100</div></div><span class="predictor-score-badge">'+label+'</span></div>';
+ const predicted=h.predictedResult||h.prediction?.predictedResult||resultCode(p.home??0,p.away??0);
+ const label=h.resultCorrect?"နိုင် / သရေ / ရှုံး မှန်":"နိုင် / သရေ / ရှုံး မမှန်";
+ return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · 1X2 ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် · '+resultName(predicted)+'　|　ခန့်မှန်းဂိုးရလဒ် '+(p.home??'—')+' – '+(p.away??'—')+'<br>ရလဒ်အမှန် '+(a.home??'—')+' – '+(a.away??'—')+'</div></div><div class="predictor-score-number">'+(h.resultCorrect?100:0)+'/100</div></div><span class="predictor-score-badge">'+label+(h.exactScore?" · ဂိုးရလဒ်လည်း အတိအကျမှန်":"")+'</span></div>';
 }
 
 function renderDetail(){
@@ -225,7 +230,7 @@ function renderDetail(){
  const awayStanding=a.standingsByCompetition?.[m.competitionCode]||(a.leagueCode===m.competitionCode?{rank:a.leagueRank}:null);
  const homeRank=homeStanding?.rank?"#"+esc(homeStanding.rank):(m.type==="Cup"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
  const awayRank=awayStanding?.rank?"#"+esc(awayStanding.rank):(m.type==="Cup"?"ဖလားပြိုင်ပွဲ stage · "+esc(m.stage||m.matchday||"မရရှိသေးပါ"):"အဆင့် မရရှိသေးပါ");
- let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">ဤရလဒ်သည် အခြေပြု ခန့်မှန်းချက်သာ ဖြစ်ပြီး ဒေတာရင်းမြစ်မှ ရရှိသော အမှန်တကယ် xG မဟုတ်ပါ။</div>':'<div class="data-note">ခန့်မှန်းချက် မရရှိနိုင်ပါ: '+esc(p.reason)+' အသင်းပျမ်းမျှကိန်းဂဏန်းများကို အစားထိုးဖန်တီးမထားပါ။</div>';
+ let prediction=p.available?'<div class="probabilities">'+[['Home',p.home],['Draw',p.draw],['Away',p.away]].map((x,i)=>'<div class="prob '+(x[1]===Math.max(p.home,p.draw,p.away)?"best":"")+'"><div class="prob-label">'+x[0]+'</div><div class="prob-value">'+x[1].toFixed(1)+'%</div></div>').join("")+'</div><div class="data-note">ဒီပွဲသည် ခန့်မှန်းတွက်ချက်မှုအရ '+resultName(p.predictedResult)+' ရနိုင်ခြေရှိပြီး ခန့်မှန်းဂိုးရလဒ်အနေဖြင့် '+p.best.hg+'–'+p.best.ag+' ဖြစ်နိုင်ပါသည်။ ဤရလဒ်သည် အခြေပြု ခန့်မှန်းချက်သာ ဖြစ်ပြီး ဒေတာရင်းမြစ်မှ ရရှိသော အမှန်တကယ် xG မဟုတ်ပါ။</div>':'<div class="data-note">ခန့်မှန်းချက် မရရှိနိုင်ပါ: '+esc(p.reason)+' အသင်းပျမ်းမျှကိန်းဂဏန်းများကို အစားထိုးဖန်တီးမထားပါ။</div>';
  const cov=m.dataCoverage||{},h2hRows=Array.isArray(m.h2hRecent)?m.h2hRecent:(Array.isArray(m.h2h)?m.h2h:[]),h2hOk=Boolean(cov.h2h)||h2hRows.length>0;
  let h2h=h2hOk?h2hRows.slice(0,5).map(x=>line(fmtDate(x.date,{day:"2-digit",month:"short",year:"numeric"}),esc(x.home)+" "+esc(x.score?.home??"–")+" – "+esc(x.score?.away??"–")+" "+esc(x.away))).join(""):'<span class="status missing">H2H data unavailable</span>';
  const extra=p.available?line("Over 1.5",p.over15.toFixed(1)+"%")+line("Over 2.5",p.over25.toFixed(1)+"%")+line("Over 3.5",p.over35.toFixed(1)+"%")+line("Both teams to score",p.btts.toFixed(1)+"%"):'<span class="muted small">ဤခန့်မှန်းချက်များကို တွက်ချက်ရန် ဒေတာမလုံလောက်ပါ။</span>';

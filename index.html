@@ -48,9 +48,13 @@ body{background:#f5f6f8;color:var(--text)}.logo{background:#d92d3a;color:#fff}
 
 .predictor-score-card{margin-top:12px;padding:14px;border:1px solid #e7e8ec;border-radius:14px;background:#fff}
 .predictor-score-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.predictor-score-number{font-size:26px;font-weight:900;color:#d92d3a}
+.predictor-score-number{font-size:26px;font-weight:900;color:#c92332}
 .predictor-score-meta{font-size:11px;color:#777d88;margin-top:6px}
 .predictor-score-badge{display:inline-block;margin-top:8px;padding:4px 9px;border-radius:99px;background:#fff0f1;color:#c92332;font-size:11px;font-weight:700}
+.predictor-score-card.is-correct .predictor-score-number{color:#168447}
+.predictor-score-card.is-correct .predictor-score-badge{background:#e9f8ef;color:#168447}
+.predictor-score-card.is-wrong .predictor-score-number{color:#c92332}
+.predictor-score-card.is-wrong .predictor-score-badge{background:#fff0f1;color:#c92332}
 
 /* Separate global data-health view from individual match analysis */
 .content.view-matches #dataHealth{display:none}
@@ -221,8 +225,9 @@ function predictorScoreHtml(m){
  if(!h)return '<div class="predictor-score-card"><strong>ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">ဤပွဲအတွက် မူလခန့်မှန်းချက်ကို မသိမ်းထားနိုင်ခဲ့ပါ။ နောက်လာမည့်ပွဲများမှ စတင်မှတ်တမ်းတင်ပါမည်။</div></div>';
  const p=h.prediction?.score||{}, a=h.actualScore||{};
  const predicted=h.predictedResult||h.prediction?.predictedResult||resultCode(p.home??0,p.away??0);
- const label=h.resultCorrect?"နိုင် / သရေ / ရှုံး မှန်":"နိုင် / သရေ / ရှုံး မမှန်";
- return '<div class="predictor-score-card"><div class="predictor-score-head"><div><strong>Predictor Score · 1X2 ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် · '+resultName(predicted)+'　|　ခန့်မှန်းဂိုးရလဒ် '+(p.home??'—')+' – '+(p.away??'—')+'<br>ရလဒ်အမှန် · '+resultName(h.actualResult||resultCode(a.home??0,a.away??0))+' ('+(a.home??'—')+' – '+(a.away??'—')+')</div></div><div class="predictor-score-number">'+(h.resultCorrect?100:0)+'/100</div></div><span class="predictor-score-badge">'+label+(h.exactScore?" · ဂိုးရလဒ်လည်း အတိအကျမှန်":"")+'</span></div>';
+ const correct=!!h.resultCorrect;
+ const label=correct?"နိုင် / သရေ / ရှုံး ရွေးချယ်မှု (မှန်)":"နိုင် / သရေ / ရှုံး ရွေးချယ်မှု (မှား)";
+ return '<div class="predictor-score-card '+(correct?"is-correct":"is-wrong")+'"><div class="predictor-score-head"><div><strong>Predictor Score · 1X2 ခန့်မှန်းချက်အမှတ်</strong><div class="predictor-score-meta">မူလခန့်မှန်းချက် · '+resultName(predicted)+'　|　ခန့်မှန်းဂိုးရလဒ် '+(p.home??'—')+' – '+(p.away??'—')+'<br>ရလဒ်အမှန် · '+resultName(h.actualResult||resultCode(a.home??0,a.away??0))+' ('+(a.home??'—')+' – '+(a.away??'—')+')</div></div><div class="predictor-score-number">'+(correct?100:0)+'/100</div></div><span class="predictor-score-badge">'+label+'</span></div>';
 }
 
 function renderDetail(){

@@ -1,15 +1,7 @@
 name: Sync Football Data
 
 on:
-  schedule:
-    - cron: "0 */6 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - upgrade/match-analysis-v1
-    paths:
-      - "fetch_data.py"
-      - ".github/workflows/sync-data.yml"
 
 permissions:
   contents: write
@@ -52,31 +44,3 @@ jobs:
           else
             echo "No changes to data.json"
           fi
-
-  deploy-website:
-    needs: update-data
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    # Share the same non-cancelling lock with deploy-pages.yml.
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    steps:
-      - name: Checkout latest branch data
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload website artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - name: Deploy website
-        id: deployment
-        uses: actions/deploy-pages@v4

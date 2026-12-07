@@ -854,12 +854,20 @@ def build_prediction_snapshot(match, teams_map, created_at):
     total = home_win + draw + away_win
     if total <= 0:
         return None
+    # Choose the most likely 1X2 result, then the top scoreline within it.
+    result_probabilities = {"H": home_win, "D": draw, "A": away_win}
+    predicted_result = max(result_probabilities, key=result_probabilities.get)
+    def score_result(home_goals, away_goals):
+        return "H" if home_goals > away_goals else "A" if home_goals < away_goals else "D"
+    compatible_scores = [row for row in score_grid if score_result(row[1], row[2]) == predicted_result]
+    selected_score = max(compatible_scores, key=lambda row: row[0]) if compatible_scores else (best["probability"], best["home"], best["away"])
     # Grid probabilities are normalized to account for the tiny truncated tail.
     scale = 100.0 / total
     return {
         "createdAt": created_at,
-        "model": "competition-gated-poisson-v3",
-        "score": {"home": best["home"], "away": best["away"]},
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": predicted_result,
+        "score": {"home": selected_score[1], "away": selected_score[2]},
         "probabilities": {
             "home": round(home_win * scale, 3),
             "draw": round(draw * scale, 3),
@@ -897,7 +905,7 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
         old = previous_by_id.get(mid, {})
         prediction = old.get("prediction") or history_by_id.get(mid, {}).get("prediction")
         is_upcoming = match.get("status") in ("SCHEDULED", "TIMED")
-        model_is_outdated = bool(prediction) and prediction.get("model") != "competition-gated-poisson-v3"
+        model_is_outdated = bool(prediction) and prediction.get("model") != "competition-gated-poisson-v4-1x2"
         if is_upcoming:
             # Every upcoming fixture must pass the competition-specific data gate,
             # including fixtures that already have an older saved prediction.
@@ -932,14 +940,15 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
                 continue
             predicted = prediction.get("score") or {}
             exact = predicted.get("home") == actual_home and predicted.get("away") == actual_away
-            predicted_result = "H" if predicted.get("home", 0) > predicted.get("away", 0) else "A" if predicted.get("home", 0) < predicted.get("away", 0) else "D"
+            predicted_result = prediction.get("predictedResult") or ("H" if predicted.get("home", 0) > predicted.get("away", 0) else "A" if predicted.get("home", 0) < predicted.get("away", 0) else "D")
             actual_result = "H" if actual_home > actual_away else "A" if actual_home < actual_away else "D"
+            result_correct = predicted_result == actual_result
             existing_grade = history_by_id.get(mid, {})
             actual_score = {"home": actual_home, "away": actual_away}
             grade_is_unchanged = (
                 existing_grade.get("actualScore") == actual_score
                 and existing_grade.get("prediction") == prediction
-                and existing_grade.get("predictorScore") == (100 if exact else 70 if predicted_result == actual_result else 0)
+                and existing_grade.get("predictorScore") == (100 if result_correct else 0)
             )
             history_by_id[mid] = {
                 "matchId": mid,                "utcDate": match.get("utcDate"),
@@ -947,12 +956,30 @@ def finalize_prediction_history(display_matches, previous_data, teams_map, now):
                 "home": match.get("home"),
                 "away": match.get("away"),
                 "prediction": prediction,
+                "predictedResult": predicted_result,
+                "actualResult": actual_result,
                 "actualScore": actual_score,
-                "predictorScore": 100 if exact else 70 if predicted_result == actual_result else 0,
+                "predictorScore": 100 if result_correct else 0,
                 "exactScore": exact,
-                "resultCorrect": predicted_result == actual_result,
+                "resultCorrect": result_correct,
                 "gradedAt": existing_grade.get("gradedAt") if grade_is_unchanged else now.isoformat(),
             }
+
+    # Re-grade retained history using 1X2 only; preserve the original frozen prediction.
+    for item in history_by_id.values():
+        prediction = item.get("prediction") or {}
+        predicted_score = prediction.get("score") or {}
+        actual_score = item.get("actualScore") or {}
+        ph, pa = predicted_score.get("home"), predicted_score.get("away")
+        ah, aa = actual_score.get("home"), actual_score.get("away")
+        if all(isinstance(value, (int, float)) for value in (ph, pa, ah, aa)):
+            predicted_result = prediction.get("predictedResult") or ("H" if ph > pa else "A" if ph < pa else "D")
+            actual_result = "H" if ah > aa else "A" if ah < aa else "D"
+            item["predictedResult"] = predicted_result
+            item["actualResult"] = actual_result
+            item["resultCorrect"] = predicted_result == actual_result
+            item["exactScore"] = ph == ah and pa == aa
+            item["predictorScore"] = 100 if item["resultCorrect"] else 0
 
     return sorted(history_by_id.values(), key=lambda x: parse_iso_dt(x.get("utcDate")), reverse=True)
 

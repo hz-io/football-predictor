@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-07T21:43:25.935940+00:00",
+  "updatedAt": "2026-12-07T22:46:35.423465+00:00",
   "dateRange": {
     "historyFrom": "2025-12-07",
     "from": "2026-12-04",
@@ -85355,7 +85355,7 @@
     {
       "id": "558506",
       "utcDate": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85419,13 +85419,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
+      "resultUpdatedAt": "2026-12-07T22:46:35.423465+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "558503",
       "utcDate": "2026-12-07T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85436,7 +85436,7 @@
       "awayId": "104",
       "away": "Cagliari",
       "score": {
-        "home": 2,
+        "home": 3,
         "away": 1
       },
       "h2hRecent": [
@@ -85502,13 +85502,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
+      "resultUpdatedAt": "2026-12-07T22:46:35.423465+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "564769",
       "utcDate": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -85519,7 +85519,7 @@
       "awayId": "84",
       "away": "Málaga",
       "score": {
-        "home": 2,
+        "home": 6,
         "away": 1
       },
       "h2hRecent": [],
@@ -85572,13 +85572,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
+      "resultUpdatedAt": "2026-12-07T22:46:35.423465+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "567367",
       "utcDate": "2026-12-07T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -85589,8 +85589,8 @@
       "awayId": "583",
       "away": "Moreirense",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 4,
+        "away": 2
       },
       "h2hRecent": [
         {
@@ -85654,7 +85654,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
+      "resultUpdatedAt": "2026-12-07T22:46:35.423465+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -109018,6 +109018,192 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "567367",
+      "utcDate": "2026-12-07T20:15:00Z",
+      "competition": "Primeira Liga",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 44.094,
+          "draw": 26.355,
+          "away": 29.551,
+          "over15": 72.132,
+          "over25": 46.706,
+          "over35": 25.156,
+          "btts": 51.103
+        },
+        "modelExpectedGoals": {
+          "home": 1.426,
+          "away": 1.117
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.33,
+            "homeAgainst": 1.33,
+            "awayFor": 1.08,
+            "awayAgainst": 1.67
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 12,
+            "awayPlayed": 12,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 4,
+        "away": 2
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-07T22:46:35.423465+00:00"
+    },
+    {
+      "matchId": "564769",
+      "utcDate": "2026-12-07T20:00:00Z",
+      "competition": "Primera Division",
+      "home": "Sevilla FC",
+      "away": "Málaga",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 53.962,
+          "draw": 23.966,
+          "away": 22.072,
+          "over15": 75.22,
+          "over25": 50.753,
+          "over35": 28.694,
+          "btts": 51.698
+        },
+        "modelExpectedGoals": {
+          "home": 1.706,
+          "away": 0.999
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.57,
+            "homeAgainst": 1.57,
+            "awayFor": 0.86,
+            "awayAgainst": 2.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 6,
+        "away": 1
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-07T22:46:35.423465+00:00"
+    },
+    {
+      "matchId": "558503",
+      "utcDate": "2026-12-07T19:45:00Z",
+      "competition": "Serie A",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 44.136,
+          "draw": 23.624,
+          "away": 32.239,
+          "over15": 81.496,
+          "over25": 59.832,
+          "over35": 37.462,
+          "btts": 61.612
+        },
+        "modelExpectedGoals": {
+          "home": 1.686,
+          "away": 1.411
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.31,
+            "homeAgainst": 2.23,
+            "awayFor": 0.77,
+            "awayAgainst": 1.38
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "SA",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 3,
+        "away": 1
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-07T22:46:35.423465+00:00"
+    },
+    {
       "matchId": "558506",
       "utcDate": "2026-12-07T17:30:00Z",
       "competition": "Serie A",
@@ -113591,7 +113777,7 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-07T21:43:25.935940+00:00",
+    "checkedAt": "2026-12-07T22:46:35.423465+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 78,
     "knownFixturesUpdated": 4,

@@ -55,7 +55,9 @@ class PredictionModelTests(unittest.TestCase):
     def test_uses_only_same_competition_recent_home_and_away_goal_form(self):
         prediction = build_prediction_snapshot(self.match, self.teams, "2026-12-05T00:00:00Z")
         self.assertIsNotNone(prediction)
-        self.assertEqual(prediction["model"], "competition-gated-poisson-v3")
+        self.assertEqual(prediction["model"], "competition-gated-poisson-v4-1x2")
+        self.assertIn(prediction["predictedResult"], ("H", "D", "A"))
+        self.assertEqual(prediction["predictedResult"], "H" if prediction["score"]["home"] > prediction["score"]["away"] else "A" if prediction["score"]["home"] < prediction["score"]["away"] else "D")
         self.assertGreater(prediction["modelExpectedGoals"]["home"], 1.4 * 1.08)
         self.assertLess(prediction["modelExpectedGoals"]["away"], 1.1 * 0.96)
         self.assertEqual(prediction["modelInputs"]["recentVenueMatchesUsed"], {"home": 5, "away": 5})
@@ -123,7 +125,7 @@ class PredictionModelTests(unittest.TestCase):
         }]
         previous = {"matches": [{"id": "future", "prediction": old_prediction}], "predictionHistory": []}
         finalize_prediction_history(matches, previous, teams, self.now)
-        self.assertEqual(matches[0]["prediction"]["model"], "competition-gated-poisson-v3")
+        self.assertEqual(matches[0]["prediction"]["model"], "competition-gated-poisson-v4-1x2")
         self.assertNotEqual(matches[0]["prediction"], old_prediction)
         self.assertNotIn("predictionUnavailable", matches[0])
 
@@ -153,6 +155,32 @@ class PredictionModelTests(unittest.TestCase):
         finalize_prediction_history(matches, previous, {}, self.now)
         self.assertEqual(matches[0]["prediction"], old_prediction)
 
+
+    def test_correct_1x2_gets_full_score_even_when_scoreline_differs(self):
+        prediction = {"model": "competition-gated-poisson-v4-1x2", "predictedResult": "H", "score": {"home": 2, "away": 1}}
+        matches = [{**self.match, "id": "result-only", "status": "FINISHED", "score": {"home": 3, "away": 0}, "prediction": prediction}]
+        history = finalize_prediction_history(matches, {"matches": [], "predictionHistory": []}, {}, self.now)
+        self.assertEqual(history[0]["predictorScore"], 100)
+        self.assertTrue(history[0]["resultCorrect"])
+        self.assertFalse(history[0]["exactScore"])
+
+    def test_wrong_1x2_gets_zero_score(self):
+        prediction = {"model": "competition-gated-poisson-v4-1x2", "predictedResult": "A", "score": {"home": 1, "away": 2}}
+        matches = [{**self.match, "id": "wrong-result", "status": "FINISHED", "score": {"home": 2, "away": 0}, "prediction": prediction}]
+        history = finalize_prediction_history(matches, {"matches": [], "predictionHistory": []}, {}, self.now)
+        self.assertEqual(history[0]["predictorScore"], 0)
+        self.assertFalse(history[0]["resultCorrect"])
+
+    def test_old_history_is_migrated_to_1x2_scoring(self):
+        previous = {"matches": [], "predictionHistory": [{
+            "matchId": "legacy", "utcDate": "2026-12-01T12:00:00Z",
+            "prediction": {"model": "competition-gated-poisson-v3", "score": {"home": 2, "away": 1}},
+            "actualScore": {"home": 3, "away": 0}, "predictorScore": 70,
+            "exactScore": False, "resultCorrect": True,
+        }]}
+        history = finalize_prediction_history([], previous, {}, self.now)
+        self.assertEqual(history[0]["predictorScore"], 100)
+        self.assertTrue(history[0]["resultCorrect"])
 
 if __name__ == "__main__":
     unittest.main()

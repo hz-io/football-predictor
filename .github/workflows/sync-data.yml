@@ -19,7 +19,7 @@ permissions:
 # Serialize every workflow that writes data.json on this branch.
 # This prevents full sync and result refresh from racing and conflicting.
 concurrency:
-  group: football-data-write-${{ github.ref }}
+  group: football-data-write-upgrade-match-analysis-v1
   cancel-in-progress: false
 
 jobs:

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-07T20:46:18.338163+00:00",
+  "updatedAt": "2026-12-07T21:43:25.935940+00:00",
   "dateRange": {
     "historyFrom": "2025-12-07",
     "from": "2026-12-04",
@@ -85355,7 +85355,7 @@
     {
       "id": "558506",
       "utcDate": "2026-12-07T17:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85419,13 +85419,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "558503",
       "utcDate": "2026-12-07T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85502,13 +85502,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "564769",
       "utcDate": "2026-12-07T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -85572,13 +85572,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "567367",
       "utcDate": "2026-12-07T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -85654,7 +85654,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultUpdatedAt": "2026-12-07T21:43:25.935940+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -113591,7 +113591,7 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-07T20:46:18.338163+00:00",
+    "checkedAt": "2026-12-07T21:43:25.935940+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 78,
     "knownFixturesUpdated": 4,

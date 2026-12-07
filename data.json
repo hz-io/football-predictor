@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-07T18:49:58.207217+00:00",
+  "updatedAt": "2026-12-07T20:46:18.338163+00:00",
   "dateRange": {
     "historyFrom": "2025-12-07",
     "from": "2026-12-04",
@@ -85355,7 +85355,7 @@
     {
       "id": "558506",
       "utcDate": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85366,8 +85366,8 @@
       "awayId": "471",
       "away": "Sassuolo",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85418,12 +85418,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558503",
       "utcDate": "2026-12-07T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85434,8 +85436,8 @@
       "awayId": "104",
       "away": "Cagliari",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -85499,12 +85501,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564769",
       "utcDate": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -85515,8 +85519,8 @@
       "awayId": "84",
       "away": "Málaga",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85567,12 +85571,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567367",
       "utcDate": "2026-12-07T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -85583,8 +85589,8 @@
       "awayId": "583",
       "away": "Moreirense",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -85647,7 +85653,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-07T20:46:18.338163+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575413",
@@ -109010,6 +109018,68 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "558506",
+      "utcDate": "2026-12-07T17:30:00Z",
+      "competition": "Serie A",
+      "home": "Venezia FC",
+      "away": "Sassuolo",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 47.16,
+          "draw": 23.942,
+          "away": 28.898,
+          "over15": 79.393,
+          "over25": 56.651,
+          "over35": 34.255,
+          "btts": 58.568
+        },
+        "modelExpectedGoals": {
+          "home": 1.685,
+          "away": 1.27
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.62,
+            "homeAgainst": 1.92,
+            "awayFor": 1.23,
+            "awayAgainst": 2.38
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "SA",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 2,
+        "away": 1
+      },
+      "predictorScore": 100,
+      "exactScore": true,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-07T20:46:18.338163+00:00"
+    },
+    {
       "matchId": "567373",
       "utcDate": "2026-12-06T20:30:00Z",
       "competition": "Primeira Liga",
@@ -113519,5 +113589,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-07T20:46:18.338163+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 78,
+    "knownFixturesUpdated": 4,
+    "mode": "results_only"
+  }
 }

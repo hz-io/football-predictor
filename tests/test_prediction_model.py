@@ -159,7 +159,7 @@ class PredictionModelTests(unittest.TestCase):
     def test_correct_1x2_gets_full_score_even_when_scoreline_differs(self):
         prediction = {"model": "competition-gated-poisson-v4-1x2", "predictedResult": "H", "score": {"home": 2, "away": 1}}
         matches = [{**self.match, "id": "result-only", "status": "FINISHED", "score": {"home": 3, "away": 0}, "prediction": prediction}]
-        history = finalize_prediction_history(matches, {"matches": [], "predictionHistory": []}, {}, self.now)
+        history = finalize_prediction_history(matches, {"matches": [{"id": "result-only", "prediction": prediction}], "predictionHistory": []}, {}, self.now)
         self.assertEqual(history[0]["predictorScore"], 100)
         self.assertTrue(history[0]["resultCorrect"])
         self.assertFalse(history[0]["exactScore"])
@@ -167,7 +167,7 @@ class PredictionModelTests(unittest.TestCase):
     def test_wrong_1x2_gets_zero_score(self):
         prediction = {"model": "competition-gated-poisson-v4-1x2", "predictedResult": "A", "score": {"home": 1, "away": 2}}
         matches = [{**self.match, "id": "wrong-result", "status": "FINISHED", "score": {"home": 2, "away": 0}, "prediction": prediction}]
-        history = finalize_prediction_history(matches, {"matches": [], "predictionHistory": []}, {}, self.now)
+        history = finalize_prediction_history(matches, {"matches": [{"id": "wrong-result", "prediction": prediction}], "predictionHistory": []}, {}, self.now)
         self.assertEqual(history[0]["predictorScore"], 0)
         self.assertFalse(history[0]["resultCorrect"])
 

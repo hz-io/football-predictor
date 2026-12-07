@@ -58,34 +58,3 @@ jobs:
             echo "No new finished results."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
-
-  deploy-website:
-    needs: update-data
-    if: needs.update-data.outputs.changed == 'true'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    steps:
-      - name: Checkout latest production V1 branch
-        uses: actions/checkout@v4
-        with:
-          ref: upgrade/match-analysis-v1
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload website artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          name: github-pages-${{ github.run_attempt }}
-          path: .
-
-      - name: Deploy production website
-        id: deployment
-        uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages-${{ github.run_attempt }}

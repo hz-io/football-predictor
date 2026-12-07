@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:33:21.917028+00:00",
+  "updatedAt": "2026-12-07T07:03:53.188748+00:00",
   "dateRange": {
     "from": "2026-12-04",
     "to": "2027-01-06"
@@ -2072,8 +2072,8 @@
       "last5": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ],
       "nextMatch": {
@@ -2096,11 +2096,11 @@
       "gfAvg": 1.62,
       "gaAvg": 0.85,
       "last5": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
-        "L"
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -2122,11 +2122,11 @@
       "gfAvg": 1.46,
       "gaAvg": 1.0,
       "last5": [
-        "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-13",
@@ -2148,10 +2148,10 @@
       "gfAvg": 1.46,
       "gaAvg": 1.08,
       "last5": [
-        "D",
         "L",
         "D",
         "D",
+        "W",
         "W"
       ],
       "nextMatch": {
@@ -2174,11 +2174,11 @@
       "gfAvg": 1.23,
       "gaAvg": 0.85,
       "last5": [
-        "D",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-09",
@@ -2200,11 +2200,11 @@
       "gfAvg": 1.77,
       "gaAvg": 1.23,
       "last5": [
-        "L",
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -2228,9 +2228,9 @@
       "last5": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -2252,11 +2252,11 @@
       "gfAvg": 2.15,
       "gaAvg": 2.15,
       "last5": [
-        "W",
         "L",
         "L",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-13",
@@ -2278,11 +2278,11 @@
       "gfAvg": 0.92,
       "gaAvg": 0.85,
       "last5": [
-        "D",
         "L",
         "W",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-13",
@@ -2305,10 +2305,10 @@
       "gaAvg": 1.46,
       "last5": [
         "L",
-        "L",
         "D",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-09",
@@ -2356,11 +2356,11 @@
       "gfAvg": 1.31,
       "gaAvg": 1.69,
       "last5": [
-        "D",
         "L",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -2382,11 +2382,11 @@
       "gfAvg": 1.62,
       "gaAvg": 2.0,
       "last5": [
-        "L",
         "W",
         "L",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -2408,11 +2408,11 @@
       "gfAvg": 1.15,
       "gaAvg": 2.15,
       "last5": [
-        "D",
         "L",
         "L",
         "D",
-        "L"
+        "L",
+        "D"
       ],
       "nextMatch": {
         "date": "2026-12-11",
@@ -2434,10 +2434,10 @@
       "gfAvg": 0.92,
       "gaAvg": 1.85,
       "last5": [
-        "D",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ],
       "nextMatch": {
@@ -2460,7 +2460,7 @@
       "gfAvg": 0.92,
       "gaAvg": 2.31,
       "last5": [
-        "D",
+        "L",
         "L",
         "L",
         "L",
@@ -2490,7 +2490,7 @@
         "L",
         "L",
         "L",
-        "L"
+        "W"
       ],
       "nextMatch": {
         "date": "2026-12-12",
@@ -3137,7 +3137,7 @@
     {
       "id": "559606",
       "utcDate": "2026-12-05T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3146,8 +3146,8 @@
       "awayId": "519",
       "away": "Auxerre",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -3249,7 +3249,7 @@
     {
       "id": "559604",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3258,14 +3258,14 @@
       "awayId": "532",
       "away": "Angers SCO",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
       "id": "559605",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3274,14 +3274,14 @@
       "awayId": "533",
       "away": "Le Havre",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
       "id": "559610",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3290,14 +3290,14 @@
       "awayId": "525",
       "away": "Lorient",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     },
     {
       "id": "559611",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3306,8 +3306,8 @@
       "awayId": "535",
       "away": "Le Mans",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -3425,7 +3425,7 @@
     {
       "id": "559603",
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3434,8 +3434,8 @@
       "awayId": "523",
       "away": "Olympique Lyon",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     },
     {
@@ -3473,7 +3473,7 @@
     {
       "id": "559608",
       "utcDate": "2026-12-06T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3482,8 +3482,8 @@
       "awayId": "512",
       "away": "Brest",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 3
       }
     },
     {
@@ -3569,7 +3569,7 @@
     {
       "id": "559607",
       "utcDate": "2026-12-06T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -3578,8 +3578,8 @@
       "awayId": "522",
       "away": "Nice",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {

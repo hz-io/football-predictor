@@ -159,9 +159,12 @@ function predict(m){
  const lh=Math.max(.15,(Number(h.gfAvg)+Number(a.gaAvg))/2*1.10);
  const la=Math.max(.15,(Number(a.gfAvg)+Number(h.gaAvg))/2*.94);
  let hw=0,dr=0,aw=0,over15=0,over25=0,over35=0,btts=0,best={hg:0,ag:0,p:0};
- for(let x=0;x<=7;x++)for(let y=0;y<=7;y++){const p=poisson(lh,x)*poisson(la,y);if(x>y)hw+=p;else if(x===y)dr+=p;else aw+=p;if(x+y>=2)over15+=p;if(x+y>=3)over25+=p;if(x+y>=4)over35+=p;if(x>0&&y>0)btts+=p;if(p>best.p)best={hg:x,ag:y,p};}
+ const scoreGrid=[];
+ for(let x=0;x<=7;x++)for(let y=0;y<=7;y++){const p=poisson(lh,x)*poisson(la,y);scoreGrid.push({hg:x,ag:y,p});if(x>y)hw+=p;else if(x===y)dr+=p;else aw+=p;if(x+y>=2)over15+=p;if(x+y>=3)over25+=p;if(x+y>=4)over35+=p;if(x>0&&y>0)btts+=p;}
  const sum=hw+dr+aw||1;
  const predictedResult=hw>=dr&&hw>=aw?"H":dr>=aw?"D":"A";
+ const compatibleScores=scoreGrid.filter(s=>resultCode(s.hg,s.ag)===predictedResult);
+ best=compatibleScores.reduce((top,s)=>s.p>top.p?s:top,compatibleScores[0]||best);
  return {available:true,home:100*hw/sum,draw:100*dr/sum,away:100*aw/sum,over15:100*over15,over25:100*over25,over35:100*over35,btts:100*btts,predictedResult,best,modelHome:lh,modelAway:la};
 }
 function filteredMatches(){

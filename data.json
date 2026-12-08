@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T06:51:37.328997+00:00",
+  "updatedAt": "2026-12-08T12:54:12.653139+00:00",
   "dateRange": {
     "historyFrom": "2025-12-08",
     "from": "2026-12-05",
@@ -13,18 +13,13 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
       "enabled": true,
       "requests": {
-        "calls": 16,
-        "success": 16,
+        "calls": 12,
+        "success": 12,
         "errors": 0,
         "skippedByBudget": 0,
         "diagnostics": {
@@ -175,7 +170,7 @@
     "teamsWithInjuryChecks": 0,
     "matchesWithH2H": 272,
     "matchesWithH2HChecked": 66,
-    "matchesWithH2HAttempts": 4,
+    "matchesWithH2HAttempts": 0,
     "matchesWithH2HLocalChecked": 374
   },
   "sourceErrors": [
@@ -107984,7 +107979,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hAttemptedAt": "2026-12-08T06:51:37.328997+00:00",
       "h2hCheckedAt": "2026-12-08T06:51:37.328997+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
@@ -108156,7 +108150,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hAttemptedAt": "2026-12-08T06:51:37.328997+00:00",
       "h2hCheckedAt": "2026-12-08T06:51:37.328997+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
@@ -108408,7 +108401,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hAttemptedAt": "2026-12-08T06:51:37.328997+00:00",
       "h2hCheckedAt": "2026-12-08T06:51:37.328997+00:00",
       "prediction": {
         "createdAt": "2026-12-08T00:43:42.700100+00:00",
@@ -108510,7 +108502,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hAttemptedAt": "2026-12-08T06:51:37.328997+00:00",
       "h2hCheckedAt": "2026-12-08T06:51:37.328997+00:00",
       "prediction": {
         "createdAt": "2026-12-08T00:43:42.700100+00:00",

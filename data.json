@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T18:39:42.205273+00:00",
+  "updatedAt": "2026-12-08T18:41:04.931950+00:00",
   "dateRange": {
     "historyFrom": "2025-12-08",
     "from": "2026-12-05",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -6498,7 +6493,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 19,
+          "rank": 20,
           "points": 7,
           "played": 5,
           "gfAvg": 2.0,
@@ -7919,7 +7914,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 18,
+          "rank": 19,
           "points": 7,
           "played": 5,
           "gfAvg": 1.2,
@@ -9280,9 +9275,9 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Sabah FK",
-        "comp": "UEFA Champions League",
+        "date": "2026-12-12",
+        "opponent": "Rayo Vallecano",
+        "comp": "Primera Division",
         "venue": "Home"
       },
       "injuries": [],
@@ -9310,11 +9305,11 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 24,
-          "points": 6,
-          "played": 5,
-          "gfAvg": 1.8,
-          "gaAvg": 2.8
+          "rank": 15,
+          "points": 9,
+          "played": 6,
+          "gfAvg": 1.83,
+          "gaAvg": 2.5
         }
       },
       "last5Details": [
@@ -14390,7 +14385,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 15,
+          "rank": 16,
           "points": 8,
           "played": 5,
           "gfAvg": 2.6,
@@ -15440,7 +15435,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 23,
+          "rank": 25,
           "points": 6,
           "played": 5,
           "gfAvg": 1.6,
@@ -17815,7 +17810,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 17,
+          "rank": 18,
           "points": 7,
           "played": 5,
           "gfAvg": 1.4,
@@ -20512,7 +20507,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 25,
+          "rank": 26,
           "points": 5,
           "played": 5,
           "gfAvg": 2.4,
@@ -34119,7 +34114,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 16,
+          "rank": 17,
           "points": 8,
           "played": 5,
           "gfAvg": 1.4,
@@ -34315,6 +34310,245 @@
         ]
       }
     },
+    "5720": {
+      "id": "5720",
+      "name": "Viking",
+      "leagueCode": "CL",
+      "leagueName": "UEFA Champions League",
+      "leagueRank": null,
+      "leaguePoints": null,
+      "played": 0,
+      "gfAvg": null,
+      "gaAvg": null,
+      "last5": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "homeLast5": [
+        "D",
+        "W"
+      ],
+      "awayLast5": [
+        "L",
+        "L",
+        "L"
+      ],
+      "nextMatch": null,
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": false,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "CL": {
+          "competitionCode": "CL",
+          "competitionName": "UEFA Champions League",
+          "rank": 21,
+          "points": 7,
+          "played": 6,
+          "gfAvg": 1.83,
+          "gaAvg": 2.17
+        }
+      },
+      "last5Details": [
+        {
+          "date": "2026-09-09",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Stuttgart",
+          "opponentId": "10",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "575330"
+        },
+        {
+          "date": "2026-10-13",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Bayern",
+          "opponentId": "5",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 3,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 3,
+          "matchId": "575347"
+        },
+        {
+          "date": "2026-10-21",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "575374"
+        },
+        {
+          "date": "2026-11-04",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Sabah FK",
+          "opponentId": "10233",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1,
+          "matchId": "575394"
+        },
+        {
+          "date": "2026-11-25",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Atleti",
+          "opponentId": "78",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "575407"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-10-13",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Bayern",
+          "opponentId": "5",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 3,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 3,
+          "matchId": "575347"
+        },
+        {
+          "date": "2026-11-04",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Sabah FK",
+          "opponentId": "10233",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 1,
+          "matchId": "575394"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-09-09",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Stuttgart",
+          "opponentId": "10",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "575330"
+        },
+        {
+          "date": "2026-10-21",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "575374"
+        },
+        {
+          "date": "2026-11-25",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Atleti",
+          "opponentId": "78",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "575407"
+        }
+      ],
+      "last5ByCompetition": {
+        "CL": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "L"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "CL": [
+          "D",
+          "W"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "CL": [
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
     "5721": {
       "id": "5721",
       "name": "Bodø/Glimt",
@@ -34368,7 +34602,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 20,
+          "rank": 22,
           "points": 7,
           "played": 5,
           "gfAvg": 1.0,
@@ -34697,7 +34931,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 21,
+          "rank": 23,
           "points": 6,
           "played": 5,
           "gfAvg": 2.0,
@@ -34946,7 +35180,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 22,
+          "rank": 24,
           "points": 6,
           "played": 5,
           "gfAvg": 1.4,
@@ -35300,7 +35534,7 @@
         "CL": {
           "competitionCode": "CL",
           "competitionName": "UEFA Champions League",
-          "rank": 26,
+          "rank": 27,
           "points": 4,
           "played": 5,
           "gfAvg": 0.8,
@@ -35492,250 +35726,6 @@
       "awayLast5ByCompetition": {
         "CL": [
           "D",
-          "L"
-        ]
-      }
-    },
-    "5720": {
-      "id": "5720",
-      "name": "Viking",
-      "leagueCode": "CL",
-      "leagueName": "UEFA Champions League",
-      "leagueRank": null,
-      "leaguePoints": null,
-      "played": 0,
-      "gfAvg": null,
-      "gaAvg": null,
-      "last5": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "L"
-      ],
-      "homeLast5": [
-        "D",
-        "W"
-      ],
-      "awayLast5": [
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Feyenoord",
-        "comp": "UEFA Champions League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": false,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "CL": {
-          "competitionCode": "CL",
-          "competitionName": "UEFA Champions League",
-          "rank": 27,
-          "points": 4,
-          "played": 5,
-          "gfAvg": 1.8,
-          "gaAvg": 2.4
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-09-09",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Stuttgart",
-          "opponentId": "10",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "575330"
-        },
-        {
-          "date": "2026-10-13",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Bayern",
-          "opponentId": "5",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 3,
-          "matchId": "575347"
-        },
-        {
-          "date": "2026-10-21",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "575374"
-        },
-        {
-          "date": "2026-11-04",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Sabah FK",
-          "opponentId": "10233",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 4,
-            "away": 1
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 1,
-          "matchId": "575394"
-        },
-        {
-          "date": "2026-11-25",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Atleti",
-          "opponentId": "78",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "575407"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-10-13",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Bayern",
-          "opponentId": "5",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 3,
-          "matchId": "575347"
-        },
-        {
-          "date": "2026-11-04",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Sabah FK",
-          "opponentId": "10233",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 4,
-            "away": 1
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 1,
-          "matchId": "575394"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-09-09",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Stuttgart",
-          "opponentId": "10",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "575330"
-        },
-        {
-          "date": "2026-10-21",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "575374"
-        },
-        {
-          "date": "2026-11-25",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Atleti",
-          "opponentId": "78",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "575407"
-        }
-      ],
-      "last5ByCompetition": {
-        "CL": [
-          "L",
-          "D",
-          "L",
-          "W",
-          "L"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "CL": [
-          "D",
-          "W"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "CL": [
-          "L",
-          "L",
           "L"
         ]
       }
@@ -36378,9 +36368,9 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Viking",
-        "comp": "UEFA Champions League",
+        "date": "2026-12-13",
+        "opponent": "Groningen",
+        "comp": "Eredivisie",
         "venue": "Away"
       },
       "injuries": [],
@@ -36401,9 +36391,9 @@
           "competitionName": "UEFA Champions League",
           "rank": 32,
           "points": 3,
-          "played": 5,
-          "gfAvg": 0.8,
-          "gaAvg": 2.4
+          "played": 6,
+          "gfAvg": 0.83,
+          "gaAvg": 2.33
         },
         "DED": {
           "competitionCode": "DED",
@@ -36731,12 +36721,7 @@
         "L",
         "L"
       ],
-      "nextMatch": {
-        "date": "2026-12-08",
-        "opponent": "Villarreal",
-        "comp": "UEFA Champions League",
-        "venue": "Away"
-      },
+      "nextMatch": null,
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -36755,9 +36740,9 @@
           "competitionName": "UEFA Champions League",
           "rank": 33,
           "points": 3,
-          "played": 5,
+          "played": 6,
           "gfAvg": 1.0,
-          "gaAvg": 2.8
+          "gaAvg": 2.67
         }
       },
       "last5Details": [
@@ -84962,7 +84947,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "not_found_in_available_window",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -85007,9 +84992,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-08T18:39:42.205273+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575414",
@@ -85032,7 +85015,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hStatus": "not_found_in_available_window",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -85077,9 +85060,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-08T18:39:42.205273+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "561990",
@@ -113318,12 +113299,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-08T18:39:42.205273+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 88,
-    "knownFixturesUpdated": 2,
-    "mode": "results_only"
-  }
+  ]
 }

@@ -2,18 +2,18 @@ import json, os, re, urllib.request, urllib.parse
 from datetime import datetime, timezone
 KEY=os.environ.get("API_FOOTBALL_KEY","").strip()
 BASE="https://v3.football.api-sports.io"
-TARGETS=[("PL",39,"Tottenham","Arsenal"),("SA",135,"Juventus","Udinese"),("FL1",61,"Marseille","Nice")]
+TARGETS=[("PL",39,"2024-09-15",2024,"Tottenham","Arsenal"),("SA",135,"2024-02-12",2023,"Juventus","Udinese"),("FL1",61,"2024-04-24",2023,"Marseille","Nice")]
 def norm(s): return re.sub(r"[^a-z0-9]","",(s or "").lower().replace("&","and"))
 def get(path):
  r=urllib.request.Request(BASE+path,headers={"x-apisports-key":KEY})
  with urllib.request.urlopen(r,timeout=25) as x:return json.loads(x.read())
 def main():
  if not KEY: raise SystemExit("API_FOOTBALL_KEY secret missing")
- report={"testedAt":datetime.now(timezone.utc).isoformat(),"season":2026,"tests":[]}
- for code,lid,home,away in TARGETS:
-  row={"competition":code,"home":home,"away":away}
+ report={"testedAt":datetime.now(timezone.utc).isoformat(),"seasonRange":"supported historical free-plan seasons","tests":[]}
+ for code,lid,date,season,home,away in TARGETS:
+  row={"competition":code,"date":date,"season":season,"home":home,"away":away}
   try:
-   q=urllib.parse.urlencode({"date":"2026-12-06","league":lid,"season":2026})
+   q=urllib.parse.urlencode({"date":date,"league":lid,"season":season})
    f=get("/fixtures?"+q); report.setdefault("apiCalls",0); report["apiCalls"]+=1
    candidates=f.get("response") if isinstance(f.get("response"),list) else []
    found=next((v for v in candidates if norm(v.get("teams",{}).get("home",{}).get("name"))==norm(home) and norm(v.get("teams",{}).get("away",{}).get("name"))==norm(away)),None)

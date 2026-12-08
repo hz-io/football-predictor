@@ -1,6 +1,9 @@
 name: Match Statistics Provider Probe
 
 on:
+  push:
+    branches: [upgrade/match-analysis-v1]
+    paths: [.github/workflows/match-statistics-probe.yml]
   workflow_dispatch:
     inputs:
       match_date:

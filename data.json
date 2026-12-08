@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T18:41:04.931950+00:00",
+  "updatedAt": "2026-12-08T19:46:07.041816+00:00",
   "dateRange": {
     "historyFrom": "2025-12-08",
     "from": "2026-12-05",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -84940,8 +84945,8 @@
       "awayId": "10233",
       "away": "Sabah FK",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": 4,
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -84992,12 +84997,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-08T19:46:07.041816+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575414",
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -85008,8 +85015,8 @@
       "awayId": "675",
       "away": "Feyenoord",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": 3,
+        "away": 3
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85060,7 +85067,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-08T19:46:07.041816+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561990",
@@ -108542,6 +108551,68 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "575414",
+      "utcDate": "2026-12-08T17:45:00Z",
+      "competition": "UEFA Champions League",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 57.032,
+          "draw": 19.49,
+          "away": 23.477,
+          "over15": 89.381,
+          "over25": 73.336,
+          "over35": 52.936,
+          "btts": 69.63
+        },
+        "modelExpectedGoals": {
+          "home": 2.344,
+          "away": 1.471
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.8,
+            "homeAgainst": 2.4,
+            "awayFor": 0.8,
+            "awayAgainst": 2.4
+          },
+          "recentVenueMatchesUsed": {
+            "home": 2,
+            "away": 1
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 5,
+            "awayPlayed": 5,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 3,
+        "away": 3
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-08T19:46:07.041816+00:00"
+    },
+    {
       "matchId": "567367",
       "utcDate": "2026-12-07T20:15:00Z",
       "competition": "Primeira Liga",
@@ -113299,5 +113370,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-08T19:46:07.041816+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 88,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

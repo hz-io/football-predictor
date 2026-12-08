@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T12:54:12.653139+00:00",
+  "updatedAt": "2026-12-08T18:39:42.205273+00:00",
   "dateRange": {
     "historyFrom": "2025-12-08",
     "from": "2026-12-05",
@@ -84944,7 +84944,7 @@
     {
       "id": "575413",
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -84955,8 +84955,8 @@
       "awayId": "10233",
       "away": "Sabah FK",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85007,12 +85007,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-08T18:39:42.205273+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575414",
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -85023,8 +85025,8 @@
       "awayId": "675",
       "away": "Feyenoord",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85075,7 +85077,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-08T18:39:42.205273+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561990",
@@ -113314,5 +113318,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-08T18:39:42.205273+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 88,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

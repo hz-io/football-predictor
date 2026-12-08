@@ -16,7 +16,7 @@ def main():
  for code,lid,date,season,home,away in TARGETS:
   row={"competition":code,"date":date,"season":season,"home":home,"away":away}
   try:
-   q=urllib.parse.urlencode({"date":date,"league":lid,"season":season})
+   q=urllib.parse.urlencode({"league":lid,"season":season})
    f=get("/fixtures?"+q); report.setdefault("apiCalls",0); report["apiCalls"]+=1
    candidates=f.get("response") if isinstance(f.get("response"),list) else []
    found=next((v for v in candidates if norm(v.get("teams",{}).get("home",{}).get("name"))==norm(home) and norm(v.get("teams",{}).get("away",{}).get("name"))==norm(away)),None)

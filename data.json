@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T20:36:46.279008+00:00",
+  "updatedAt": "2026-12-08T21:29:42.638002+00:00",
   "dateRange": {
     "historyFrom": "2025-12-08",
     "from": "2026-12-05",
@@ -85085,8 +85085,8 @@
       "awayId": "68",
       "away": "Norwich",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 2,
+        "away": 2
       },
       "h2hRecent": [
         {
@@ -85150,7 +85150,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85168,7 +85168,7 @@
       "away": "Cardiff",
       "score": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85220,7 +85220,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85237,7 +85237,7 @@
       "awayId": "348",
       "away": "Charlton",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "h2hRecent": [
@@ -85302,7 +85302,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85319,7 +85319,7 @@
       "awayId": "356",
       "away": "Sheffield Utd",
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "h2hRecent": [
@@ -85384,7 +85384,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85402,7 +85402,7 @@
       "away": "Bolton",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85454,7 +85454,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85472,7 +85472,7 @@
       "away": "Wolverhampton",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85524,7 +85524,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85541,7 +85541,7 @@
       "awayId": "65",
       "away": "Man City",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "h2hRecent": [],
@@ -85594,7 +85594,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85611,7 +85611,7 @@
       "awayId": "524",
       "away": "PSG",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "h2hRecent": [],
@@ -85666,7 +85666,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85683,8 +85683,8 @@
       "awayId": "930",
       "away": "Slavia Praha",
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 2,
+        "away": 4
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85736,7 +85736,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85754,7 +85754,7 @@
       "away": "Club Brugge",
       "score": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85806,7 +85806,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85893,8 +85893,8 @@
       "awayId": "721",
       "away": "RB Leipzig",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85948,7 +85948,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -85966,7 +85966,7 @@
       "away": "Galatasaray",
       "score": {
         "home": 1,
-        "away": 0
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -86018,7 +86018,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -86036,7 +86036,7 @@
       "away": "Middlesbrough",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -86088,7 +86088,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -86105,8 +86105,8 @@
       "awayId": "346",
       "away": "Watford",
       "score": {
-        "home": 1,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "h2hRecent": [
         {
@@ -86170,7 +86170,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-08T20:36:46.279008+00:00",
+      "resultUpdatedAt": "2026-12-08T21:29:42.638002+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -113464,10 +113464,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-08T20:36:46.279008+00:00",
+    "checkedAt": "2026-12-08T21:29:42.638002+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 88,
-    "knownFixturesUpdated": 17,
+    "knownFixturesUpdated": 14,
     "mode": "results_only"
   }
 }

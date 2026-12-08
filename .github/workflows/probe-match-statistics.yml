@@ -1,0 +1,32 @@
+name: Probe Finished Match Statistics
+on:
+  push:
+    branches: [upgrade/match-analysis-v1]
+    paths:
+      - tools/probe_match_statistics.py
+      - .github/workflows/probe-match-statistics.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: upgrade/match-analysis-v1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Probe finished fixtures and statistics (read-only)
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python tools/probe_match_statistics.py
+      - name: Save private probe report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: match-statistics-probe-report
+          path: match-statistics-probe-report.json
+          if-no-files-found: ignore
+          retention-days: 7

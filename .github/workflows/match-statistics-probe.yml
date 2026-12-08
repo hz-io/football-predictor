@@ -1,0 +1,109 @@
+name: Match Statistics Provider Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      match_date:
+        description: "Completed match date (YYYY-MM-DD)"
+        required: true
+        default: "2026-12-05"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: football-statistics-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout working branch
+        uses: actions/checkout@v4
+        with:
+          ref: upgrade/match-analysis-v1
+
+      - name: Probe API-Football completed match statistics
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          MATCH_DATE: ${{ inputs.match_date }}
+        run: |
+          python - <<'PY'
+          import json, os, time, urllib.request, urllib.error
+          from pathlib import Path
+
+          key = os.environ.get("API_FOOTBALL_KEY", "").strip()
+          date = os.environ["MATCH_DATE"]
+          if not key:
+              raise SystemExit("API_FOOTBALL_KEY secret is missing")
+
+          leagues = {
+              39: "Premier League",
+              140: "La Liga",
+              78: "Bundesliga",
+              135: "Serie A",
+              61: "Ligue 1",
+              2: "UEFA Champions League",
+          }
+          headers = {"x-apisports-key": key}
+          base = "https://v3.football.api-sports.io"
+          report = {"date": date, "provider": "API-Football", "leagues": []}
+
+          def get(path):
+              req = urllib.request.Request(base + path, headers=headers)
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as res:
+                      return json.loads(res.read().decode("utf-8")), res.status
+              except urllib.error.HTTPError as e:
+                  body = e.read().decode("utf-8", "replace")
+                  return {"errors": {"http": f"{e.code}: {body[:500]}"}}, e.code
+
+          for league_id, league_name in leagues.items():
+              row = {"leagueId": league_id, "league": league_name}
+              payload, status = get(f"/fixtures?date={date}&league={league_id}&season=2026")
+              errors = payload.get("errors") or {}
+              fixtures = payload.get("response") if isinstance(payload.get("response"), list) else []
+              row.update({"fixturesHttp": status, "fixturesFound": len(fixtures), "fixturesErrors": errors})
+              completed = [f for f in fixtures if (f.get("fixture") or {}).get("status", {}).get("short") in ("FT", "AET", "PEN")]
+              if completed:
+                  fixture = completed[0]
+                  fid = (fixture.get("fixture") or {}).get("id")
+                  teams = fixture.get("teams") or {}
+                  row["sampleFixture"] = {
+                      "id": fid,
+                      "home": (teams.get("home") or {}).get("name"),
+                      "away": (teams.get("away") or {}).get("name"),
+                      "status": (fixture.get("fixture") or {}).get("status", {}).get("short")
+                  }
+                  stats_payload, stats_status = get(f"/fixtures/statistics?fixture={fid}")
+                  stats_rows = stats_payload.get("response") if isinstance(stats_payload.get("response"), list) else []
+                  row["statisticsHttp"] = stats_status
+                  row["statisticsErrors"] = stats_payload.get("errors") or {}
+                  row["statisticsTeamsReturned"] = len(stats_rows)
+                  row["statistics"] = [
+                      {"team": (item.get("team") or {}).get("name"),
+                       "statistics": item.get("statistics") or []}
+                      for item in stats_rows
+                  ]
+                  row["statisticsFieldCount"] = sum(len(x.get("statistics") or []) for x in stats_rows)
+                  row["statisticsAvailable"] = row["statisticsFieldCount"] > 0
+              else:
+                  row["statisticsAvailable"] = False
+                  row["note"] = "No completed fixture returned for this league/date; statistics endpoint not called."
+              report["leagues"].append(row)
+              print(f"{league_name}: fixtures={len(fixtures)}, completed={len(completed)}, stats_fields={row.get('statisticsFieldCount', 0)}, errors={errors}")
+              time.sleep(0.5)
+
+          Path("match-statistics-probe.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+          positives = [x for x in report["leagues"] if x.get("statisticsAvailable")]
+          print(f"SUMMARY: {len(positives)}/{len(leagues)} leagues returned completed-match statistics.")
+          print("Report saved to match-statistics-probe.json")
+          PY
+
+      - name: Upload private probe report
+        uses: actions/upload-artifact@v4
+        with:
+          name: match-statistics-probe
+          path: match-statistics-probe.json
+          retention-days: 7

@@ -2,17 +2,18 @@ import json, os, urllib.request, urllib.parse
 from datetime import datetime, timezone
 KEY=os.environ.get("API_FOOTBALL_KEY","").strip(); BASE="https://v3.football.api-sports.io"
 TARGETS=[("PD",140),("SA",135),("PL",39),("FL1",61),("BL1",78)]
-SEASON=2026
+SEASON=2024
+DATE="2024-12-07"
 def get(path):
  req=urllib.request.Request(BASE+path,headers={"x-apisports-key":KEY})
  with urllib.request.urlopen(req,timeout=25) as r:return json.loads(r.read())
 def main():
  if not KEY:raise SystemExit("API_FOOTBALL_KEY secret missing")
- report={"testedAt":datetime.now(timezone.utc).isoformat(),"date":"2026-12-07","season":SEASON,"tests":[],"apiCalls":0}
+ report={"testedAt":datetime.now(timezone.utc).isoformat(),"date":DATE,"season":SEASON,"tests":[],"apiCalls":0}
  for code,lid in TARGETS:
   item={"competition":code}
   try:
-   q=urllib.parse.urlencode({"date":"2026-12-07","league":lid,"season":SEASON})
+   q=urllib.parse.urlencode({"date":DATE,"league":lid,"season":SEASON})
    f=get("/fixtures?"+q);report["apiCalls"]+=1
    rows=f.get("response") if isinstance(f.get("response"),list) else []
    item.update({"fixturesReturned":len(rows),"fixtureErrors":f.get("errors")})

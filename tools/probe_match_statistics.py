@@ -1,9 +1,9 @@
-import json, os, re, urllib.request, urllib.parse
+import json, os, re, unicodedata, urllib.request, urllib.parse
 from datetime import datetime, timezone
 KEY=os.environ.get("API_FOOTBALL_KEY","").strip()
 BASE="https://v3.football.api-sports.io"
-TARGETS=[("PL",39,"2024-09-15",2024,"Tottenham","Arsenal"),("SA",135,"2024-02-12",2023,"Juventus","Udinese"),("FL1",61,"2024-04-24",2023,"Marseille","Nice")]
-def norm(s): return re.sub(r"[^a-z0-9]","",(s or "").lower().replace("&","and"))
+TARGETS=[("PD",140,"2026-12-07",2026,"Sevilla FC","Málaga"),("SA",135,"2026-12-07",2026,"Fiorentina","Cagliari"),("SA",135,"2026-12-07",2026,"Venezia FC","Sassuolo")]
+def norm(s):\n s=unicodedata.normalize("NFKD",s or "").encode("ascii","ignore").decode().lower().replace("&","and")\n s=re.sub(r"\\b(fc|cf|afc|sc|club)\\b"," ",s)\n return re.sub(r"[^a-z0-9]","",s)
 def get(path):
  r=urllib.request.Request(BASE+path,headers={"x-apisports-key":KEY})
  with urllib.request.urlopen(r,timeout=25) as x:return json.loads(x.read())

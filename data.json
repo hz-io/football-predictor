@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T13:09:38.918459+00:00",
+  "updatedAt": "2026-12-09T15:10:04.194418+00:00",
   "dateRange": {
     "historyFrom": "2025-12-09",
     "from": "2026-12-06",
@@ -83373,7 +83373,7 @@
     {
       "id": "564698",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
+      "status": "CANCELLED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -83449,7 +83449,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T15:10:04.194418+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561998",
@@ -111623,5 +111625,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-09T15:10:04.194418+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 60,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

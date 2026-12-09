@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T19:27:34.979821+00:00",
+  "updatedAt": "2026-12-09T20:43:41.800377+00:00",
   "dateRange": {
     "historyFrom": "2025-12-09",
     "from": "2026-12-06",
@@ -83234,7 +83234,7 @@
     {
       "id": "575422",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83297,12 +83297,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575423",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83366,13 +83368,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-09T19:27:34.979821+00:00",
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "564698",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -83384,7 +83386,7 @@
       "away": "Athletic",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 5
       },
       "h2hRecent": [
         {
@@ -83449,13 +83451,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-09T19:27:34.979821+00:00",
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "561998",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -83466,8 +83468,8 @@
       "awayId": "325",
       "away": "Portsmouth",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -83530,12 +83532,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561999",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -83546,8 +83550,8 @@
       "awayId": "70",
       "away": "Stoke",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -83598,12 +83602,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562000",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -83614,8 +83620,8 @@
       "awayId": "387",
       "away": "Bristol City",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -83678,12 +83684,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575280",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83694,8 +83702,8 @@
       "awayId": "86",
       "away": "Real Madrid",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -83748,12 +83756,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575286",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83764,8 +83774,8 @@
       "awayId": "108",
       "away": "Inter",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -83828,12 +83838,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575290",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83844,8 +83856,8 @@
       "awayId": "78",
       "away": "Atleti",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -83908,12 +83920,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575295",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83924,8 +83938,8 @@
       "awayId": "503",
       "away": "Porto",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -83976,12 +83990,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575315",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83992,8 +84008,8 @@
       "awayId": "5721",
       "away": "Bodø/Glimt",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -84044,12 +84060,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575317",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -84060,8 +84078,8 @@
       "awayId": "613",
       "away": "Fenerbahçe",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -84112,12 +84130,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575322",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -84128,8 +84148,8 @@
       "awayId": "521",
       "away": "Lille",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -84180,12 +84200,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561997",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -84196,8 +84218,8 @@
       "awayId": "328",
       "away": "Burnley",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -84248,7 +84270,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T20:43:41.800377+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "565888",
@@ -105813,6 +105837,192 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "564698",
+      "utcDate": "2026-12-09T19:00:00Z",
+      "competition": "Primera Division",
+      "home": "Rayo Vallecano",
+      "away": "Athletic",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 37.288,
+          "draw": 24.72,
+          "away": 37.992,
+          "over15": 78.72,
+          "over25": 55.663,
+          "over35": 33.289,
+          "btts": 58.788
+        },
+        "modelExpectedGoals": {
+          "home": 1.448,
+          "away": 1.464
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.29,
+            "homeAgainst": 1.64,
+            "awayFor": 1.43,
+            "awayAgainst": 1.14
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 5
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-09T20:43:41.800377+00:00"
+    },
+    {
+      "matchId": "575422",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "competition": "UEFA Champions League",
+      "home": "Real Betis",
+      "away": "Como 1907",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 24.351,
+          "draw": 18.272,
+          "away": 57.377,
+          "over15": 92.859,
+          "over25": 80.372,
+          "over35": 62.435,
+          "btts": 75.713
+        },
+        "modelExpectedGoals": {
+          "home": 1.7,
+          "away": 2.609
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.0,
+            "homeAgainst": 1.2,
+            "awayFor": 4.0,
+            "awayAgainst": 1.2
+          },
+          "recentVenueMatchesUsed": {
+            "home": 2,
+            "away": 1
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 5,
+            "awayPlayed": 5,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 0,
+        "away": 0
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-09T20:43:41.800377+00:00"
+    },
+    {
+      "matchId": "575423",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "competition": "UEFA Champions League",
+      "home": "Sl. Bratislava",
+      "away": "Shaktar",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 10.022,
+          "draw": 18.531,
+          "away": 71.447,
+          "over15": 75.701,
+          "over25": 51.407,
+          "over35": 29.286,
+          "btts": 41.232
+        },
+        "modelExpectedGoals": {
+          "home": 0.635,
+          "away": 2.097
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.2,
+            "homeAgainst": 3.8,
+            "awayFor": 0.8,
+            "awayAgainst": 1.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 2,
+            "away": 2
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 5,
+            "awayPlayed": 5,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 3
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-09T20:43:41.800377+00:00"
+    },
+    {
       "matchId": "575415",
       "utcDate": "2026-12-08T20:00:00Z",
       "competition": "UEFA Champions League",
@@ -111626,10 +111836,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-09T19:27:34.979821+00:00",
+    "checkedAt": "2026-12-09T20:43:41.800377+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 60,
-    "knownFixturesUpdated": 2,
+    "knownFixturesUpdated": 14,
     "mode": "results_only"
   }
 }

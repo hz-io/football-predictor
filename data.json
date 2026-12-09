@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T15:10:04.194418+00:00",
+  "updatedAt": "2026-12-09T18:12:28.085781+00:00",
   "dateRange": {
     "historyFrom": "2025-12-09",
     "from": "2026-12-06",
@@ -83237,7 +83237,7 @@
     {
       "id": "575422",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83248,8 +83248,8 @@
       "awayId": "7397",
       "away": "Como 1907",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -83300,12 +83300,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T18:12:28.085781+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575423",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -83316,8 +83318,8 @@
       "awayId": "1887",
       "away": "Shaktar",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -83368,7 +83370,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T18:12:28.085781+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564698",
@@ -111627,10 +111631,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-09T15:10:04.194418+00:00",
+    "checkedAt": "2026-12-09T18:12:28.085781+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 60,
-    "knownFixturesUpdated": 1,
+    "knownFixturesUpdated": 2,
     "mode": "results_only"
   }
 }

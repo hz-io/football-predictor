@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T18:45:24.372437+00:00",
+  "updatedAt": "2026-12-09T19:27:34.979821+00:00",
   "dateRange": {
     "historyFrom": "2025-12-09",
     "from": "2026-12-06",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 23,
         "errors": 2
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -83309,7 +83314,7 @@
       "away": "Shaktar",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 3
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -83360,12 +83365,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T19:27:34.979821+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564698",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -83377,7 +83384,7 @@
       "away": "Athletic",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -83441,7 +83448,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-09T19:27:34.979821+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561998",
@@ -111615,5 +111624,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-09T19:27:34.979821+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 60,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

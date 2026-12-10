@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-10T03:21:39.569203+00:00",
+  "updatedAt": "2026-12-10T07:26:20.110595+00:00",
   "dateRange": {
     "historyFrom": "2025-12-10",
     "from": "2026-12-07",
@@ -11,13 +11,8 @@
       "enabled": true,
       "requests": {
         "calls": 25,
-        "success": 23,
-        "errors": 2
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
+        "success": 22,
+        "errors": 3
       }
     },
     "apiFootball": {
@@ -195,6 +190,11 @@
       "source": "footballData",
       "status": 403,
       "url": "https://api.football-data.org/v4/competitions/CDR/standings"
+    },
+    {
+      "source": "footballData",
+      "status": 404,
+      "url": "https://api.football-data.org/v4/competitions/CLI/standings"
     },
     {
       "source": "footballData",
@@ -81053,9 +81053,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575423",
@@ -81135,9 +81133,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "564698",
@@ -81227,9 +81223,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "561998",
@@ -81319,9 +81313,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "561999",
@@ -81401,9 +81393,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "562000",
@@ -81493,9 +81483,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575280",
@@ -81575,9 +81563,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575286",
@@ -81667,9 +81653,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575290",
@@ -81749,9 +81733,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575295",
@@ -81831,9 +81813,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575315",
@@ -81913,9 +81893,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575317",
@@ -81995,9 +81973,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "575322",
@@ -82077,9 +82053,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "561997",
@@ -82159,9 +82133,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-10T03:21:39.569203+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "565888",
@@ -112519,12 +112491,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-10T03:21:39.569203+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 35,
-    "knownFixturesUpdated": 14,
-    "mode": "results_only"
-  }
+  ]
 }

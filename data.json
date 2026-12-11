@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T21:57:12.006320+00:00",
+  "updatedAt": "2026-12-11T22:59:57.379687+00:00",
   "dateRange": {
     "historyFrom": "2025-12-11",
     "from": "2026-12-08",
@@ -81678,7 +81678,7 @@
     {
       "id": "565888",
       "utcDate": "2026-12-11T19:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -81742,13 +81742,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T21:57:12.006320+00:00",
+      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "558491",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -81812,13 +81812,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T21:57:12.006320+00:00",
+      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "559602",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -81895,13 +81895,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T21:57:12.006320+00:00",
+      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "564783",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -81977,13 +81977,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T21:57:12.006320+00:00",
+      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "562006",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "SCHEDULED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -82047,13 +82047,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T21:57:12.006320+00:00",
+      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "567375",
       "utcDate": "2026-12-11T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -82117,7 +82117,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T21:57:12.006320+00:00",
+      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -113447,7 +113447,7 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-11T21:57:12.006320+00:00",
+    "checkedAt": "2026-12-11T22:59:57.379687+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 37,
     "knownFixturesUpdated": 6,

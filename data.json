@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T18:56:38.223121+00:00",
+  "updatedAt": "2026-12-11T19:49:44.644551+00:00",
   "dateRange": {
     "historyFrom": "2025-12-11",
     "from": "2026-12-08",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 23,
         "errors": 2
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -81673,7 +81678,7 @@
     {
       "id": "565888",
       "utcDate": "2026-12-11T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -81684,8 +81689,8 @@
       "awayId": "6",
       "away": "Schalke",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81736,7 +81741,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T19:49:44.644551+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558491",
@@ -113242,5 +113249,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-11T19:49:44.644551+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 37,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

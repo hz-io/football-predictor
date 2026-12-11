@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-10T23:05:01.259607+00:00",
+  "updatedAt": "2026-12-11T00:14:28.449015+00:00",
   "dateRange": {
     "historyFrom": "2025-12-10",
     "from": "2026-12-07",
@@ -80983,7 +80983,7 @@
     {
       "id": "575422",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81059,13 +81059,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575423",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81141,13 +81141,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "564698",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -81159,7 +81159,7 @@
       "away": "Athletic",
       "score": {
         "home": 0,
-        "away": 5
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -81233,13 +81233,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "561998",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -81325,13 +81325,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "561999",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -81407,13 +81407,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "562000",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -81499,13 +81499,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575280",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81581,13 +81581,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575286",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81673,13 +81673,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575290",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81755,13 +81755,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575295",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81837,13 +81837,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575315",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81919,13 +81919,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575317",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -82001,13 +82001,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "575322",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -82083,13 +82083,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "561997",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -82165,7 +82165,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-10T23:05:01.259607+00:00",
+      "resultUpdatedAt": "2026-12-11T00:14:28.449015+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -112526,9 +112526,9 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-10T23:05:01.259607+00:00",
+    "checkedAt": "2026-12-11T00:14:28.449015+00:00",
     "provider": "football-data.org",
-    "providerFixturesReturned": 35,
+    "providerFixturesReturned": 37,
     "knownFixturesUpdated": 14,
     "mode": "results_only"
   }

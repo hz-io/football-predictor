@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T00:52:51.162425+00:00",
+  "updatedAt": "2026-12-11T02:00:18.363055+00:00",
   "dateRange": {
     "historyFrom": "2025-12-11",
     "from": "2026-12-08",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -80437,7 +80442,7 @@
     {
       "id": "575422",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -80448,8 +80453,8 @@
       "awayId": "7397",
       "away": "Como 1907",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80500,12 +80505,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575423",
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -80516,8 +80523,8 @@
       "awayId": "1887",
       "away": "Shaktar",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80568,7 +80575,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564698",
@@ -80923,7 +80932,7 @@
     {
       "id": "575280",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -80934,8 +80943,8 @@
       "awayId": "86",
       "away": "Real Madrid",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 4
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80986,12 +80995,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575286",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81002,8 +81013,8 @@
       "awayId": "108",
       "away": "Inter",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -81066,12 +81077,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575290",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81082,8 +81095,8 @@
       "awayId": "78",
       "away": "Atleti",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81134,12 +81147,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575295",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81150,8 +81165,8 @@
       "awayId": "503",
       "away": "Porto",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81202,12 +81217,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575315",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81218,8 +81235,8 @@
       "awayId": "5721",
       "away": "Bodø/Glimt",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81270,12 +81287,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575317",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81286,8 +81305,8 @@
       "awayId": "613",
       "away": "Fenerbahçe",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81338,12 +81357,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "575322",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "UEFA Champions League",
       "competitionCode": "CL",
       "type": "Cup",
@@ -81354,8 +81375,8 @@
       "awayId": "521",
       "away": "Lille",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81406,7 +81427,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-11T02:00:18.363055+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "561997",
@@ -113060,5 +113083,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-11T02:00:18.363055+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 37,
+    "knownFixturesUpdated": 9,
+    "mode": "results_only"
+  }
 }

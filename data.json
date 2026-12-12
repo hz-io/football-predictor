@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T07:57:40.630231+00:00",
+  "updatedAt": "2026-12-12T12:41:29.915436+00:00",
   "dateRange": {
     "historyFrom": "2025-12-12",
     "from": "2026-12-09",
@@ -80729,7 +80729,7 @@
     {
       "id": "562003",
       "utcDate": "2026-12-12T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -80740,8 +80740,8 @@
       "awayId": "343",
       "away": "Middlesbrough",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -80804,12 +80804,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-12T12:41:29.915436+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562004",
       "utcDate": "2026-12-12T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -80820,8 +80822,8 @@
       "awayId": "346",
       "away": "Watford",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -80884,12 +80886,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-12T12:41:29.915436+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562005",
       "utcDate": "2026-12-12T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -80900,8 +80904,8 @@
       "awayId": "74",
       "away": "West Brom",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -80964,7 +80968,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-12T12:41:29.915436+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564782",
@@ -112421,10 +112427,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-12T07:57:40.630231+00:00",
+    "checkedAt": "2026-12-12T12:41:29.915436+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 57,
-    "knownFixturesUpdated": 1,
+    "knownFixturesUpdated": 3,
     "mode": "results_only"
   }
 }

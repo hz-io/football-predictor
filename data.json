@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T07:03:57.403313+00:00",
+  "updatedAt": "2026-12-12T07:57:40.630231+00:00",
   "dateRange": {
     "historyFrom": "2025-12-12",
     "from": "2026-12-09",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -80574,7 +80579,7 @@
     {
       "id": "562006",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "FINISHED",
+      "status": "SCHEDULED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -80649,7 +80654,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-12T07:57:40.630231+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567375",
@@ -112412,5 +112419,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-12T07:57:40.630231+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 57,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

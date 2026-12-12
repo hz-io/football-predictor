@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T21:52:04.976045+00:00",
+  "updatedAt": "2026-12-12T22:54:33.692435+00:00",
   "dateRange": {
     "historyFrom": "2025-12-12",
     "from": "2026-12-09",
@@ -83657,7 +83657,7 @@
     {
       "id": "564785",
       "utcDate": "2026-12-12T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -83721,13 +83721,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-12T21:52:04.976045+00:00",
+      "resultUpdatedAt": "2026-12-12T22:54:33.692435+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "558802",
       "utcDate": "2026-12-12T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Eredivisie",
       "competitionCode": "DED",
       "type": "League",
@@ -83813,13 +83813,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-12T20:49:25.835086+00:00",
+      "resultUpdatedAt": "2026-12-12T22:54:33.692435+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "567376",
       "utcDate": "2026-12-12T20:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -83831,7 +83831,7 @@
       "away": "Sporting CP",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 4
       },
       "h2hRecent": [
         {
@@ -83905,7 +83905,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-12T21:52:04.976045+00:00",
+      "resultUpdatedAt": "2026-12-12T22:54:33.692435+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -105775,6 +105775,192 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "567376",
+      "utcDate": "2026-12-12T20:30:00Z",
+      "competition": "Primeira Liga",
+      "home": "Gil Vicente",
+      "away": "Sporting CP",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 36.299,
+          "draw": 26.678,
+          "away": 37.023,
+          "over15": 72.326,
+          "over25": 46.952,
+          "over35": 25.365,
+          "btts": 51.966
+        },
+        "modelExpectedGoals": {
+          "home": 1.268,
+          "away": 1.284
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.08,
+            "homeAgainst": 0.77,
+            "awayFor": 2.08,
+            "awayAgainst": 1.15
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 4
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-12T22:54:33.692435+00:00"
+    },
+    {
+      "matchId": "564785",
+      "utcDate": "2026-12-12T20:00:00Z",
+      "competition": "Primera Division",
+      "home": "Real Betis",
+      "away": "Santander",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 51.912,
+          "draw": 20.898,
+          "away": 27.189,
+          "over15": 87.633,
+          "over25": 70.089,
+          "over35": 48.915,
+          "btts": 68.37
+        },
+        "modelExpectedGoals": {
+          "home": 2.121,
+          "away": 1.5
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.8,
+            "homeAgainst": 1.47,
+            "awayFor": 1.6,
+            "awayAgainst": 2.33
+          },
+          "recentVenueMatchesUsed": {
+            "home": 3,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 1,
+        "away": 1
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-12T22:54:33.692435+00:00"
+    },
+    {
+      "matchId": "558802",
+      "utcDate": "2026-12-12T20:00:00Z",
+      "competition": "Eredivisie",
+      "home": "Zwolle",
+      "away": "Excelsior",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 47.249,
+          "draw": 22.691,
+          "away": 30.059,
+          "over15": 83.665,
+          "over25": 63.277,
+          "over35": 41.112,
+          "btts": 63.857
+        },
+        "modelExpectedGoals": {
+          "home": 1.835,
+          "away": 1.427
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.13,
+            "homeAgainst": 1.73,
+            "awayFor": 1.43,
+            "awayAgainst": 2.21
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "DED",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 2
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-12T22:54:33.692435+00:00"
+    },
+    {
       "matchId": "558490",
       "utcDate": "2026-12-12T19:45:00Z",
       "competition": "Serie A",
@@ -114936,10 +115122,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-12T21:52:04.976045+00:00",
+    "checkedAt": "2026-12-12T22:54:33.692435+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 57,
-    "knownFixturesUpdated": 13,
+    "knownFixturesUpdated": 3,
     "mode": "results_only"
   }
 }

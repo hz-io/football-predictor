@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T22:59:57.379687+00:00",
+  "updatedAt": "2026-12-12T00:02:35.926657+00:00",
   "dateRange": {
     "historyFrom": "2025-12-11",
     "from": "2026-12-08",
@@ -81678,7 +81678,7 @@
     {
       "id": "565888",
       "utcDate": "2026-12-11T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Bundesliga",
       "competitionCode": "BL1",
       "type": "League",
@@ -81742,13 +81742,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
+      "resultUpdatedAt": "2026-12-12T00:02:35.926657+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "558491",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -81812,13 +81812,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
+      "resultUpdatedAt": "2026-12-12T00:02:35.926657+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "559602",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -81895,13 +81895,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
+      "resultUpdatedAt": "2026-12-12T00:02:35.926657+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "564783",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -81977,13 +81977,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
+      "resultUpdatedAt": "2026-12-12T00:02:35.926657+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "562006",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -82047,13 +82047,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
+      "resultUpdatedAt": "2026-12-12T00:02:35.926657+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "567375",
       "utcDate": "2026-12-11T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -82064,7 +82064,7 @@
       "awayId": "712",
       "away": "Arouca",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "h2hRecent": [],
@@ -82117,7 +82117,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-11T22:59:57.379687+00:00",
+      "resultUpdatedAt": "2026-12-12T00:02:35.926657+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -106580,6 +106580,192 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "567375",
+      "utcDate": "2026-12-11T20:15:00Z",
+      "competition": "Primeira Liga",
+      "home": "Acad. Viseu",
+      "away": "Arouca",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 38.734,
+          "draw": 26.736,
+          "away": 34.53,
+          "over15": 72.036,
+          "over25": 46.583,
+          "over35": 25.052,
+          "btts": 51.62
+        },
+        "modelExpectedGoals": {
+          "home": 1.313,
+          "away": 1.224
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.31,
+            "homeAgainst": 1.38,
+            "awayFor": 1.15,
+            "awayAgainst": 0.85
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 1,
+        "away": 1
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-12T00:02:35.926657+00:00"
+    },
+    {
+      "matchId": "564783",
+      "utcDate": "2026-12-11T20:00:00Z",
+      "competition": "Primera Division",
+      "home": "Elche",
+      "away": "Sevilla FC",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 35.736,
+          "draw": 22.992,
+          "away": 41.272,
+          "over15": 84.089,
+          "over25": 63.972,
+          "over35": 41.872,
+          "btts": 65.13
+        },
+        "modelExpectedGoals": {
+          "home": 1.582,
+          "away": 1.714
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.13,
+            "homeAgainst": 1.73,
+            "awayFor": 1.57,
+            "awayAgainst": 1.57
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 0,
+        "away": 0
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-12T00:02:35.926657+00:00"
+    },
+    {
+      "matchId": "562006",
+      "utcDate": "2026-12-11T20:00:00Z",
+      "competition": "Championship",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 37.83,
+          "draw": 24.842,
+          "away": 37.328,
+          "over15": 78.323,
+          "over25": 55.089,
+          "over35": 32.734,
+          "btts": 58.343
+        },
+        "modelExpectedGoals": {
+          "home": 1.449,
+          "away": 1.438
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.53,
+            "homeAgainst": 1.89,
+            "awayFor": 1.16,
+            "awayAgainst": 1.16
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "ELC",
+            "minimumPlayed": 5,
+            "homePlayed": 19,
+            "awayPlayed": 19,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 1,
+        "away": 0
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-12T00:02:35.926657+00:00"
+    },
+    {
       "matchId": "558491",
       "utcDate": "2026-12-11T19:45:00Z",
       "competition": "Serie A",
@@ -113447,9 +113633,9 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-11T22:59:57.379687+00:00",
+    "checkedAt": "2026-12-12T00:02:35.926657+00:00",
     "provider": "football-data.org",
-    "providerFixturesReturned": 37,
+    "providerFixturesReturned": 57,
     "knownFixturesUpdated": 6,
     "mode": "results_only"
   }

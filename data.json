@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-13T12:50:23.675473+00:00",
+  "updatedAt": "2026-12-13T12:58:44.040428+00:00",
   "dateRange": {
     "historyFrom": "2025-12-13",
     "from": "2026-12-10",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -82958,7 +82963,7 @@
     {
       "id": "558498",
       "utcDate": "2026-12-13T11:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -82969,8 +82974,8 @@
       "awayId": "100",
       "away": "Roma",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -83033,7 +83038,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T12:58:44.040428+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564787",
@@ -114419,5 +114426,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-13T12:58:44.040428+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 72,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

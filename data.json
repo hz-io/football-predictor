@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-13T01:04:10.545728+00:00",
+  "updatedAt": "2026-12-13T01:21:33.106715+00:00",
   "dateRange": {
     "historyFrom": "2025-12-13",
     "from": "2026-12-10",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -79278,7 +79283,7 @@
     {
       "id": "559602",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Ligue 1",
       "competitionCode": "FL1",
       "type": "League",
@@ -79289,8 +79294,8 @@
       "awayId": "511",
       "away": "Toulouse",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -79353,12 +79358,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T01:21:33.106715+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564783",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -79369,8 +79376,8 @@
       "awayId": "559",
       "away": "Sevilla FC",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -79433,12 +79440,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T01:21:33.106715+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562006",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79449,8 +79458,8 @@
       "awayId": "404",
       "away": "Wrexham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -79501,12 +79510,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T01:21:33.106715+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567375",
       "utcDate": "2026-12-11T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -79517,8 +79528,8 @@
       "awayId": "712",
       "away": "Arouca",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -79569,7 +79580,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T01:21:33.106715+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562003",
@@ -114387,5 +114400,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-13T01:21:33.106715+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 72,
+    "knownFixturesUpdated": 4,
+    "mode": "results_only"
+  }
 }

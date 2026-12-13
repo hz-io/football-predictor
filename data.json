@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-13T11:54:48.197533+00:00",
+  "updatedAt": "2026-12-13T12:50:23.675473+00:00",
   "dateRange": {
     "historyFrom": "2025-12-13",
     "from": "2026-12-10",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -20129,10 +20124,10 @@
       "leagueCode": "SA",
       "leagueName": "Serie A",
       "leagueRank": 1,
-      "leaguePoints": 36,
-      "played": 14,
-      "gfAvg": 2.29,
-      "gaAvg": 0.86,
+      "leaguePoints": 37,
+      "played": 15,
+      "gfAvg": 2.2,
+      "gaAvg": 0.87,
       "last5": [
         "W",
         "D",
@@ -20155,10 +20150,10 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-13",
-        "opponent": "Roma",
+        "date": "2026-12-18",
+        "opponent": "Frosinone",
         "comp": "Serie A",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": [],
@@ -20177,10 +20172,10 @@
           "competitionCode": "SA",
           "competitionName": "Serie A",
           "rank": 1,
-          "points": 36,
-          "played": 14,
-          "gfAvg": 2.29,
-          "gaAvg": 0.86
+          "points": 37,
+          "played": 15,
+          "gfAvg": 2.2,
+          "gaAvg": 0.87
         }
       },
       "last5Details": [
@@ -20463,10 +20458,10 @@
       "leagueCode": "SA",
       "leagueName": "Serie A",
       "leagueRank": 2,
-      "leaguePoints": 33,
-      "played": 14,
-      "gfAvg": 2.86,
-      "gaAvg": 0.86,
+      "leaguePoints": 34,
+      "played": 15,
+      "gfAvg": 2.73,
+      "gaAvg": 0.87,
       "last5": [
         "W",
         "D",
@@ -20489,10 +20484,10 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-13",
-        "opponent": "Lazio",
+        "date": "2026-12-19",
+        "opponent": "Juventus",
         "comp": "Serie A",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -20511,10 +20506,10 @@
           "competitionCode": "SA",
           "competitionName": "Serie A",
           "rank": 2,
-          "points": 33,
-          "played": 14,
-          "gfAvg": 2.86,
-          "gaAvg": 0.86
+          "points": 34,
+          "played": 15,
+          "gfAvg": 2.73,
+          "gaAvg": 0.87
         },
         "CL": {
           "competitionCode": "CL",
@@ -35807,10 +35802,10 @@
       "leagueCode": "DED",
       "leagueName": "Eredivisie",
       "leagueRank": 1,
-      "leaguePoints": 35,
-      "played": 15,
-      "gfAvg": 3.33,
-      "gaAvg": 1.13,
+      "leaguePoints": 38,
+      "played": 16,
+      "gfAvg": 3.25,
+      "gaAvg": 1.06,
       "last5": [
         "W",
         "L",
@@ -35833,8 +35828,8 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-13",
-        "opponent": "Telstar",
+        "date": "2026-12-20",
+        "opponent": "Zwolle",
         "comp": "Eredivisie",
         "venue": "Home"
       },
@@ -35864,10 +35859,10 @@
           "competitionCode": "DED",
           "competitionName": "Eredivisie",
           "rank": 1,
-          "points": 35,
-          "played": 15,
-          "gfAvg": 3.33,
-          "gaAvg": 1.13
+          "points": 38,
+          "played": 16,
+          "gfAvg": 3.25,
+          "gaAvg": 1.06
         }
       },
       "last5Details": [
@@ -56751,8 +56746,8 @@
       "leagueName": "Eredivisie",
       "leagueRank": 16,
       "leaguePoints": 11,
-      "played": 15,
-      "gfAvg": 1.33,
+      "played": 16,
+      "gfAvg": 1.25,
       "gaAvg": 2.0,
       "last5": [
         "W",
@@ -56776,10 +56771,10 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-13",
-        "opponent": "PSV",
+        "date": "2026-12-18",
+        "opponent": "Willem II",
         "comp": "Eredivisie",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -56799,8 +56794,8 @@
           "competitionName": "Eredivisie",
           "rank": 16,
           "points": 11,
-          "played": 15,
-          "gfAvg": 1.33,
+          "played": 16,
+          "gfAvg": 1.25,
           "gaAvg": 2.0
         }
       },
@@ -82958,14 +82953,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-13T11:54:48.197533+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "558498",
       "utcDate": "2026-12-13T11:30:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -82976,8 +82969,8 @@
       "awayId": "100",
       "away": "Roma",
       "score": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "h2hRecent": [
         {
@@ -83040,9 +83033,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-13T11:54:48.197533+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "564787",
@@ -114428,12 +114419,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-13T11:54:48.197533+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 72,
-    "knownFixturesUpdated": 2,
-    "mode": "results_only"
-  }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-13T07:33:36.189102+00:00",
+  "updatedAt": "2026-12-13T11:54:48.197533+00:00",
   "dateRange": {
     "historyFrom": "2025-12-13",
     "from": "2026-12-10",
@@ -82883,7 +82883,7 @@
     {
       "id": "558805",
       "utcDate": "2026-12-13T11:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Eredivisie",
       "competitionCode": "DED",
       "type": "League",
@@ -82894,8 +82894,8 @@
       "awayId": "1912",
       "away": "Telstar",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -82958,12 +82958,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T11:54:48.197533+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558498",
       "utcDate": "2026-12-13T11:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -82974,8 +82976,8 @@
       "awayId": "100",
       "away": "Roma",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -83038,7 +83040,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-13T11:54:48.197533+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564787",
@@ -114424,5 +114428,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-13T11:54:48.197533+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 72,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

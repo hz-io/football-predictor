@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T19:05:05.544913+00:00",
+  "updatedAt": "2026-12-14T20:02:04.105167+00:00",
   "dateRange": {
     "historyFrom": "2025-12-14",
     "from": "2026-12-11",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -85478,7 +85483,7 @@
     {
       "id": "558497",
       "utcDate": "2026-12-14T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85489,7 +85494,7 @@
       "awayId": "107",
       "away": "Genoa",
       "score": {
-        "home": 2,
+        "home": 3,
         "away": 0
       },
       "h2hRecent": [
@@ -85563,12 +85568,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-14T20:02:04.105167+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558496",
       "utcDate": "2026-12-14T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85579,8 +85586,8 @@
       "awayId": "5911",
       "away": "Monza",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -85631,7 +85638,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-14T20:02:04.105167+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560684",
@@ -105603,6 +105612,68 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "558497",
+      "utcDate": "2026-12-14T17:30:00Z",
+      "competition": "Serie A",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 47.126,
+          "draw": 21.487,
+          "away": 31.386,
+          "over15": 87.599,
+          "over25": 70.028,
+          "over35": 48.842,
+          "btts": 69.279
+        },
+        "modelExpectedGoals": {
+          "home": 2.004,
+          "away": 1.613
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.79,
+            "homeAgainst": 1.93,
+            "awayFor": 1.07,
+            "awayAgainst": 1.57
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "SA",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 3,
+        "away": 0
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-14T20:02:04.105167+00:00"
+    },
+    {
       "matchId": "567382",
       "utcDate": "2026-12-13T20:30:00Z",
       "competition": "Primeira Liga",
@@ -116746,5 +116817,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-14T20:02:04.105167+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 77,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

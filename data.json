@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T13:28:00.048336+00:00",
+  "updatedAt": "2026-12-14T18:47:16.136623+00:00",
   "dateRange": {
     "historyFrom": "2025-12-14",
     "from": "2026-12-11",
@@ -85483,7 +85483,7 @@
     {
       "id": "558497",
       "utcDate": "2026-12-14T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85494,8 +85494,8 @@
       "awayId": "107",
       "away": "Genoa",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -85568,7 +85568,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-14T18:47:16.136623+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558496",
@@ -116759,5 +116761,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-14T18:47:16.136623+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 77,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

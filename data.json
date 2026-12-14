@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T00:55:00.385100+00:00",
+  "updatedAt": "2026-12-14T07:45:05.189266+00:00",
   "dateRange": {
     "historyFrom": "2025-12-14",
     "from": "2026-12-11",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -186,7 +181,7 @@
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
     "matchesWithH2H": 262,
-    "matchesWithH2HChecked": 50,
+    "matchesWithH2HChecked": 44,
     "matchesWithH2HAttempts": 0,
     "matchesWithH2HLocalChecked": 326
   },
@@ -79137,7 +79132,6 @@
         "home": 1,
         "away": 3
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-11T19:30:00Z",
@@ -79388,7 +79382,6 @@
         "home": 0,
         "away": 0
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-11T20:00:00Z",
@@ -79909,7 +79902,6 @@
         "home": 3,
         "away": 3
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T13:00:00Z",
@@ -80080,7 +80072,6 @@
         "home": 1,
         "away": 4
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T14:30:00Z",
@@ -80161,7 +80152,6 @@
         "home": 2,
         "away": 1
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T14:30:00Z",
@@ -80252,7 +80242,6 @@
         "home": 4,
         "away": 2
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T14:30:00Z",
@@ -80343,7 +80332,6 @@
         "home": 4,
         "away": 1
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T14:30:00Z",
@@ -80434,7 +80422,6 @@
         "home": 0,
         "away": 3
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T15:00:00Z",
@@ -80515,7 +80502,6 @@
         "home": 0,
         "away": 0
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T15:00:00Z",
@@ -80606,7 +80592,6 @@
         "home": 0,
         "away": 2
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T15:00:00Z",
@@ -81287,7 +81272,6 @@
         "home": 2,
         "away": 0
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T15:15:00Z",
@@ -81748,7 +81732,6 @@
         "home": 3,
         "away": 3
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T17:30:00Z",
@@ -81849,7 +81832,6 @@
         "home": 0,
         "away": 6
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T17:30:00Z",
@@ -81930,7 +81912,6 @@
         "home": 2,
         "away": 2
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T17:30:00Z",
@@ -82631,7 +82612,6 @@
         "home": 1,
         "away": 1
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-12T20:00:00Z",
@@ -83812,9 +83792,6 @@
         "home": 2,
         "away": 2
       },
-      "resultUpdatedAt": "2026-12-13T21:00:17.664078+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-13T14:00:00Z",
@@ -84065,9 +84042,6 @@
         "home": 0,
         "away": 1
       },
-      "resultUpdatedAt": "2026-12-13T21:00:17.664078+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-13T15:30:00Z",
@@ -84158,9 +84132,6 @@
         "home": 2,
         "away": 2
       },
-      "resultUpdatedAt": "2026-12-13T21:00:17.664078+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-13T15:30:00Z",
@@ -84801,9 +84772,6 @@
         "home": 2,
         "away": 1
       },
-      "resultUpdatedAt": "2026-12-13T21:00:17.664078+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-13T18:00:00Z",
@@ -85424,9 +85392,6 @@
         "home": 3,
         "away": 2
       },
-      "resultUpdatedAt": "2026-12-13T23:19:01.327837+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-13T20:30:00Z",
@@ -85554,7 +85519,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T07:30:05.917987+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -85622,9 +85586,7 @@
       "dataCoverage": {
         "h2h": false
       },
-      "h2hStatus": "checked_no_history",
-      "h2hCheckedAt": "2026-12-07T07:30:05.917987+00:00",
-      "h2hSource": "api-football",
+      "h2hStatus": "team_mapping_unavailable",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -86169,7 +86131,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T07:30:05.917987+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -86330,7 +86291,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T07:30:05.917987+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -87889,7 +87849,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T07:30:05.917987+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -88240,7 +88199,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T07:30:05.917987+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",

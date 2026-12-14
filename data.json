@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T18:47:16.136623+00:00",
+  "updatedAt": "2026-12-14T19:05:05.544913+00:00",
   "dateRange": {
     "historyFrom": "2025-12-14",
     "from": "2026-12-11",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -186,7 +181,7 @@
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
     "matchesWithH2H": 262,
-    "matchesWithH2HChecked": 20,
+    "matchesWithH2HChecked": 12,
     "matchesWithH2HAttempts": 0,
     "matchesWithH2HLocalChecked": 326
   },
@@ -22891,12 +22886,363 @@
         ]
       }
     },
+    "102": {
+      "id": "102",
+      "name": "Atalanta",
+      "leagueCode": "SA",
+      "leagueName": "Serie A",
+      "leagueRank": 9,
+      "leaguePoints": 22,
+      "played": 15,
+      "gfAvg": 1.8,
+      "gaAvg": 1.8,
+      "last5": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ],
+      "homeLast5": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "D"
+      ],
+      "awayLast5": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2026-12-20",
+        "opponent": "Napoli",
+        "comp": "Serie A",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": true,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "SA": {
+          "competitionCode": "SA",
+          "competitionName": "Serie A",
+          "rank": 9,
+          "points": 22,
+          "played": 15,
+          "gfAvg": 1.8,
+          "gaAvg": 1.8
+        }
+      },
+      "last5Details": [
+        {
+          "date": "2026-11-02",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Parma",
+          "opponentId": "112",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "558545"
+        },
+        {
+          "date": "2026-11-08",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Monza",
+          "opponentId": "5911",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "558538"
+        },
+        {
+          "date": "2026-11-22",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Inter",
+          "opponentId": "108",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 4,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "matchId": "558520"
+        },
+        {
+          "date": "2026-11-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Lecce",
+          "opponentId": "5890",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "558516"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Lazio",
+          "opponentId": "110",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "558504"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-09-12",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Cagliari",
+          "opponentId": "104",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "558607"
+        },
+        {
+          "date": "2026-10-12",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Venezia FC",
+          "opponentId": "454",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "matchId": "558579"
+        },
+        {
+          "date": "2026-10-25",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Frosinone",
+          "opponentId": "470",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 4,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "matchId": "558562"
+        },
+        {
+          "date": "2026-11-02",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Parma",
+          "opponentId": "112",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "558545"
+        },
+        {
+          "date": "2026-11-22",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Inter",
+          "opponentId": "108",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 4,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "matchId": "558520"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-10-18",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Milan",
+          "opponentId": "98",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 3,
+          "matchId": "558569"
+        },
+        {
+          "date": "2026-10-29",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Fiorentina",
+          "opponentId": "99",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "558551"
+        },
+        {
+          "date": "2026-11-08",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Monza",
+          "opponentId": "5911",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "558538"
+        },
+        {
+          "date": "2026-11-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Lecce",
+          "opponentId": "5890",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "558516"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Lazio",
+          "opponentId": "110",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "558504"
+        }
+      ],
+      "last5ByCompetition": {
+        "SA": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "CL": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "SA": [
+          "L",
+          "W",
+          "D",
+          "L",
+          "D"
+        ],
+        "CL": [
+          "L",
+          "W",
+          "L"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "SA": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "CL": [
+          "L",
+          "L",
+          "L"
+        ]
+      }
+    },
     "113": {
       "id": "113",
       "name": "Napoli",
       "leagueCode": "SA",
       "leagueName": "Serie A",
-      "leagueRank": 9,
+      "leagueRank": 10,
       "leaguePoints": 20,
       "played": 15,
       "gfAvg": 1.33,
@@ -22944,7 +23290,7 @@
         "SA": {
           "competitionCode": "SA",
           "competitionName": "Serie A",
-          "rank": 9,
+          "rank": 10,
           "points": 20,
           "played": 15,
           "gfAvg": 1.33,
@@ -23253,357 +23599,6 @@
         ]
       }
     },
-    "102": {
-      "id": "102",
-      "name": "Atalanta",
-      "leagueCode": "SA",
-      "leagueName": "Serie A",
-      "leagueRank": 10,
-      "leaguePoints": 19,
-      "played": 14,
-      "gfAvg": 1.79,
-      "gaAvg": 1.93,
-      "last5": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ],
-      "homeLast5": [
-        "L",
-        "W",
-        "D",
-        "L",
-        "D"
-      ],
-      "awayLast5": [
-        "L",
-        "D",
-        "W",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-14",
-        "opponent": "Genoa",
-        "comp": "Serie A",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": true,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "SA": {
-          "competitionCode": "SA",
-          "competitionName": "Serie A",
-          "rank": 10,
-          "points": 19,
-          "played": 14,
-          "gfAvg": 1.79,
-          "gaAvg": 1.93
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-11-02",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Parma",
-          "opponentId": "112",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 3,
-          "matchId": "558545"
-        },
-        {
-          "date": "2026-11-08",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Monza",
-          "opponentId": "5911",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "558538"
-        },
-        {
-          "date": "2026-11-22",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Inter",
-          "opponentId": "108",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 4,
-            "away": 4
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 4,
-          "matchId": "558520"
-        },
-        {
-          "date": "2026-11-30",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Lecce",
-          "opponentId": "5890",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "558516"
-        },
-        {
-          "date": "2026-12-06",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Lazio",
-          "opponentId": "110",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "558504"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-09-12",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Cagliari",
-          "opponentId": "104",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "558607"
-        },
-        {
-          "date": "2026-10-12",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Venezia FC",
-          "opponentId": "454",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "558579"
-        },
-        {
-          "date": "2026-10-25",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Frosinone",
-          "opponentId": "470",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 4,
-            "away": 4
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 4,
-          "matchId": "558562"
-        },
-        {
-          "date": "2026-11-02",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Parma",
-          "opponentId": "112",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 3,
-          "matchId": "558545"
-        },
-        {
-          "date": "2026-11-22",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Inter",
-          "opponentId": "108",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 4,
-            "away": 4
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 4,
-          "matchId": "558520"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-10-18",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Milan",
-          "opponentId": "98",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 3,
-          "matchId": "558569"
-        },
-        {
-          "date": "2026-10-29",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Fiorentina",
-          "opponentId": "99",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "558551"
-        },
-        {
-          "date": "2026-11-08",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Monza",
-          "opponentId": "5911",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "558538"
-        },
-        {
-          "date": "2026-11-30",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Lecce",
-          "opponentId": "5890",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "558516"
-        },
-        {
-          "date": "2026-12-06",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Lazio",
-          "opponentId": "110",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "558504"
-        }
-      ],
-      "last5ByCompetition": {
-        "SA": [
-          "L",
-          "W",
-          "D",
-          "W",
-          "D"
-        ],
-        "CL": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "L"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "SA": [
-          "L",
-          "W",
-          "D",
-          "L",
-          "D"
-        ],
-        "CL": [
-          "L",
-          "W",
-          "L"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "SA": [
-          "L",
-          "D",
-          "W",
-          "W",
-          "D"
-        ],
-        "CL": [
-          "L",
-          "L",
-          "L"
-        ]
-      }
-    },
     "107": {
       "id": "107",
       "name": "Genoa",
@@ -23611,9 +23606,9 @@
       "leagueName": "Serie A",
       "leagueRank": 11,
       "leaguePoints": 17,
-      "played": 14,
-      "gfAvg": 1.07,
-      "gaAvg": 1.57,
+      "played": 15,
+      "gfAvg": 1.0,
+      "gaAvg": 1.6,
       "last5": [
         "W",
         "L",
@@ -23636,10 +23631,10 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-14",
-        "opponent": "Atalanta",
+        "date": "2026-12-20",
+        "opponent": "Udinese",
         "comp": "Serie A",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -23659,9 +23654,9 @@
           "competitionName": "Serie A",
           "rank": 11,
           "points": 17,
-          "played": 14,
-          "gfAvg": 1.07,
-          "gaAvg": 1.57
+          "played": 15,
+          "gfAvg": 1.0,
+          "gaAvg": 1.6
         }
       },
       "last5Details": [
@@ -85494,7 +85489,7 @@
       "awayId": "107",
       "away": "Genoa",
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "h2hRecent": [
@@ -85568,9 +85563,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-14T18:47:16.136623+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "558496",
@@ -98180,7 +98173,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -98271,7 +98263,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -98352,7 +98343,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -98591,7 +98581,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -98820,7 +98809,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -98901,7 +98889,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -98992,7 +98979,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -99219,7 +99205,6 @@
       },
       "h2hSource": "football-data.org-history",
       "h2hStatus": "found_local_history",
-      "h2hCheckedAt": "2026-12-07T18:49:58.207217+00:00",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -116761,12 +116746,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-14T18:47:16.136623+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 77,
-    "knownFixturesUpdated": 1,
-    "mode": "results_only"
-  }
+  ]
 }

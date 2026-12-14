@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T20:02:04.105167+00:00",
+  "updatedAt": "2026-12-14T21:17:45.306462+00:00",
   "dateRange": {
     "historyFrom": "2025-12-14",
     "from": "2026-12-11",
@@ -85483,7 +85483,7 @@
     {
       "id": "558497",
       "utcDate": "2026-12-14T17:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85569,13 +85569,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-14T20:02:04.105167+00:00",
+      "resultUpdatedAt": "2026-12-14T21:17:45.306462+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "558496",
       "utcDate": "2026-12-14T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -85639,7 +85639,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-14T20:02:04.105167+00:00",
+      "resultUpdatedAt": "2026-12-14T21:17:45.306462+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -116819,7 +116819,7 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-14T20:02:04.105167+00:00",
+    "checkedAt": "2026-12-14T21:17:45.306462+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 77,
     "knownFixturesUpdated": 2,

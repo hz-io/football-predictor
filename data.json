@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-15T12:59:55.374848+00:00",
+  "updatedAt": "2026-12-15T13:11:22.482844+00:00",
   "dateRange": {
     "historyFrom": "2025-12-15",
     "from": "2026-12-12",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -85234,9 +85229,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-15T12:59:55.374848+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "564778",
@@ -85326,9 +85319,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-15T12:59:55.374848+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "567381",
@@ -116653,12 +116644,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-15T12:59:55.374848+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 71,
-    "knownFixturesUpdated": 5,
-    "mode": "results_only"
-  }
+  ]
 }

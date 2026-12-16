@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-16T12:31:47.491426+00:00",
+  "updatedAt": "2026-12-16T18:22:55.829758+00:00",
   "dateRange": {
     "historyFrom": "2025-12-16",
     "from": "2026-12-13",
@@ -11,13 +11,8 @@
       "enabled": true,
       "requests": {
         "calls": 25,
-        "success": 22,
-        "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
+        "success": 23,
+        "errors": 2
       }
     },
     "apiFootball": {
@@ -179,27 +174,22 @@
       "CLI"
     ],
     "teams": 251,
-    "matchesInDisplayWindow": 290,
+    "matchesInDisplayWindow": 292,
     "teamsWithStandings": 176,
     "teamsWithRecentResults": 251,
     "teamsWithHomeAwayForm": 251,
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
-    "matchesWithH2H": 227,
+    "matchesWithH2H": 229,
     "matchesWithH2HChecked": 0,
     "matchesWithH2HAttempts": 0,
-    "matchesWithH2HLocalChecked": 290
+    "matchesWithH2HLocalChecked": 292
   },
   "sourceErrors": [
     {
       "source": "footballData",
       "status": 403,
       "url": "https://api.football-data.org/v4/competitions/CDR/standings"
-    },
-    {
-      "source": "footballData",
-      "status": 404,
-      "url": "https://api.football-data.org/v4/competitions/CLI/standings"
     },
     {
       "source": "footballData",
@@ -97741,6 +97731,154 @@
       }
     },
     {
+      "id": "564809",
+      "utcDate": "2027-01-08T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "285",
+      "home": "Elche",
+      "awayId": "82",
+      "away": "Getafe",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-05-17T17:00:00Z",
+          "home": "Elche",
+          "away": "Getafe",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 46.664,
+          "draw": 26.353,
+          "away": 26.983,
+          "over15": 71.083,
+          "over25": 45.385,
+          "over35": 24.048,
+          "btts": 49.475
+        },
+        "modelExpectedGoals": {
+          "home": 1.453,
+          "away": 1.038
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.13,
+            "homeAgainst": 1.73,
+            "awayFor": 0.53,
+            "awayAgainst": 1.6
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "564813",
+      "utcDate": "2027-01-09T13:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "78",
+      "home": "Atleti",
+      "awayId": "5335",
+      "away": "Santander",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 57.4,
+          "draw": 18.787,
+          "away": 23.813,
+          "over15": 91.368,
+          "over25": 77.249,
+          "over35": 58.075,
+          "btts": 72.922
+        },
+        "modelExpectedGoals": {
+          "home": 2.488,
+          "away": 1.586
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.19,
+            "homeAgainst": 1.25,
+            "awayFor": 1.6,
+            "awayAgainst": 2.33
+          },
+          "recentVenueMatchesUsed": {
+            "home": 3,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 16,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558452",
       "utcDate": "2027-01-09T14:00:00Z",
       "status": "TIMED",
@@ -98173,6 +98311,74 @@
       }
     },
     {
+      "id": "564812",
+      "utcDate": "2027-01-09T15:15:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "560",
+      "home": "Deportivo",
+      "awayId": "87",
+      "away": "Rayo Vallecano",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 41.253,
+          "draw": 24.78,
+          "away": 33.968,
+          "over15": 78.229,
+          "over25": 54.953,
+          "over35": 32.603,
+          "btts": 58.082
+        },
+        "modelExpectedGoals": {
+          "home": 1.522,
+          "away": 1.359
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.27,
+            "homeAgainst": 1.53,
+            "awayFor": 1.2,
+            "awayAgainst": 1.87
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558787",
       "utcDate": "2027-01-09T15:30:00Z",
       "status": "TIMED",
@@ -98335,6 +98541,74 @@
             "minimumPlayed": 5,
             "homePlayed": 14,
             "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "564817",
+      "utcDate": "2027-01-09T17:30:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "95",
+      "home": "Valencia",
+      "awayId": "84",
+      "away": "Málaga",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 52.615,
+          "draw": 23.492,
+          "away": 23.893,
+          "over15": 78.019,
+          "over25": 54.65,
+          "over35": 32.313,
+          "btts": 55.456
+        },
+        "modelExpectedGoals": {
+          "home": 1.759,
+          "away": 1.108
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.87,
+            "homeAgainst": 1.4,
+            "awayFor": 0.87,
+            "awayAgainst": 2.27
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },
@@ -98673,6 +98947,86 @@
       }
     },
     {
+      "id": "564810",
+      "utcDate": "2027-01-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "86",
+      "home": "Real Madrid",
+      "awayId": "88",
+      "away": "Levante",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-01-17T13:00:00Z",
+          "home": "Real Madrid",
+          "away": "Levante",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 63.759,
+          "draw": 19.698,
+          "away": 16.543,
+          "over15": 82.538,
+          "over25": 61.463,
+          "over35": 39.166,
+          "btts": 56.233
+        },
+        "modelExpectedGoals": {
+          "home": 2.166,
+          "away": 1.008
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.44,
+            "homeAgainst": 0.88,
+            "awayFor": 1.27,
+            "awayAgainst": 1.8
+          },
+          "recentVenueMatchesUsed": {
+            "home": 3,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 16,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558788",
       "utcDate": "2027-01-09T20:00:00Z",
       "status": "TIMED",
@@ -98752,780 +99106,6 @@
           "dataQuality": {
             "status": "verified",
             "competitionCode": "DED",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564808",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "77",
-      "home": "Athletic",
-      "awayId": "94",
-      "away": "Villarreal",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-04-12T19:00:00Z",
-          "home": "Athletic",
-          "away": "Villarreal",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 44.626,
-          "draw": 24.617,
-          "away": 30.757,
-          "over15": 77.97,
-          "over25": 54.581,
-          "over35": 32.247,
-          "btts": 57.375
-        },
-        "modelExpectedGoals": {
-          "home": 1.587,
-          "away": 1.277
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.67,
-            "homeAgainst": 1.07,
-            "awayFor": 1.6,
-            "awayAgainst": 1.33
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 3
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564809",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "285",
-      "home": "Elche",
-      "awayId": "82",
-      "away": "Getafe",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-05-17T17:00:00Z",
-          "home": "Elche",
-          "away": "Getafe",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 46.664,
-          "draw": 26.353,
-          "away": 26.983,
-          "over15": 71.083,
-          "over25": 45.385,
-          "over35": 24.048,
-          "btts": 49.475
-        },
-        "modelExpectedGoals": {
-          "home": 1.453,
-          "away": 1.038
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.13,
-            "homeAgainst": 1.73,
-            "awayFor": 0.53,
-            "awayAgainst": 1.6
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564810",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "86",
-      "home": "Real Madrid",
-      "awayId": "88",
-      "away": "Levante",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-01-17T13:00:00Z",
-          "home": "Real Madrid",
-          "away": "Levante",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 63.759,
-          "draw": 19.698,
-          "away": 16.543,
-          "over15": 82.538,
-          "over25": 61.463,
-          "over35": 39.166,
-          "btts": 56.233
-        },
-        "modelExpectedGoals": {
-          "home": 2.166,
-          "away": 1.008
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.44,
-            "homeAgainst": 0.88,
-            "awayFor": 1.27,
-            "awayAgainst": 1.8
-          },
-          "recentVenueMatchesUsed": {
-            "home": 3,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 16,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564811",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "79",
-      "home": "Osasuna",
-      "awayId": "81",
-      "away": "Barça",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-05-02T19:00:00Z",
-          "home": "Osasuna",
-          "away": "Barça",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 18.06,
-          "draw": 18.259,
-          "away": 63.681,
-          "over15": 88.379,
-          "over25": 71.453,
-          "over35": 50.576,
-          "btts": 65.22
-        },
-        "modelExpectedGoals": {
-          "home": 1.251,
-          "away": 2.449
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.07,
-            "homeAgainst": 1.6,
-            "awayFor": 3.88,
-            "awayAgainst": 1.12
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 3
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 16,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564812",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "560",
-      "home": "Deportivo",
-      "awayId": "87",
-      "away": "Rayo Vallecano",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [],
-      "dataCoverage": {
-        "h2h": false
-      },
-      "h2hStatus": "team_mapping_unavailable",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 41.253,
-          "draw": 24.78,
-          "away": 33.968,
-          "over15": 78.229,
-          "over25": 54.953,
-          "over35": 32.603,
-          "btts": 58.082
-        },
-        "modelExpectedGoals": {
-          "home": 1.522,
-          "away": 1.359
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.27,
-            "homeAgainst": 1.53,
-            "awayFor": 1.2,
-            "awayAgainst": 1.87
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564813",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "78",
-      "home": "Atleti",
-      "awayId": "5335",
-      "away": "Santander",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [],
-      "dataCoverage": {
-        "h2h": false
-      },
-      "h2hStatus": "team_mapping_unavailable",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 57.4,
-          "draw": 18.787,
-          "away": 23.813,
-          "over15": 91.368,
-          "over25": 77.249,
-          "over35": 58.075,
-          "btts": 72.922
-        },
-        "modelExpectedGoals": {
-          "home": 2.488,
-          "away": 1.586
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.19,
-            "homeAgainst": 1.25,
-            "awayFor": 1.6,
-            "awayAgainst": 2.33
-          },
-          "recentVenueMatchesUsed": {
-            "home": 3,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 16,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564814",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "263",
-      "home": "Alavés",
-      "awayId": "92",
-      "away": "Real Sociedad",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-04-11T12:00:00Z",
-          "home": "Real Sociedad",
-          "away": "Alavés",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 50.758,
-          "draw": 21.203,
-          "away": 28.039,
-          "over15": 87.173,
-          "over25": 69.263,
-          "over35": 47.924,
-          "btts": 67.966
-        },
-        "modelExpectedGoals": {
-          "home": 2.07,
-          "away": 1.504
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.47,
-            "homeAgainst": 1.4,
-            "awayFor": 1.62,
-            "awayAgainst": 2.12
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 16,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564815",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "559",
-      "home": "Sevilla FC",
-      "awayId": "558",
-      "away": "Celta",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-05-23T19:00:00Z",
-          "home": "Celta",
-          "away": "Sevilla FC",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2026-01-12T20:00:00Z",
-          "home": "Sevilla FC",
-          "away": "Celta",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 59.981,
-          "draw": 21.291,
-          "away": 18.729,
-          "over15": 80.228,
-          "over25": 57.895,
-          "over35": 35.49,
-          "btts": 55.143
-        },
-        "modelExpectedGoals": {
-          "home": 1.992,
-          "away": 1.018
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.87,
-            "homeAgainst": 1.53,
-            "awayFor": 0.87,
-            "awayAgainst": 1.2
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564816",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "80",
-      "home": "Espanyol",
-      "awayId": "90",
-      "away": "Real Betis",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-04-04T16:30:00Z",
-          "home": "Real Betis",
-          "away": "Espanyol",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 34.849,
-          "draw": 25.006,
-          "away": 40.144,
-          "over15": 77.63,
-          "over25": 54.096,
-          "over35": 31.786,
-          "btts": 57.489
-        },
-        "modelExpectedGoals": {
-          "home": 1.363,
-          "away": 1.481
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.07,
-            "homeAgainst": 1.07,
-            "awayFor": 1.8,
-            "awayAgainst": 1.47
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 3
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564817",
-      "utcDate": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "95",
-      "home": "Valencia",
-      "awayId": "84",
-      "away": "Málaga",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [],
-      "dataCoverage": {
-        "h2h": false
-      },
-      "h2hStatus": "team_mapping_unavailable",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 52.615,
-          "draw": 23.492,
-          "away": 23.893,
-          "over15": 78.019,
-          "over25": 54.65,
-          "over35": 32.313,
-          "btts": 55.456
-        },
-        "modelExpectedGoals": {
-          "home": 1.759,
-          "away": 1.108
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 0.87,
-            "homeAgainst": 1.4,
-            "awayFor": 0.87,
-            "awayAgainst": 2.27
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
             "minimumPlayed": 5,
             "homePlayed": 15,
             "awayPlayed": 15,
@@ -100005,6 +99585,86 @@
       }
     },
     {
+      "id": "564814",
+      "utcDate": "2027-01-10T13:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "263",
+      "home": "Alavés",
+      "awayId": "92",
+      "away": "Real Sociedad",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-04-11T12:00:00Z",
+          "home": "Real Sociedad",
+          "away": "Alavés",
+          "score": {
+            "home": 3,
+            "away": 3
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 50.758,
+          "draw": 21.203,
+          "away": 28.039,
+          "over15": 87.173,
+          "over25": 69.263,
+          "over35": 47.924,
+          "btts": 67.966
+        },
+        "modelExpectedGoals": {
+          "home": 2.07,
+          "away": 1.504
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.47,
+            "homeAgainst": 1.4,
+            "awayFor": 1.62,
+            "awayAgainst": 2.12
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 16,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558783",
       "utcDate": "2027-01-10T13:30:00Z",
       "status": "TIMED",
@@ -100395,6 +100055,86 @@
             "minimumPlayed": 5,
             "homePlayed": 12,
             "awayPlayed": 12,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "564816",
+      "utcDate": "2027-01-10T15:15:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "80",
+      "home": "Espanyol",
+      "awayId": "90",
+      "away": "Real Betis",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-04-04T16:30:00Z",
+          "home": "Real Betis",
+          "away": "Espanyol",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 34.849,
+          "draw": 25.006,
+          "away": 40.144,
+          "over15": 77.63,
+          "over25": 54.096,
+          "over35": 31.786,
+          "btts": 57.489
+        },
+        "modelExpectedGoals": {
+          "home": 1.363,
+          "away": 1.481
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.07,
+            "homeAgainst": 1.07,
+            "awayFor": 1.8,
+            "awayAgainst": 1.47
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },
@@ -100821,6 +100561,86 @@
       }
     },
     {
+      "id": "564808",
+      "utcDate": "2027-01-10T17:30:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "77",
+      "home": "Athletic",
+      "awayId": "94",
+      "away": "Villarreal",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-04-12T19:00:00Z",
+          "home": "Athletic",
+          "away": "Villarreal",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 44.626,
+          "draw": 24.617,
+          "away": 30.757,
+          "over15": 77.97,
+          "over25": 54.581,
+          "over35": 32.247,
+          "btts": 57.375
+        },
+        "modelExpectedGoals": {
+          "home": 1.587,
+          "away": 1.277
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.67,
+            "homeAgainst": 1.07,
+            "awayFor": 1.6,
+            "awayAgainst": 1.33
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558453",
       "utcDate": "2027-01-10T19:45:00Z",
       "status": "TIMED",
@@ -100893,6 +100713,86 @@
             "minimumPlayed": 5,
             "homePlayed": 14,
             "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "564811",
+      "utcDate": "2027-01-10T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "79",
+      "home": "Osasuna",
+      "awayId": "81",
+      "away": "Barça",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-05-02T19:00:00Z",
+          "home": "Osasuna",
+          "away": "Barça",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 18.06,
+          "draw": 18.259,
+          "away": 63.681,
+          "over15": 88.379,
+          "over25": 71.453,
+          "over35": 50.576,
+          "btts": 65.22
+        },
+        "modelExpectedGoals": {
+          "home": 1.251,
+          "away": 2.449
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.07,
+            "homeAgainst": 1.6,
+            "awayFor": 3.88,
+            "awayAgainst": 1.12
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 16,
             "missingFields": [],
             "reason": null
           },
@@ -101213,6 +101113,96 @@
             "minimumPlayed": 5,
             "homePlayed": 15,
             "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "564815",
+      "utcDate": "2027-01-11T20:00:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "559",
+      "home": "Sevilla FC",
+      "awayId": "558",
+      "away": "Celta",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-05-23T19:00:00Z",
+          "home": "Celta",
+          "away": "Sevilla FC",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Primera Division"
+        },
+        {
+          "date": "2026-01-12T20:00:00Z",
+          "home": "Sevilla FC",
+          "away": "Celta",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "competition": "Primera Division"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 59.981,
+          "draw": 21.291,
+          "away": 18.729,
+          "over15": 80.228,
+          "over25": 57.895,
+          "over35": 35.49,
+          "btts": 55.143
+        },
+        "modelExpectedGoals": {
+          "home": 1.992,
+          "away": 1.018
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.87,
+            "homeAgainst": 1.53,
+            "awayFor": 0.87,
+            "awayAgainst": 1.2
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },
@@ -102005,6 +101995,106 @@
       }
     },
     {
+      "id": "558440",
+      "utcDate": "2027-01-15T17:30:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 20,
+      "homeId": "112",
+      "home": "Parma",
+      "awayId": "108",
+      "away": "Inter",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-10-10T16:00:00Z",
+          "home": "Inter",
+          "away": "Parma",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "competition": "Serie A"
+        },
+        {
+          "date": "2026-05-03T18:45:00Z",
+          "home": "Inter",
+          "away": "Parma",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "competition": "Serie A"
+        },
+        {
+          "date": "2026-01-07T19:45:00Z",
+          "home": "Parma",
+          "away": "Inter",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "competition": "Serie A"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-16T18:22:55.829758+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 24.483,
+          "draw": 19.837,
+          "away": 55.68,
+          "over15": 89.075,
+          "over25": 72.755,
+          "over35": 52.2,
+          "btts": 69.562
+        },
+        "modelExpectedGoals": {
+          "home": 1.487,
+          "away": 2.292
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.73,
+            "homeAgainst": 1.73,
+            "awayFor": 2.87,
+            "awayAgainst": 1.6
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "SA",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558778",
       "utcDate": "2027-01-15T19:00:00Z",
       "status": "TIMED",
@@ -102167,6 +102257,106 @@
             "minimumPlayed": 5,
             "homePlayed": 13,
             "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "558448",
+      "utcDate": "2027-01-15T19:45:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 20,
+      "homeId": "102",
+      "home": "Atalanta",
+      "awayId": "100",
+      "away": "Roma",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-09-05T18:45:00Z",
+          "home": "Roma",
+          "away": "Atalanta",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "competition": "Serie A"
+        },
+        {
+          "date": "2026-04-18T18:45:00Z",
+          "home": "Roma",
+          "away": "Atalanta",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "competition": "Serie A"
+        },
+        {
+          "date": "2026-01-03T19:45:00Z",
+          "home": "Atalanta",
+          "away": "Roma",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Serie A"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-16T18:22:55.829758+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 31.729,
+          "draw": 20.792,
+          "away": 47.479,
+          "over15": 89.588,
+          "over25": 73.732,
+          "over35": 53.442,
+          "btts": 72.217
+        },
+        "modelExpectedGoals": {
+          "home": 1.718,
+          "away": 2.121
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.87,
+            "homeAgainst": 1.8,
+            "awayFor": 2.73,
+            "awayAgainst": 0.93
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "SA",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },

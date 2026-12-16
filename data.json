@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-16T00:47:01.519885+00:00",
+  "updatedAt": "2026-12-16T06:29:45.907168+00:00",
   "dateRange": {
     "historyFrom": "2025-12-16",
     "from": "2026-12-13",
@@ -11,13 +11,8 @@
       "enabled": true,
       "requests": {
         "calls": 25,
-        "success": 22,
-        "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
+        "success": 23,
+        "errors": 2
       }
     },
     "apiFootball": {
@@ -195,11 +190,6 @@
       "source": "footballData",
       "status": 403,
       "url": "https://api.football-data.org/v4/competitions/CDR/standings"
-    },
-    {
-      "source": "footballData",
-      "status": 404,
-      "url": "https://api.football-data.org/v4/competitions/CLI/standings"
     },
     {
       "source": "footballData",
@@ -81907,9 +81897,6 @@
         "home": 2,
         "away": 0
       },
-      "resultUpdatedAt": "2026-12-16T00:04:39.403606+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-14T20:00:00Z",
@@ -81990,9 +81977,6 @@
         "home": 1,
         "away": 1
       },
-      "resultUpdatedAt": "2026-12-16T00:04:39.403606+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-14T20:00:00Z",

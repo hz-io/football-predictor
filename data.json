@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-18T02:50:09.300966+00:00",
+  "updatedAt": "2026-12-18T11:40:01.557470+00:00",
   "dateRange": {
     "historyFrom": "2025-12-18",
     "from": "2026-12-15",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-18T16:57:50.887268+00:00",
+  "updatedAt": "2026-12-18T19:10:18.643766+00:00",
   "dateRange": {
     "historyFrom": "2025-12-18",
     "from": "2026-12-15",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -69864,7 +69869,7 @@
     {
       "id": "558482",
       "utcDate": "2026-12-18T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Serie A",
       "competitionCode": "SA",
       "type": "League",
@@ -69875,8 +69880,8 @@
       "awayId": "110",
       "away": "Lazio",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 6
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -69927,12 +69932,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-18T19:10:18.643766+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558794",
       "utcDate": "2026-12-18T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Eredivisie",
       "competitionCode": "DED",
       "type": "League",
@@ -69943,8 +69950,8 @@
       "awayId": "672",
       "away": "Willem II",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -69995,7 +70002,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-18T19:10:18.643766+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "565894",
@@ -107461,5 +107470,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-18T19:10:18.643766+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 5,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

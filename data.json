@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-19T02:47:06.415346+00:00",
+  "updatedAt": "2026-12-19T11:05:47.964787+00:00",
   "dateRange": {
     "historyFrom": "2025-12-19",
     "from": "2026-12-16",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -79217,6 +79212,7 @@
         "home": 2,
         "away": 0
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-18T19:00:00Z",
@@ -99039,6 +99035,96 @@
       }
     },
     {
+      "id": "558778",
+      "utcDate": "2027-01-15T19:00:00Z",
+      "status": "TIMED",
+      "competition": "Eredivisie",
+      "competitionCode": "DED",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "673",
+      "home": "Heerenveen",
+      "awayId": "6806",
+      "away": "Sparta",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-09-19T16:45:00Z",
+          "home": "Sparta",
+          "away": "Heerenveen",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "competition": "Eredivisie"
+        },
+        {
+          "date": "2026-02-28T15:30:00Z",
+          "home": "Heerenveen",
+          "away": "Sparta",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "competition": "Eredivisie"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-16T00:47:01.519885+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 65.497,
+          "draw": 17.054,
+          "away": 17.449,
+          "over15": 90.983,
+          "over25": 76.47,
+          "over35": 57.023,
+          "btts": 68.948
+        },
+        "modelExpectedGoals": {
+          "home": 2.67,
+          "away": 1.35
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.12,
+            "homeAgainst": 1.19,
+            "awayFor": 1.6,
+            "awayAgainst": 2.6
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "DED",
+            "minimumPlayed": 5,
+            "homePlayed": 16,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "565925",
       "utcDate": "2027-01-15T19:30:00Z",
       "status": "TIMED",
@@ -102069,96 +102155,6 @@
             "minimumPlayed": 5,
             "homePlayed": 15,
             "awayPlayed": 16,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558778",
-      "utcDate": "2027-01-16T19:00:00Z",
-      "status": "TIMED",
-      "competition": "Eredivisie",
-      "competitionCode": "DED",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "673",
-      "home": "Heerenveen",
-      "awayId": "6806",
-      "away": "Sparta",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-09-19T16:45:00Z",
-          "home": "Sparta",
-          "away": "Heerenveen",
-          "score": {
-            "home": 0,
-            "away": 4
-          },
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2026-02-28T15:30:00Z",
-          "home": "Heerenveen",
-          "away": "Sparta",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Eredivisie"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-16T00:47:01.519885+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 65.497,
-          "draw": 17.054,
-          "away": 17.449,
-          "over15": 90.983,
-          "over25": 76.47,
-          "over35": 57.023,
-          "btts": 68.948
-        },
-        "modelExpectedGoals": {
-          "home": 2.67,
-          "away": 1.35
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.12,
-            "homeAgainst": 1.19,
-            "awayFor": 1.6,
-            "awayAgainst": 2.6
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "DED",
-            "minimumPlayed": 5,
-            "homePlayed": 16,
-            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },

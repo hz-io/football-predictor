@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-19T11:05:47.964787+00:00",
+  "updatedAt": "2026-12-19T13:28:20.571319+00:00",
   "dateRange": {
     "historyFrom": "2025-12-19",
     "from": "2026-12-16",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -79559,7 +79564,7 @@
     {
       "id": "560695",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -79570,8 +79575,8 @@
       "awayId": "67",
       "away": "Newcastle",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -79634,12 +79639,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562014",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79650,8 +79657,8 @@
       "awayId": "715",
       "away": "Cardiff",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -79702,12 +79709,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562016",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79718,8 +79727,8 @@
       "awayId": "348",
       "away": "Charlton",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -79782,12 +79791,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562022",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79798,8 +79809,8 @@
       "awayId": "563",
       "away": "West Ham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -79850,12 +79861,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562023",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79866,8 +79879,8 @@
       "awayId": "1081",
       "away": "Preston NE",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -79930,12 +79943,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562024",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79946,8 +79961,8 @@
       "awayId": "60",
       "away": "Bolton",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -79998,12 +80013,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564797",
       "utcDate": "2026-12-19T13:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -80014,8 +80031,8 @@
       "awayId": "5335",
       "away": "Santander",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80066,7 +80083,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-19T13:28:20.571319+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "558480",
@@ -117430,5 +117449,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-19T13:28:20.571319+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 38,
+    "knownFixturesUpdated": 7,
+    "mode": "results_only"
+  }
 }

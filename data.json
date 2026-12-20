@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-20T02:28:39.189591+00:00",
+  "updatedAt": "2026-12-20T11:15:26.668380+00:00",
   "dateRange": {
     "historyFrom": "2025-12-20",
     "from": "2026-12-17",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -54473,8 +54468,8 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-20",
-        "opponent": "Den Haag",
+        "date": "2027-01-10",
+        "opponent": "Cambuur",
         "comp": "Eredivisie",
         "venue": "Home"
       },
@@ -57145,10 +57140,10 @@
         "D"
       ],
       "nextMatch": {
-        "date": "2026-12-20",
-        "opponent": "NEC",
+        "date": "2027-01-10",
+        "opponent": "Telstar",
         "comp": "Eredivisie",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -79612,6 +79607,7 @@
         "home": 1,
         "away": 4
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T12:30:00Z",
@@ -80122,7 +80118,6 @@
         "home": 4,
         "away": 0
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T13:00:00Z",
@@ -80203,6 +80198,7 @@
         "home": 4,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T14:00:00Z",
@@ -80643,6 +80639,7 @@
         "home": 3,
         "away": 0
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T15:00:00Z",
@@ -80733,6 +80730,7 @@
         "home": 2,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T15:00:00Z",
@@ -80813,6 +80811,7 @@
         "home": 1,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T15:00:00Z",
@@ -81403,9 +81402,6 @@
         "home": 0,
         "away": 2
       },
-      "resultUpdatedAt": "2026-12-19T17:48:02.893539+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T15:15:00Z",
@@ -81596,6 +81592,7 @@
         "home": 1,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T17:00:00Z",
@@ -81696,6 +81693,7 @@
         "home": 2,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T17:30:00Z",
@@ -81796,9 +81794,6 @@
         "home": 1,
         "away": 3
       },
-      "resultUpdatedAt": "2026-12-19T20:36:12.453514+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T17:30:00Z",
@@ -82069,6 +82064,7 @@
         "home": 0,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T18:00:00Z",
@@ -82159,6 +82155,7 @@
         "home": 0,
         "away": 3
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T19:45:00Z",
@@ -82259,9 +82256,6 @@
         "home": 3,
         "away": 0
       },
-      "resultUpdatedAt": "2026-12-19T23:29:07.954234+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T20:00:00Z",
@@ -82442,6 +82436,7 @@
         "home": 1,
         "away": 1
       },
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T20:30:00Z",

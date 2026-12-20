@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-19T23:29:07.954234+00:00",
+  "updatedAt": "2026-12-20T02:28:39.189591+00:00",
   "dateRange": {
-    "historyFrom": "2025-12-19",
-    "from": "2026-12-16",
-    "to": "2027-01-18"
+    "historyFrom": "2025-12-20",
+    "from": "2026-12-17",
+    "to": "2027-01-19"
   },
   "sources": {
     "footballData": {
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -179,16 +174,16 @@
       "CLI"
     ],
     "teams": 251,
-    "matchesInDisplayWindow": 328,
+    "matchesInDisplayWindow": 337,
     "teamsWithStandings": 176,
     "teamsWithRecentResults": 251,
     "teamsWithHomeAwayForm": 251,
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
-    "matchesWithH2H": 273,
+    "matchesWithH2H": 274,
     "matchesWithH2HChecked": 0,
     "matchesWithH2HAttempts": 0,
-    "matchesWithH2HLocalChecked": 328
+    "matchesWithH2HLocalChecked": 337
   },
   "sourceErrors": [
     {
@@ -204,7 +199,7 @@
     {
       "source": "footballData",
       "status": 403,
-      "url": "https://api.football-data.org/v4/competitions/CDR/matches?dateFrom=2025-12-19&dateTo=2027-01-18"
+      "url": "https://api.football-data.org/v4/competitions/CDR/matches?dateFrom=2025-12-20&dateTo=2027-01-19"
     }
   ],
   "teams": {
@@ -7146,7 +7141,7 @@
       "leagueRank": 1,
       "leaguePoints": 51,
       "played": 18,
-      "gfAvg": 3.89,
+      "gfAvg": 3.94,
       "gaAvg": 1.0,
       "last5": [
         "W",
@@ -7194,7 +7189,7 @@
           "rank": 1,
           "points": 51,
           "played": 18,
-          "gfAvg": 3.89,
+          "gfAvg": 3.94,
           "gaAvg": 1.0
         },
         "CL": {
@@ -7208,22 +7203,6 @@
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-29",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Deportivo",
-          "opponentId": "560",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 5
-          },
-          "goalsFor": 5,
-          "goalsAgainst": 1,
-          "matchId": "564766"
-        },
         {
           "date": "2026-12-02",
           "result": "W",
@@ -7287,25 +7266,25 @@
           "goalsFor": 6,
           "goalsAgainst": 0,
           "matchId": "564779"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-11-03",
+          "date": "2026-12-19",
           "result": "W",
           "venue": "Home",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
+          "opponent": "Real Sociedad",
+          "opponentId": "92",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 3,
             "away": 0
           },
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "matchId": "575380"
-        },
+          "matchId": "564793"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-11-22",
           "result": "W",
@@ -7369,6 +7348,22 @@
           "goalsFor": 2,
           "goalsAgainst": 1,
           "matchId": "575415"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Real Sociedad",
+          "opponentId": "92",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "564793"
         }
       ],
       "awayLast5Details": [
@@ -7471,7 +7466,7 @@
       },
       "homeLast5ByCompetition": {
         "PD": [
-          "L",
+          "W",
           "W",
           "W",
           "W",
@@ -9295,13 +9290,13 @@
       "leaguePoints": 25,
       "played": 18,
       "gfAvg": 1.56,
-      "gaAvg": 2.0,
+      "gaAvg": 2.06,
       "last5": [
         "L",
         "L",
         "L",
-        "L",
-        "W"
+        "W",
+        "L"
       ],
       "homeLast5": [
         "W",
@@ -9312,7 +9307,7 @@
       ],
       "awayLast5": [
         "W",
-        "W",
+        "L",
         "L",
         "L",
         "L"
@@ -9343,26 +9338,10 @@
           "points": 25,
           "played": 18,
           "gfAvg": 1.56,
-          "gaAvg": 2.0
+          "gaAvg": 2.06
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-22",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Santander",
-          "opponentId": "5335",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 3,
-          "matchId": "564750"
-        },
         {
           "date": "2026-11-29",
           "result": "L",
@@ -9426,6 +9405,22 @@
           "goalsFor": 2,
           "goalsAgainst": 0,
           "matchId": "564786"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Barça",
+          "opponentId": "81",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "564793"
         }
       ],
       "homeLast5Details": [
@@ -9512,22 +9507,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-09-20",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Valencia",
-          "opponentId": "95",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 2,
-          "matchId": "564689"
-        },
-        {
           "date": "2026-10-18",
           "result": "W",
           "venue": "Away",
@@ -9590,6 +9569,22 @@
           "goalsFor": 1,
           "goalsAgainst": 3,
           "matchId": "564776"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Barça",
+          "opponentId": "81",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "564793"
         }
       ],
       "last5ByCompetition": {
@@ -9597,8 +9592,8 @@
           "L",
           "L",
           "L",
-          "L",
-          "W"
+          "W",
+          "L"
         ]
       },
       "homeLast5ByCompetition": {
@@ -9613,7 +9608,7 @@
       "awayLast5ByCompetition": {
         "PD": [
           "W",
-          "W",
+          "L",
           "L",
           "L",
           "L"
@@ -21164,20 +21159,20 @@
       "leaguePoints": 33,
       "played": 16,
       "gfAvg": 2.56,
-      "gaAvg": 1.0,
+      "gaAvg": 1.06,
       "last5": [
-        "D",
         "W",
         "L",
         "D",
+        "L",
         "L"
       ],
       "homeLast5": [
         "W",
         "W",
         "W",
-        "W",
-        "D"
+        "D",
+        "L"
       ],
       "awayLast5": [
         "L",
@@ -21212,7 +21207,7 @@
           "points": 33,
           "played": 16,
           "gfAvg": 2.56,
-          "gaAvg": 1.0
+          "gaAvg": 1.06
         },
         "CL": {
           "competitionCode": "CL",
@@ -21225,22 +21220,6 @@
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-25",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "PSG",
-          "opponentId": "524",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "575408"
-        },
         {
           "date": "2026-11-29",
           "result": "W",
@@ -21304,25 +21283,25 @@
           "goalsFor": 1,
           "goalsAgainst": 2,
           "matchId": "558498"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Juventus",
+          "opponentId": "109",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "558481"
         }
       ],
       "homeLast5Details": [
-        {
-          "date": "2026-10-20",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Sl. Bratislava",
-          "opponentId": "7509",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 0,
-          "matchId": "575364"
-        },
         {
           "date": "2026-10-27",
           "result": "W",
@@ -21386,6 +21365,22 @@
           "goalsFor": 0,
           "goalsAgainst": 0,
           "matchId": "575419"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Juventus",
+          "opponentId": "109",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "558481"
         }
       ],
       "awayLast5Details": [
@@ -21474,7 +21469,7 @@
         "SA": [
           "W",
           "W",
-          "W",
+          "L",
           "L",
           "L"
         ],
@@ -21488,11 +21483,11 @@
       },
       "homeLast5ByCompetition": {
         "SA": [
-          "D",
           "W",
           "W",
           "W",
-          "W"
+          "W",
+          "L"
         ],
         "CL": [
           "L",
@@ -21883,14 +21878,14 @@
       "leagueRank": 6,
       "leaguePoints": 27,
       "played": 16,
-      "gfAvg": 1.62,
+      "gfAvg": 1.69,
       "gaAvg": 1.06,
       "last5": [
-        "D",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "homeLast5": [
         "L",
@@ -21900,11 +21895,11 @@
         "L"
       ],
       "awayLast5": [
-        "D",
         "W",
         "L",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "nextMatch": {
         "date": "2027-01-03",
@@ -21931,27 +21926,11 @@
           "rank": 6,
           "points": 27,
           "played": 16,
-          "gfAvg": 1.62,
+          "gfAvg": 1.69,
           "gaAvg": 1.06
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-08",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Fiorentina",
-          "opponentId": "99",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "558529"
-        },
         {
           "date": "2026-11-22",
           "result": "W",
@@ -22015,6 +21994,22 @@
           "goalsFor": 1,
           "goalsAgainst": 2,
           "matchId": "558496"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Roma",
+          "opponentId": "100",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "558481"
         }
       ],
       "homeLast5Details": [
@@ -22101,22 +22096,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-10-11",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Cagliari",
-          "opponentId": "104",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "558584"
-        },
-        {
           "date": "2026-10-25",
           "result": "W",
           "venue": "Away",
@@ -22179,15 +22158,31 @@
           "goalsFor": 0,
           "goalsAgainst": 3,
           "matchId": "558511"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Roma",
+          "opponentId": "100",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "558481"
         }
       ],
       "last5ByCompetition": {
         "SA": [
-          "D",
           "W",
           "L",
           "W",
-          "L"
+          "L",
+          "W"
         ],
         "CL": [
           "W",
@@ -22211,11 +22206,11 @@
       },
       "awayLast5ByCompetition": {
         "SA": [
-          "D",
           "W",
           "L",
           "D",
-          "L"
+          "L",
+          "W"
         ],
         "CL": [
           "D",
@@ -33457,7 +33452,12 @@
         "W",
         "D"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Feyenoord",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -34146,7 +34146,12 @@
         "W",
         "L"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Stuttgart",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -34985,7 +34990,12 @@
         "W",
         "L"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Real Madrid",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -35503,7 +35513,12 @@
         "L",
         "L"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Atleti",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -36192,7 +36207,12 @@
         "D",
         "W"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Porto",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -36483,7 +36503,12 @@
         "L",
         "L"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Roma",
+        "comp": "UEFA Champions League",
+        "venue": "Home"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -37357,7 +37382,12 @@
         "L",
         "L"
       ],
-      "nextMatch": null,
+      "nextMatch": {
+        "date": "2027-01-19",
+        "opponent": "Lille",
+        "comp": "UEFA Champions League",
+        "venue": "Away"
+      },
       "injuries": [],
       "suspensions": [],
       "injuryLookup": "not_checked",
@@ -52751,7 +52781,7 @@
         "W",
         "W",
         "W",
-        "W"
+        "D"
       ],
       "homeLast5": [
         "W",
@@ -52761,11 +52791,11 @@
         "W"
       ],
       "awayLast5": [
-        "W",
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "nextMatch": {
         "date": "2027-01-09",
@@ -52797,22 +52827,6 @@
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-08",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Feyenoord",
-          "opponentId": "675",
-          "competition": "Eredivisie",
-          "competitionCode": "DED",
-          "score": {
-            "home": 5,
-            "away": 3
-          },
-          "goalsFor": 5,
-          "goalsAgainst": 3,
-          "matchId": "558840"
-        },
         {
           "date": "2026-11-21",
           "result": "W",
@@ -52876,6 +52890,22 @@
           "goalsFor": 3,
           "goalsAgainst": 0,
           "matchId": "558809"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Utrecht",
+          "opponentId": "676",
+          "competition": "Eredivisie",
+          "competitionCode": "DED",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "558799"
         }
       ],
       "homeLast5Details": [
@@ -52962,22 +52992,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-09-19",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Sparta",
-          "opponentId": "6806",
-          "competition": "Eredivisie",
-          "competitionCode": "DED",
-          "score": {
-            "home": 0,
-            "away": 4
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 0,
-          "matchId": "558890"
-        },
-        {
           "date": "2026-10-09",
           "result": "L",
           "venue": "Away",
@@ -53040,6 +53054,22 @@
           "goalsFor": 2,
           "goalsAgainst": 1,
           "matchId": "558821"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Utrecht",
+          "opponentId": "676",
+          "competition": "Eredivisie",
+          "competitionCode": "DED",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "558799"
         }
       ],
       "last5ByCompetition": {
@@ -53048,7 +53078,7 @@
           "W",
           "W",
           "W",
-          "W"
+          "D"
         ]
       },
       "homeLast5ByCompetition": {
@@ -53062,11 +53092,11 @@
       },
       "awayLast5ByCompetition": {
         "DED": [
-          "W",
           "L",
           "W",
           "W",
-          "W"
+          "W",
+          "D"
         ]
       }
     },
@@ -55754,17 +55784,17 @@
       "gaAvg": 2.59,
       "last5": [
         "L",
-        "L",
         "W",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "homeLast5": [
-        "W",
         "D",
         "L",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "awayLast5": [
         "L",
@@ -55803,22 +55833,6 @@
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-08",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "NEC",
-          "opponentId": "1915",
-          "competition": "Eredivisie",
-          "competitionCode": "DED",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 3,
-          "matchId": "558838"
-        },
         {
           "date": "2026-11-21",
           "result": "L",
@@ -55882,25 +55896,25 @@
           "goalsFor": 1,
           "goalsAgainst": 0,
           "matchId": "558804"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-10-11",
-          "result": "W",
+          "date": "2026-12-19",
+          "result": "D",
           "venue": "Home",
-          "opponent": "Willem II",
-          "opponentId": "672",
+          "opponent": "Heerenveen",
+          "opponentId": "673",
           "competition": "Eredivisie",
           "competitionCode": "DED",
           "score": {
-            "home": 3,
-            "away": 1
+            "home": 0,
+            "away": 0
           },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "558876"
-        },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "558799"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-10-24",
           "result": "D",
@@ -55964,6 +55978,22 @@
           "goalsFor": 1,
           "goalsAgainst": 0,
           "matchId": "558804"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Heerenveen",
+          "opponentId": "673",
+          "competition": "Eredivisie",
+          "competitionCode": "DED",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "558799"
         }
       ],
       "awayLast5Details": [
@@ -56051,19 +56081,19 @@
       "last5ByCompetition": {
         "DED": [
           "L",
-          "L",
           "W",
           "L",
-          "W"
+          "W",
+          "D"
         ]
       },
       "homeLast5ByCompetition": {
         "DED": [
-          "W",
           "D",
           "L",
           "L",
-          "W"
+          "W",
+          "D"
         ]
       },
       "awayLast5ByCompetition": {
@@ -58770,20 +58800,20 @@
       "leagueRank": 6,
       "leaguePoints": 23,
       "played": 15,
-      "gfAvg": 1.07,
-      "gaAvg": 0.8,
+      "gfAvg": 1.13,
+      "gaAvg": 0.87,
       "last5": [
-        "W",
         "L",
         "D",
         "L",
+        "D",
         "D"
       ],
       "homeLast5": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ],
       "awayLast5": [
@@ -58818,27 +58848,11 @@
           "rank": 6,
           "points": 23,
           "played": 15,
-          "gfAvg": 1.07,
-          "gaAvg": 0.8
+          "gfAvg": 1.13,
+          "gaAvg": 0.87
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-01",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "CD Nacional",
-          "opponentId": "5529",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "567341"
-        },
         {
           "date": "2026-11-06",
           "result": "L",
@@ -58902,25 +58916,25 @@
           "goalsFor": 1,
           "goalsAgainst": 1,
           "matchId": "567375"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-08-29",
-          "result": "W",
+          "date": "2026-12-19",
+          "result": "D",
           "venue": "Home",
-          "opponent": "Marítimo",
-          "opponentId": "5575",
+          "opponent": "Casa Pia",
+          "opponentId": "6618",
           "competition": "Primeira Liga",
           "competitionCode": "PPL",
           "score": {
-            "home": 2,
+            "home": 1,
             "away": 1
           },
-          "goalsFor": 2,
+          "goalsFor": 1,
           "goalsAgainst": 1,
-          "matchId": "567287"
-        },
+          "matchId": "567391"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-09-13",
           "result": "L",
@@ -58984,6 +58998,22 @@
           "goalsFor": 0,
           "goalsAgainst": 0,
           "matchId": "567362"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Casa Pia",
+          "opponentId": "6618",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567391"
         }
       ],
       "awayLast5Details": [
@@ -59070,19 +59100,19 @@
       ],
       "last5ByCompetition": {
         "PPL": [
-          "W",
           "L",
           "D",
           "L",
+          "D",
           "D"
         ]
       },
       "homeLast5ByCompetition": {
         "PPL": [
-          "W",
           "L",
           "W",
           "W",
+          "D",
           "D"
         ]
       },
@@ -62110,14 +62140,14 @@
       "leagueRank": 16,
       "leaguePoints": 11,
       "played": 15,
-      "gfAvg": 0.6,
-      "gaAvg": 1.6,
+      "gfAvg": 0.67,
+      "gaAvg": 1.67,
       "last5": [
+        "D",
+        "D",
+        "D",
         "L",
-        "D",
-        "D",
-        "D",
-        "L"
+        "D"
       ],
       "homeLast5": [
         "L",
@@ -62127,9 +62157,9 @@
         "L"
       ],
       "awayLast5": [
+        "W",
+        "W",
         "D",
-        "W",
-        "W",
         "D",
         "D"
       ],
@@ -62158,27 +62188,11 @@
           "rank": 16,
           "points": 11,
           "played": 15,
-          "gfAvg": 0.6,
-          "gaAvg": 1.6
+          "gfAvg": 0.67,
+          "gaAvg": 1.67
         }
       },
       "last5Details": [
-        {
-          "date": "2026-10-30",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Sporting CP",
-          "opponentId": "498",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "567344"
-        },
         {
           "date": "2026-11-07",
           "result": "D",
@@ -62242,6 +62256,22 @@
           "goalsFor": 0,
           "goalsAgainst": 1,
           "matchId": "567377"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Arouca",
+          "opponentId": "712",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567391"
         }
       ],
       "homeLast5Details": [
@@ -62328,22 +62358,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-09-06",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Vitória SC",
-          "opponentId": "5543",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "567294"
-        },
-        {
           "date": "2026-09-20",
           "result": "W",
           "venue": "Away",
@@ -62406,15 +62420,31 @@
           "goalsFor": 2,
           "goalsAgainst": 2,
           "matchId": "567371"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Arouca",
+          "opponentId": "712",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567391"
         }
       ],
       "last5ByCompetition": {
         "PPL": [
+          "D",
+          "D",
+          "D",
           "L",
-          "D",
-          "D",
-          "D",
-          "L"
+          "D"
         ]
       },
       "homeLast5ByCompetition": {
@@ -62428,9 +62458,9 @@
       },
       "awayLast5ByCompetition": {
         "PPL": [
+          "W",
+          "W",
           "D",
-          "W",
-          "W",
           "D",
           "D"
         ]
@@ -63104,324 +63134,6 @@
         ]
       }
     },
-    "89": {
-      "id": "89",
-      "name": "Mallorca",
-      "leagueCode": "PD",
-      "leagueName": "Primera Division",
-      "leagueRank": null,
-      "leaguePoints": null,
-      "played": 0,
-      "gfAvg": null,
-      "gaAvg": null,
-      "last5": [
-        "W",
-        "D",
-        "L",
-        "L",
-        "W"
-      ],
-      "homeLast5": [
-        "W",
-        "W",
-        "D",
-        "D",
-        "W"
-      ],
-      "awayLast5": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "nextMatch": null,
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": false,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "last5Details": [
-        {
-          "date": "2026-05-01",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Girona",
-          "opponentId": "298",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "544546"
-        },
-        {
-          "date": "2026-05-10",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Villarreal",
-          "opponentId": "94",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544555"
-        },
-        {
-          "date": "2026-05-13",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Getafe",
-          "opponentId": "82",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "544564"
-        },
-        {
-          "date": "2026-05-17",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Levante",
-          "opponentId": "88",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "544575"
-        },
-        {
-          "date": "2026-05-23",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Real Oviedo",
-          "opponentId": "1048",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 0,
-          "matchId": "544586"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-04-04",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Real Madrid",
-          "opponentId": "86",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "544505"
-        },
-        {
-          "date": "2026-04-12",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Rayo Vallecano",
-          "opponentId": "87",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 0,
-          "matchId": "544515"
-        },
-        {
-          "date": "2026-04-21",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Valencia",
-          "opponentId": "95",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544534"
-        },
-        {
-          "date": "2026-05-10",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Villarreal",
-          "opponentId": "94",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544555"
-        },
-        {
-          "date": "2026-05-23",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Real Oviedo",
-          "opponentId": "1048",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 0,
-          "matchId": "544586"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-03-21",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Elche",
-          "opponentId": "285",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "544493"
-        },
-        {
-          "date": "2026-04-25",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Alavés",
-          "opponentId": "263",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "544521"
-        },
-        {
-          "date": "2026-05-01",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Girona",
-          "opponentId": "298",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "544546"
-        },
-        {
-          "date": "2026-05-13",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Getafe",
-          "opponentId": "82",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "544564"
-        },
-        {
-          "date": "2026-05-17",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Levante",
-          "opponentId": "88",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "544575"
-        }
-      ],
-      "last5ByCompetition": {
-        "PD": [
-          "W",
-          "D",
-          "L",
-          "L",
-          "W"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PD": [
-          "W",
-          "W",
-          "D",
-          "D",
-          "W"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PD": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "L"
-        ]
-      }
-    },
     "1048": {
       "id": "1048",
       "name": "Real Oviedo",
@@ -64054,6 +63766,324 @@
           "D",
           "L",
           "D",
+          "L"
+        ]
+      }
+    },
+    "89": {
+      "id": "89",
+      "name": "Mallorca",
+      "leagueCode": "PD",
+      "leagueName": "Primera Division",
+      "leagueRank": null,
+      "leaguePoints": null,
+      "played": 0,
+      "gfAvg": null,
+      "gaAvg": null,
+      "last5": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "W"
+      ],
+      "homeLast5": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ],
+      "awayLast5": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "nextMatch": null,
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": false,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "last5Details": [
+        {
+          "date": "2026-05-01",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Girona",
+          "opponentId": "298",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "544546"
+        },
+        {
+          "date": "2026-05-10",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Villarreal",
+          "opponentId": "94",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "544555"
+        },
+        {
+          "date": "2026-05-13",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Getafe",
+          "opponentId": "82",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "544564"
+        },
+        {
+          "date": "2026-05-17",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Levante",
+          "opponentId": "88",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "544575"
+        },
+        {
+          "date": "2026-05-23",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Real Oviedo",
+          "opponentId": "1048",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "544586"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-04-04",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Real Madrid",
+          "opponentId": "86",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "544505"
+        },
+        {
+          "date": "2026-04-12",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Rayo Vallecano",
+          "opponentId": "87",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "544515"
+        },
+        {
+          "date": "2026-04-21",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Valencia",
+          "opponentId": "95",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "544534"
+        },
+        {
+          "date": "2026-05-10",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Villarreal",
+          "opponentId": "94",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "544555"
+        },
+        {
+          "date": "2026-05-23",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Real Oviedo",
+          "opponentId": "1048",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "544586"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-03-21",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Elche",
+          "opponentId": "285",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "544493"
+        },
+        {
+          "date": "2026-04-25",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Alavés",
+          "opponentId": "263",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "544521"
+        },
+        {
+          "date": "2026-05-01",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Girona",
+          "opponentId": "298",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "544546"
+        },
+        {
+          "date": "2026-05-13",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Getafe",
+          "opponentId": "82",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "544564"
+        },
+        {
+          "date": "2026-05-17",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Levante",
+          "opponentId": "88",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "544575"
+        }
+      ],
+      "last5ByCompetition": {
+        "PD": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "W"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "PD": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "PD": [
+          "L",
+          "L",
+          "W",
+          "L",
           "L"
         ]
       }
@@ -79297,7 +79327,6 @@
         "home": 2,
         "away": 0
       },
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-18T19:30:00Z",
@@ -81462,9 +81491,6 @@
         "home": 1,
         "away": 3
       },
-      "resultUpdatedAt": "2026-12-19T17:48:02.893539+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T15:30:00Z",
@@ -81948,9 +81974,6 @@
         "home": 1,
         "away": 2
       },
-      "resultUpdatedAt": "2026-12-19T20:36:12.453514+00:00",
-      "resultSource": "football-data.org",
-      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
         {
           "date": "2026-12-19T17:45:00Z",
@@ -82133,6 +82156,16 @@
       },
       "h2hRecent": [
         {
+          "date": "2026-12-19T19:45:00Z",
+          "home": "Roma",
+          "away": "Juventus",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "competition": "Serie A"
+        },
+        {
           "date": "2026-03-01T19:45:00Z",
           "home": "Roma",
           "away": "Juventus",
@@ -82202,9 +82235,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-19T23:29:07.954234+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "564793",
@@ -82223,7 +82254,20 @@
         "home": 3,
         "away": 0
       },
+      "resultUpdatedAt": "2026-12-19T23:29:07.954234+00:00",
+      "resultSource": "football-data.org",
+      "resultPreservedFromPreviousSync": true,
       "h2hRecent": [
+        {
+          "date": "2026-12-19T20:00:00Z",
+          "home": "Barça",
+          "away": "Real Sociedad",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "competition": "Primera Division"
+        },
         {
           "date": "2026-01-18T20:00:00Z",
           "home": "Real Sociedad",
@@ -82284,9 +82328,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-19T23:29:07.954234+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "558799",
@@ -82306,6 +82348,16 @@
         "away": 0
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-19T20:00:00Z",
+          "home": "Utrecht",
+          "away": "Heerenveen",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "competition": "Eredivisie"
+        },
         {
           "date": "2026-02-01T15:45:00Z",
           "home": "Heerenveen",
@@ -82366,9 +82418,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-19T23:29:07.954234+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "567391",
@@ -82388,6 +82438,16 @@
         "away": 1
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-19T20:30:00Z",
+          "home": "Arouca",
+          "away": "Casa Pia",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        },
         {
           "date": "2026-02-14T15:30:00Z",
           "home": "Casa Pia",
@@ -82448,9 +82508,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-19T23:29:07.954234+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "558798",
@@ -106001,6 +106059,630 @@
           "realXG": "unavailable"
         }
       }
+    },
+    {
+      "id": "575292",
+      "utcDate": "2027-01-19T17:45:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "5721",
+      "home": "Bodø/Glimt",
+      "awayId": "78",
+      "away": "Atleti",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-01-28T20:00:00Z",
+          "home": "Atleti",
+          "away": "Bodø/Glimt",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "competition": "UEFA Champions League"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 29.766,
+          "draw": 27.833,
+          "away": 42.401,
+          "over15": 67.663,
+          "over25": 41.263,
+          "over35": 20.735,
+          "btts": 46.885
+        },
+        "modelExpectedGoals": {
+          "home": 1.037,
+          "away": 1.295
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.83,
+            "homeAgainst": 2.17,
+            "awayFor": 1.17,
+            "awayAgainst": 1.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 1
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575318",
+      "utcDate": "2027-01-19T17:45:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "610",
+      "home": "Galatasaray",
+      "awayId": "675",
+      "away": "Feyenoord",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 60.854,
+          "draw": 19.003,
+          "away": 20.143,
+          "over15": 88.247,
+          "over25": 71.21,
+          "over35": 50.279,
+          "btts": 66.322
+        },
+        "modelExpectedGoals": {
+          "home": 2.371,
+          "away": 1.315
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.0,
+            "homeAgainst": 2.0,
+            "awayFor": 1.0,
+            "awayAgainst": 2.5
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 1
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575282",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "86",
+      "home": "Real Madrid",
+      "awayId": "2016",
+      "away": "LASK",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 66.241,
+          "draw": 15.628,
+          "away": 18.132,
+          "over15": 94.801,
+          "over25": 84.732,
+          "over35": 68.963,
+          "btts": 76.761
+        },
+        "modelExpectedGoals": {
+          "home": 3.062,
+          "away": 1.637
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 3.67,
+            "homeAgainst": 1.67,
+            "awayFor": 2.0,
+            "awayAgainst": 2.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 2,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575285",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "108",
+      "home": "Inter",
+      "awayId": "64",
+      "away": "Liverpool",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 39.461,
+          "draw": 20.618,
+          "away": 39.921,
+          "over15": 91.057,
+          "over25": 76.621,
+          "over35": 57.229,
+          "btts": 75.109
+        },
+        "modelExpectedGoals": {
+          "home": 2.009,
+          "away": 2.021
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.83,
+            "homeAgainst": 1.33,
+            "awayFor": 3.0,
+            "awayAgainst": 2.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 1,
+            "away": 2
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575302",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "10",
+      "home": "Stuttgart",
+      "awayId": "851",
+      "away": "Club Brugge",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 41.973,
+          "draw": 23.252,
+          "away": 34.775,
+          "over15": 83.162,
+          "over25": 62.462,
+          "over35": 40.232,
+          "btts": 63.903
+        },
+        "modelExpectedGoals": {
+          "home": 1.695,
+          "away": 1.526
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.17,
+            "homeAgainst": 1.17,
+            "awayFor": 2.0,
+            "awayAgainst": 2.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 1,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575303",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "58",
+      "home": "Aston Villa",
+      "awayId": "4",
+      "away": "Dortmund",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 45.862,
+          "draw": 23.177,
+          "away": 30.961,
+          "over15": 82.503,
+          "over25": 61.408,
+          "over35": 39.109,
+          "btts": 62.608
+        },
+        "modelExpectedGoals": {
+          "home": 1.76,
+          "away": 1.411
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.17,
+            "homeAgainst": 1.33,
+            "awayFor": 1.67,
+            "awayAgainst": 1.17
+          },
+          "recentVenueMatchesUsed": {
+            "home": 1,
+            "away": 1
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575307",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "1899",
+      "home": "PAE AEK",
+      "awayId": "100",
+      "away": "Roma",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 31.982,
+          "draw": 20.567,
+          "away": 47.451,
+          "over15": 90.241,
+          "over25": 74.999,
+          "over35": 55.08,
+          "btts": 73.254
+        },
+        "modelExpectedGoals": {
+          "home": 1.761,
+          "away": 2.16
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.33,
+            "homeAgainst": 2.5,
+            "awayFor": 2.0,
+            "awayAgainst": 1.67
+          },
+          "recentVenueMatchesUsed": {
+            "home": 3,
+            "away": 2
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575308",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "503",
+      "home": "Porto",
+      "awayId": "930",
+      "away": "Slavia Praha",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 50.933,
+          "draw": 20.941,
+          "away": 28.126,
+          "over15": 87.939,
+          "over25": 70.647,
+          "over35": 49.591,
+          "btts": 69.06
+        },
+        "modelExpectedGoals": {
+          "home": 2.113,
+          "away": 1.54
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.5,
+            "homeAgainst": 1.33,
+            "awayFor": 1.67,
+            "awayAgainst": 2.17
+          },
+          "recentVenueMatchesUsed": {
+            "home": 2,
+            "away": 4
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "575321",
+      "utcDate": "2027-01-19T20:00:00Z",
+      "status": "TIMED",
+      "competition": "UEFA Champions League",
+      "competitionCode": "CL",
+      "type": "Cup",
+      "stage": "LEAGUE_STAGE",
+      "matchday": 7,
+      "homeId": "521",
+      "home": "Lille",
+      "awayId": "7509",
+      "away": "Sl. Bratislava",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-20T02:28:39.189591+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 74.349,
+          "draw": 14.855,
+          "away": 10.796,
+          "over15": 88.386,
+          "over25": 71.464,
+          "over35": 50.586,
+          "btts": 58.03
+        },
+        "modelExpectedGoals": {
+          "home": 2.732,
+          "away": 0.97
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.17,
+            "homeAgainst": 1.83,
+            "awayFor": 0.17,
+            "awayAgainst": 3.67
+          },
+          "recentVenueMatchesUsed": {
+            "home": 2,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "CL",
+            "minimumPlayed": 3,
+            "homePlayed": 6,
+            "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
     }
   ],
   "predictionHistory": [
@@ -119814,12 +120496,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-19T23:29:07.954234+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 38,
-    "knownFixturesUpdated": 4,
-    "mode": "results_only"
-  }
+  ]
 }

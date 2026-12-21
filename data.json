@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-20T21:58:30.336521+00:00",
+  "updatedAt": "2026-12-21T00:58:57.915186+00:00",
   "dateRange": {
     "historyFrom": "2025-12-20",
     "from": "2026-12-17",
@@ -84504,7 +84504,7 @@
     {
       "id": "567389",
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -84515,7 +84515,7 @@
       "awayId": "5543",
       "away": "Vitória SC",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "h2hRecent": [
@@ -84580,7 +84580,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-20T21:58:30.336521+00:00",
+      "resultUpdatedAt": "2026-12-21T00:58:57.915186+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -106836,6 +106836,68 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "567389",
+      "utcDate": "2026-12-20T20:30:00Z",
+      "competition": "Primeira Liga",
+      "home": "Santa Clara",
+      "away": "Vitória SC",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 48.046,
+          "draw": 28.577,
+          "away": 23.378,
+          "over15": 62.63,
+          "over25": 35.662,
+          "over35": 16.576,
+          "btts": 40.711
+        },
+        "modelExpectedGoals": {
+          "home": 1.306,
+          "away": 0.817
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.54,
+            "homeAgainst": 0.77,
+            "awayFor": 0.92,
+            "awayAgainst": 1.0
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 1,
+        "away": 1
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-21T00:58:57.915186+00:00"
+    },
+    {
       "matchId": "564796",
       "utcDate": "2026-12-20T20:00:00Z",
       "competition": "Primera Division",
@@ -122135,10 +122197,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-20T21:58:30.336521+00:00",
+    "checkedAt": "2026-12-21T00:58:57.915186+00:00",
     "provider": "football-data.org",
-    "providerFixturesReturned": 63,
-    "knownFixturesUpdated": 13,
+    "providerFixturesReturned": 67,
+    "knownFixturesUpdated": 1,
     "mode": "results_only"
   }
 }

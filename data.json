@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-21T13:37:48.966206+00:00",
+  "updatedAt": "2026-12-21T23:17:50.302503+00:00",
   "dateRange": {
     "historyFrom": "2025-12-21",
     "from": "2026-12-18",
@@ -84698,7 +84698,7 @@
     {
       "id": "567383",
       "utcDate": "2026-12-21T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -84709,8 +84709,8 @@
       "awayId": "1903",
       "away": "SL Benfica",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 5
       },
       "h2hRecent": [
         {
@@ -84773,12 +84773,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-21T23:17:50.302503+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560701",
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -84789,8 +84791,8 @@
       "awayId": "58",
       "away": "Aston Villa",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "h2hRecent": [
         {
@@ -84863,12 +84865,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-21T23:17:50.302503+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564788",
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primera Division",
       "competitionCode": "PD",
       "type": "League",
@@ -84879,8 +84883,8 @@
       "awayId": "90",
       "away": "Real Betis",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -84943,12 +84947,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-21T23:17:50.302503+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567387",
       "utcDate": "2026-12-21T20:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -84959,8 +84965,8 @@
       "awayId": "503",
       "away": "Porto",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 4
       },
       "h2hRecent": [
         {
@@ -85023,7 +85029,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-21T23:17:50.302503+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567384",
@@ -107540,6 +107548,254 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "567387",
+      "utcDate": "2026-12-21T20:45:00Z",
+      "competition": "Primeira Liga",
+      "home": "Famalicão",
+      "away": "Porto",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 24.728,
+          "draw": 23.412,
+          "away": 51.86,
+          "over15": 78.821,
+          "over25": 55.811,
+          "over35": 33.432,
+          "btts": 56.663
+        },
+        "modelExpectedGoals": {
+          "home": 1.15,
+          "away": 1.768
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.38,
+            "homeAgainst": 1.46,
+            "awayFor": 2.38,
+            "awayAgainst": 0.54
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 3,
+        "away": 4
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-21T23:17:50.302503+00:00"
+    },
+    {
+      "matchId": "560701",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "competition": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 48.377,
+          "draw": 21.539,
+          "away": 30.083,
+          "over15": 87.034,
+          "over25": 69.014,
+          "over35": 47.629,
+          "btts": 68.252
+        },
+        "modelExpectedGoals": {
+          "home": 2.007,
+          "away": 1.554
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.93,
+            "homeAgainst": 1.71,
+            "awayFor": 1.5,
+            "awayAgainst": 1.64
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 2
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-21T23:17:50.302503+00:00"
+    },
+    {
+      "matchId": "564788",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "competition": "Primera Division",
+      "home": "Athletic",
+      "away": "Real Betis",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 41.483,
+          "draw": 23.379,
+          "away": 35.138,
+          "over15": 82.822,
+          "over25": 61.917,
+          "over35": 39.649,
+          "btts": 63.514
+        },
+        "modelExpectedGoals": {
+          "home": 1.672,
+          "away": 1.524
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.43,
+            "homeAgainst": 1.14,
+            "awayFor": 1.8,
+            "awayAgainst": 1.47
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 2,
+        "away": 1
+      },
+      "predictorScore": 100,
+      "exactScore": true,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-21T23:17:50.302503+00:00"
+    },
+    {
+      "matchId": "567383",
+      "utcDate": "2026-12-21T18:45:00Z",
+      "competition": "Primeira Liga",
+      "home": "Rio Ave",
+      "away": "SL Benfica",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 14.127,
+          "draw": 17.719,
+          "away": 68.154,
+          "over15": 85.239,
+          "over25": 65.893,
+          "over35": 44.011,
+          "btts": 57.471
+        },
+        "modelExpectedGoals": {
+          "home": 1.001,
+          "away": 2.392
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.85,
+            "homeAgainst": 2.0,
+            "awayFor": 2.92,
+            "awayAgainst": 0.77
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 2,
+        "away": 5
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-21T23:17:50.302503+00:00"
+    },
+    {
       "matchId": "567389",
       "utcDate": "2026-12-20T20:30:00Z",
       "competition": "Primeira Liga",
@@ -122899,5 +123155,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-21T23:17:50.302503+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 67,
+    "knownFixturesUpdated": 4,
+    "mode": "results_only"
+  }
 }

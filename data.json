@@ -1,23 +1,18 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-21T23:51:12.351293+00:00",
+  "updatedAt": "2026-12-22T04:27:34.475913+00:00",
   "dateRange": {
-    "historyFrom": "2025-12-21",
-    "from": "2026-12-18",
-    "to": "2027-01-20"
+    "historyFrom": "2025-12-22",
+    "from": "2026-12-19",
+    "to": "2027-01-21"
   },
   "sources": {
     "footballData": {
       "enabled": true,
       "requests": {
         "calls": 25,
-        "success": 22,
-        "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
+        "success": 23,
+        "errors": 2
       }
     },
     "apiFootball": {
@@ -179,16 +174,16 @@
       "CLI"
     ],
     "teams": 251,
-    "matchesInDisplayWindow": 346,
+    "matchesInDisplayWindow": 341,
     "teamsWithStandings": 176,
     "teamsWithRecentResults": 251,
     "teamsWithHomeAwayForm": 251,
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
-    "matchesWithH2H": 282,
+    "matchesWithH2H": 277,
     "matchesWithH2HChecked": 0,
     "matchesWithH2HAttempts": 0,
-    "matchesWithH2HLocalChecked": 346
+    "matchesWithH2HLocalChecked": 341
   },
   "sourceErrors": [
     {
@@ -198,13 +193,8 @@
     },
     {
       "source": "footballData",
-      "status": 404,
-      "url": "https://api.football-data.org/v4/competitions/CLI/standings"
-    },
-    {
-      "source": "footballData",
       "status": 403,
-      "url": "https://api.football-data.org/v4/competitions/CDR/matches?dateFrom=2025-12-21&dateTo=2027-01-20"
+      "url": "https://api.football-data.org/v4/competitions/CDR/matches?dateFrom=2025-12-22&dateTo=2027-01-21"
     }
   ],
   "teams": {
@@ -63159,324 +63149,6 @@
         ]
       }
     },
-    "298": {
-      "id": "298",
-      "name": "Girona",
-      "leagueCode": "PD",
-      "leagueName": "Primera Division",
-      "leagueRank": null,
-      "leaguePoints": null,
-      "played": 0,
-      "gfAvg": null,
-      "gaAvg": null,
-      "last5": [
-        "L",
-        "D",
-        "D",
-        "L",
-        "D"
-      ],
-      "homeLast5": [
-        "W",
-        "L",
-        "L",
-        "D",
-        "D"
-      ],
-      "awayLast5": [
-        "L",
-        "D",
-        "L",
-        "D",
-        "L"
-      ],
-      "nextMatch": null,
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": false,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "last5Details": [
-        {
-          "date": "2026-05-01",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Mallorca",
-          "opponentId": "89",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "544546"
-        },
-        {
-          "date": "2026-05-11",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Rayo Vallecano",
-          "opponentId": "87",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544560"
-        },
-        {
-          "date": "2026-05-14",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Real Sociedad",
-          "opponentId": "92",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544565"
-        },
-        {
-          "date": "2026-05-17",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Atleti",
-          "opponentId": "78",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "544572"
-        },
-        {
-          "date": "2026-05-23",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Elche",
-          "opponentId": "285",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544590"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-04-06",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Villarreal",
-          "opponentId": "94",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "544504"
-        },
-        {
-          "date": "2026-04-21",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Real Betis",
-          "opponentId": "90",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 3,
-          "matchId": "544538"
-        },
-        {
-          "date": "2026-05-01",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Mallorca",
-          "opponentId": "89",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "544546"
-        },
-        {
-          "date": "2026-05-14",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Real Sociedad",
-          "opponentId": "92",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544565"
-        },
-        {
-          "date": "2026-05-23",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Elche",
-          "opponentId": "285",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544590"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-03-21",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Osasuna",
-          "opponentId": "79",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "544499"
-        },
-        {
-          "date": "2026-04-10",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Real Madrid",
-          "opponentId": "86",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544520"
-        },
-        {
-          "date": "2026-04-25",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Valencia",
-          "opponentId": "95",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "544530"
-        },
-        {
-          "date": "2026-05-11",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Rayo Vallecano",
-          "opponentId": "87",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "544560"
-        },
-        {
-          "date": "2026-05-17",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Atleti",
-          "opponentId": "78",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "544572"
-        }
-      ],
-      "last5ByCompetition": {
-        "PD": [
-          "L",
-          "D",
-          "D",
-          "L",
-          "D"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PD": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "D"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PD": [
-          "L",
-          "D",
-          "L",
-          "D",
-          "L"
-        ]
-      }
-    },
     "1048": {
       "id": "1048",
       "name": "Real Oviedo",
@@ -64113,35 +63785,35 @@
         ]
       }
     },
-    "20": {
-      "id": "20",
-      "name": "St. Pauli",
-      "leagueCode": "BL1",
-      "leagueName": "Bundesliga",
+    "298": {
+      "id": "298",
+      "name": "Girona",
+      "leagueCode": "PD",
+      "leagueName": "Primera Division",
       "leagueRank": null,
       "leaguePoints": null,
       "played": 0,
       "gfAvg": null,
       "gaAvg": null,
       "last5": [
+        "L",
+        "D",
         "D",
         "L",
-        "L",
-        "L",
-        "L"
+        "D"
       ],
       "homeLast5": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "L"
-      ],
-      "awayLast5": [
         "W",
         "L",
+        "L",
+        "D",
+        "D"
+      ],
+      "awayLast5": [
+        "L",
         "D",
         "L",
+        "D",
         "L"
       ],
       "nextMatch": null,
@@ -64159,274 +63831,274 @@
       },
       "last5Details": [
         {
-          "date": "2026-04-17",
-          "result": "D",
+          "date": "2026-05-01",
+          "result": "L",
           "venue": "Home",
-          "opponent": "1. FC Köln",
-          "opponentId": "1",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Mallorca",
+          "opponentId": "89",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "544546"
+        },
+        {
+          "date": "2026-05-11",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Rayo Vallecano",
+          "opponentId": "87",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
             "away": 1
           },
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "matchId": "540673"
+          "matchId": "544560"
         },
         {
-          "date": "2026-04-25",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Heidenheim",
-          "opponentId": "44",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "540683"
-        },
-        {
-          "date": "2026-05-03",
-          "result": "L",
+          "date": "2026-05-14",
+          "result": "D",
           "venue": "Home",
-          "opponent": "Mainz",
-          "opponentId": "15",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Real Sociedad",
+          "opponentId": "92",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
-            "away": 2
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "540686"
-        },
-        {
-          "date": "2026-05-09",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "RB Leipzig",
-          "opponentId": "721",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
-          "score": {
-            "home": 2,
             "away": 1
           },
           "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "540701"
+          "goalsAgainst": 1,
+          "matchId": "544565"
         },
         {
-          "date": "2026-05-16",
+          "date": "2026-05-17",
           "result": "L",
-          "venue": "Home",
-          "opponent": "Wolfsburg",
-          "opponentId": "11",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "venue": "Away",
+          "opponent": "Atleti",
+          "opponentId": "78",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
-            "away": 3
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "544572"
+        },
+        {
+          "date": "2026-05-23",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Elche",
+          "opponentId": "285",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 1,
+            "away": 1
           },
           "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "540707"
+          "goalsAgainst": 1,
+          "matchId": "544590"
         }
       ],
       "homeLast5Details": [
         {
-          "date": "2026-03-22",
-          "result": "L",
+          "date": "2026-04-06",
+          "result": "W",
           "venue": "Home",
-          "opponent": "Freiburg",
-          "opponentId": "17",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Villarreal",
+          "opponentId": "94",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
-            "away": 2
+            "away": 0
           },
           "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "540642"
+          "goalsAgainst": 0,
+          "matchId": "544504"
         },
         {
-          "date": "2026-04-11",
+          "date": "2026-04-21",
           "result": "L",
           "venue": "Home",
-          "opponent": "Bayern",
-          "opponentId": "5",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Real Betis",
+          "opponentId": "90",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
-            "home": 0,
-            "away": 5
+            "home": 2,
+            "away": 3
           },
-          "goalsFor": 0,
-          "goalsAgainst": 5,
-          "matchId": "540658"
+          "goalsFor": 2,
+          "goalsAgainst": 3,
+          "matchId": "544538"
         },
         {
-          "date": "2026-04-17",
+          "date": "2026-05-01",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Mallorca",
+          "opponentId": "89",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "544546"
+        },
+        {
+          "date": "2026-05-14",
           "result": "D",
           "venue": "Home",
-          "opponent": "1. FC Köln",
-          "opponentId": "1",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Real Sociedad",
+          "opponentId": "92",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
             "away": 1
           },
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "matchId": "540673"
+          "matchId": "544565"
         },
         {
-          "date": "2026-05-03",
-          "result": "L",
+          "date": "2026-05-23",
+          "result": "D",
           "venue": "Home",
-          "opponent": "Mainz",
-          "opponentId": "15",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Elche",
+          "opponentId": "285",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
-            "away": 2
+            "away": 1
           },
           "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "540686"
-        },
-        {
-          "date": "2026-05-16",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Wolfsburg",
-          "opponentId": "11",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "540707"
+          "goalsAgainst": 1,
+          "matchId": "544590"
         }
       ],
       "awayLast5Details": [
         {
-          "date": "2026-02-28",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Hoffenheim",
-          "opponentId": "2",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "540619"
-        },
-        {
-          "date": "2026-03-13",
+          "date": "2026-03-21",
           "result": "L",
           "venue": "Away",
-          "opponent": "M'gladbach",
-          "opponentId": "18",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Osasuna",
+          "opponentId": "79",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
-            "home": 2,
+            "home": 1,
             "away": 0
           },
           "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "540637"
+          "goalsAgainst": 1,
+          "matchId": "544499"
         },
         {
-          "date": "2026-04-05",
+          "date": "2026-04-10",
           "result": "D",
           "venue": "Away",
-          "opponent": "Union Berlin",
-          "opponentId": "28",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Real Madrid",
+          "opponentId": "86",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 1,
             "away": 1
           },
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "matchId": "540655"
+          "matchId": "544520"
         },
         {
           "date": "2026-04-25",
           "result": "L",
           "venue": "Away",
-          "opponent": "Heidenheim",
-          "opponentId": "44",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "540683"
-        },
-        {
-          "date": "2026-05-09",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "RB Leipzig",
-          "opponentId": "721",
-          "competition": "Bundesliga",
-          "competitionCode": "BL1",
+          "opponent": "Valencia",
+          "opponentId": "95",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
           "score": {
             "home": 2,
             "away": 1
           },
           "goalsFor": 1,
           "goalsAgainst": 2,
-          "matchId": "540701"
+          "matchId": "544530"
+        },
+        {
+          "date": "2026-05-11",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Rayo Vallecano",
+          "opponentId": "87",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "544560"
+        },
+        {
+          "date": "2026-05-17",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Atleti",
+          "opponentId": "78",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "544572"
         }
       ],
       "last5ByCompetition": {
-        "BL1": [
+        "PD": [
+          "L",
+          "D",
           "D",
           "L",
-          "L",
-          "L",
-          "L"
+          "D"
         ]
       },
       "homeLast5ByCompetition": {
-        "BL1": [
+        "PD": [
+          "W",
           "L",
           "L",
           "D",
-          "L",
-          "L"
+          "D"
         ]
       },
       "awayLast5ByCompetition": {
-        "BL1": [
-          "W",
+        "PD": [
           "L",
           "D",
           "L",
+          "D",
           "L"
         ]
       }
@@ -65064,6 +64736,324 @@
           "W",
           "D",
           "W"
+        ]
+      }
+    },
+    "20": {
+      "id": "20",
+      "name": "St. Pauli",
+      "leagueCode": "BL1",
+      "leagueName": "Bundesliga",
+      "leagueRank": null,
+      "leaguePoints": null,
+      "played": 0,
+      "gfAvg": null,
+      "gaAvg": null,
+      "last5": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "homeLast5": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "awayLast5": [
+        "W",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "nextMatch": null,
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": false,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "last5Details": [
+        {
+          "date": "2026-04-17",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "1. FC Köln",
+          "opponentId": "1",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "540673"
+        },
+        {
+          "date": "2026-04-25",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Heidenheim",
+          "opponentId": "44",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "540683"
+        },
+        {
+          "date": "2026-05-03",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Mainz",
+          "opponentId": "15",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "540686"
+        },
+        {
+          "date": "2026-05-09",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "RB Leipzig",
+          "opponentId": "721",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "540701"
+        },
+        {
+          "date": "2026-05-16",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Wolfsburg",
+          "opponentId": "11",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "540707"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-03-22",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Freiburg",
+          "opponentId": "17",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "540642"
+        },
+        {
+          "date": "2026-04-11",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Bayern",
+          "opponentId": "5",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 0,
+            "away": 5
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 5,
+          "matchId": "540658"
+        },
+        {
+          "date": "2026-04-17",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "1. FC Köln",
+          "opponentId": "1",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "540673"
+        },
+        {
+          "date": "2026-05-03",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Mainz",
+          "opponentId": "15",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "540686"
+        },
+        {
+          "date": "2026-05-16",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Wolfsburg",
+          "opponentId": "11",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "540707"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-02-28",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Hoffenheim",
+          "opponentId": "2",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "540619"
+        },
+        {
+          "date": "2026-03-13",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "M'gladbach",
+          "opponentId": "18",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "540637"
+        },
+        {
+          "date": "2026-04-05",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Union Berlin",
+          "opponentId": "28",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "540655"
+        },
+        {
+          "date": "2026-04-25",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Heidenheim",
+          "opponentId": "44",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "540683"
+        },
+        {
+          "date": "2026-05-09",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "RB Leipzig",
+          "opponentId": "721",
+          "competition": "Bundesliga",
+          "competitionCode": "BL1",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "540701"
+        }
+      ],
+      "last5ByCompetition": {
+        "BL1": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "L"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "BL1": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "BL1": [
+          "W",
+          "L",
+          "D",
+          "L",
+          "L"
         ]
       }
     },
@@ -79176,446 +79166,6 @@
   },
   "matches": [
     {
-      "id": "558482",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "470",
-      "home": "Frosinone",
-      "awayId": "110",
-      "away": "Lazio",
-      "score": {
-        "home": 2,
-        "away": 6
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-18T17:30:00Z",
-          "home": "Frosinone",
-          "away": "Lazio",
-          "score": {
-            "home": 2,
-            "away": 6
-          },
-          "competition": "Serie A"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 38.604,
-          "draw": 21.067,
-          "away": 40.33,
-          "over15": 89.863,
-          "over25": 74.263,
-          "over35": 54.124,
-          "btts": 73.226
-        },
-        "modelExpectedGoals": {
-          "home": 1.914,
-          "away": 1.958
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.29,
-            "homeAgainst": 1.71,
-            "awayFor": 2.29,
-            "awayAgainst": 0.86
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "SA",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558794",
-      "utcDate": "2026-12-18T19:00:00Z",
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "competitionCode": "DED",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "1912",
-      "home": "Telstar",
-      "awayId": "672",
-      "away": "Willem II",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-18T19:00:00Z",
-          "home": "Telstar",
-          "away": "Willem II",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "competition": "Eredivisie"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 58.187,
-          "draw": 19.295,
-          "away": 22.518,
-          "over15": 89.268,
-          "over25": 73.12,
-          "over35": 52.661,
-          "btts": 69.045
-        },
-        "modelExpectedGoals": {
-          "home": 2.365,
-          "away": 1.436
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.33,
-            "homeAgainst": 2.0,
-            "awayFor": 0.93,
-            "awayAgainst": 2.87
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "DED",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "565894",
-      "utcDate": "2026-12-18T19:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "5",
-      "home": "Bayern",
-      "awayId": "12",
-      "away": "Bremen",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-18T19:30:00Z",
-          "home": "Bayern",
-          "away": "Bremen",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2026-02-14T14:30:00Z",
-          "home": "Bremen",
-          "away": "Bayern",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "competition": "Bundesliga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 57.972,
-          "draw": 20.291,
-          "away": 21.737,
-          "over15": 85.944,
-          "over25": 67.103,
-          "over35": 45.393,
-          "btts": 63.944
-        },
-        "modelExpectedGoals": {
-          "home": 2.18,
-          "away": 1.276
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.58,
-            "homeAgainst": 0.83,
-            "awayFor": 2.08,
-            "awayAgainst": 1.67
-          },
-          "recentVenueMatchesUsed": {
-            "home": 4,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "BL1",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 12,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558486",
-      "utcDate": "2026-12-18T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "5890",
-      "home": "Lecce",
-      "awayId": "108",
-      "away": "Inter",
-      "score": {
-        "home": 1,
-        "away": 5
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-18T19:45:00Z",
-          "home": "Lecce",
-          "away": "Inter",
-          "score": {
-            "home": 1,
-            "away": 5
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-02-21T17:00:00Z",
-          "home": "Lecce",
-          "away": "Inter",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-01-14T19:45:00Z",
-          "home": "Inter",
-          "away": "Lecce",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Serie A"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 25.654,
-          "draw": 19.594,
-          "away": 54.752,
-          "over15": 90.344,
-          "over25": 75.2,
-          "over35": 55.343,
-          "btts": 71.918
-        },
-        "modelExpectedGoals": {
-          "home": 1.585,
-          "away": 2.348
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.0,
-            "homeAgainst": 1.93,
-            "awayFor": 2.86,
-            "awayAgainst": 1.5
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 4
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "SA",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562021",
-      "utcDate": "2026-12-18T20:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "74",
-      "home": "West Brom",
-      "awayId": "356",
-      "away": "Sheffield Utd",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-18T20:00:00Z",
-          "home": "West Brom",
-          "away": "Sheffield Utd",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-03-07T15:00:00Z",
-          "home": "Sheffield Utd",
-          "away": "West Brom",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 48.256,
-          "draw": 25.126,
-          "away": 26.618,
-          "over15": 74.661,
-          "over25": 50.002,
-          "over35": 28.021,
-          "btts": 52.905
-        },
-        "modelExpectedGoals": {
-          "home": 1.573,
-          "away": 1.101
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.63,
-            "homeAgainst": 0.95,
-            "awayFor": 1.47,
-            "awayAgainst": 1.16
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
       "id": "560695",
       "utcDate": "2026-12-19T12:30:00Z",
       "status": "FINISHED",
@@ -82870,16 +82420,6 @@
           "score": {
             "home": 2,
             "away": 0
-          },
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2025-12-21T13:30:00Z",
-          "home": "Feyenoord",
-          "away": "Twente",
-          "score": {
-            "home": 1,
-            "away": 1
           },
           "competition": "Eredivisie"
         }
@@ -98034,16 +97574,6 @@
             "away": 0
           },
           "competition": "Eredivisie"
-        },
-        {
-          "date": "2025-12-21T13:30:00Z",
-          "home": "Go Ahead",
-          "away": "Groningen",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Eredivisie"
         }
       ],
       "dataCoverage": {
@@ -102523,16 +102053,6 @@
           "away": "Aston Villa",
           "score": {
             "home": 3,
-            "away": 1
-          },
-          "competition": "Premier League"
-        },
-        {
-          "date": "2025-12-21T16:30:00Z",
-          "home": "Aston Villa",
-          "away": "Man United",
-          "score": {
-            "home": 2,
             "away": 1
           },
           "competition": "Premier League"

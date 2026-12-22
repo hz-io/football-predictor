@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T04:27:34.475913+00:00",
+  "updatedAt": "2026-12-22T13:00:30.145747+00:00",
   "dateRange": {
     "historyFrom": "2025-12-22",
     "from": "2026-12-19",
@@ -11,13 +11,8 @@
       "enabled": true,
       "requests": {
         "calls": 25,
-        "success": 23,
-        "errors": 2
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
+        "success": 22,
+        "errors": 3
       }
     },
     "apiFootball": {
@@ -195,6 +190,11 @@
       "source": "footballData",
       "status": 403,
       "url": "https://api.football-data.org/v4/competitions/CDR/standings"
+    },
+    {
+      "source": "footballData",
+      "status": 404,
+      "url": "https://api.football-data.org/v4/competitions/CLI/standings"
     },
     {
       "source": "footballData",

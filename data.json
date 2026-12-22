@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T22:32:41.128508+00:00",
+  "updatedAt": "2026-12-22T22:55:58.100601+00:00",
   "dateRange": {
     "historyFrom": "2025-12-22",
     "from": "2026-12-19",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -84704,7 +84709,7 @@
       "awayId": "582",
       "away": "Estoril Praia",
       "score": {
-        "home": 2,
+        "home": 3,
         "away": 1
       },
       "h2hRecent": [
@@ -84768,7 +84773,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-22T22:55:58.100601+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560702",
@@ -122786,5 +122793,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-22T22:55:58.100601+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 64,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

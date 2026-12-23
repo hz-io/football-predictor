@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-23T03:04:34.007828+00:00",
+  "updatedAt": "2026-12-23T03:43:16.061668+00:00",
   "dateRange": {
-    "historyFrom": "2025-12-22",
-    "from": "2026-12-19",
-    "to": "2027-01-21"
+    "historyFrom": "2025-12-23",
+    "from": "2026-12-20",
+    "to": "2027-01-22"
   },
   "sources": {
     "footballData": {
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -179,16 +174,16 @@
       "CLI"
     ],
     "teams": 251,
-    "matchesInDisplayWindow": 341,
+    "matchesInDisplayWindow": 313,
     "teamsWithStandings": 176,
     "teamsWithRecentResults": 251,
     "teamsWithHomeAwayForm": 251,
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
-    "matchesWithH2H": 278,
+    "matchesWithH2H": 249,
     "matchesWithH2HChecked": 0,
     "matchesWithH2HAttempts": 0,
-    "matchesWithH2HLocalChecked": 341
+    "matchesWithH2HLocalChecked": 313
   },
   "sourceErrors": [
     {
@@ -204,7 +199,7 @@
     {
       "source": "footballData",
       "status": 403,
-      "url": "https://api.football-data.org/v4/competitions/CDR/matches?dateFrom=2025-12-22&dateTo=2027-01-21"
+      "url": "https://api.football-data.org/v4/competitions/CDR/matches?dateFrom=2025-12-23&dateTo=2027-01-22"
     }
   ],
   "teams": {
@@ -33070,20 +33065,20 @@
       "leagueRank": 3,
       "leaguePoints": 33,
       "played": 15,
-      "gfAvg": 2.2,
+      "gfAvg": 2.27,
       "gaAvg": 1.07,
       "last5": [
-        "D",
         "L",
         "W",
         "D",
+        "W",
         "W"
       ],
       "homeLast5": [
         "L",
-        "L",
         "W",
         "D",
+        "W",
         "W"
       ],
       "awayLast5": [
@@ -33127,27 +33122,11 @@
           "rank": 3,
           "points": 33,
           "played": 15,
-          "gfAvg": 2.2,
+          "gfAvg": 2.27,
           "gaAvg": 1.07
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-25",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "575411"
-        },
         {
           "date": "2026-11-29",
           "result": "L",
@@ -33211,25 +33190,25 @@
           "goalsFor": 4,
           "goalsAgainst": 0,
           "matchId": "567376"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Estoril Praia",
+          "opponentId": "582",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "matchId": "567385"
         }
       ],
       "homeLast5Details": [
-        {
-          "date": "2026-10-21",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "LASK",
-          "opponentId": "2016",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 3,
-          "matchId": "575375"
-        },
         {
           "date": "2026-10-25",
           "result": "L",
@@ -33293,6 +33272,22 @@
           "goalsFor": 3,
           "goalsAgainst": 2,
           "matchId": "567365"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Estoril Praia",
+          "opponentId": "582",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "matchId": "567385"
         }
       ],
       "awayLast5Details": [
@@ -33387,8 +33382,8 @@
         ],
         "PPL": [
           "W",
-          "W",
           "L",
+          "W",
           "W",
           "W"
         ]
@@ -33402,9 +33397,9 @@
           "D"
         ],
         "PPL": [
-          "W",
           "D",
           "L",
+          "W",
           "W",
           "W"
         ]
@@ -62834,13 +62829,13 @@
       "leaguePoints": 6,
       "played": 14,
       "gfAvg": 0.64,
-      "gaAvg": 1.79,
+      "gaAvg": 1.86,
       "last5": [
         "L",
         "L",
-        "L",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "homeLast5": [
         "D",
@@ -62882,26 +62877,10 @@
           "points": 6,
           "played": 14,
           "gfAvg": 0.64,
-          "gaAvg": 1.79
+          "gaAvg": 1.86
         }
       },
       "last5Details": [
-        {
-          "date": "2026-10-25",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Moreirense",
-          "opponentId": "583",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "567336"
-        },
         {
           "date": "2026-10-31",
           "result": "L",
@@ -62965,6 +62944,22 @@
           "goalsFor": 2,
           "goalsAgainst": 0,
           "matchId": "567380"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Sporting CP",
+          "opponentId": "498",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "567385"
         }
       ],
       "homeLast5Details": [
@@ -63051,22 +63046,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-08-31",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "SL Benfica",
-          "opponentId": "1903",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "567288"
-        },
-        {
           "date": "2026-09-14",
           "result": "L",
           "venue": "Away",
@@ -63129,15 +63108,31 @@
           "goalsFor": 1,
           "goalsAgainst": 4,
           "matchId": "567363"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Sporting CP",
+          "opponentId": "498",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "567385"
         }
       ],
       "last5ByCompetition": {
         "PPL": [
           "L",
           "L",
-          "L",
           "D",
-          "W"
+          "W",
+          "L"
         ]
       },
       "homeLast5ByCompetition": {
@@ -79176,2896 +79171,6 @@
   },
   "matches": [
     {
-      "id": "560695",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "402",
-      "home": "Brentford",
-      "awayId": "67",
-      "away": "Newcastle",
-      "score": {
-        "home": 1,
-        "away": 4
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T12:30:00Z",
-          "home": "Brentford",
-          "away": "Newcastle",
-          "score": {
-            "home": 1,
-            "away": 4
-          },
-          "competition": "Premier League"
-        },
-        {
-          "date": "2026-02-07T17:30:00Z",
-          "home": "Newcastle",
-          "away": "Brentford",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "competition": "Premier League"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 53.138,
-          "draw": 24.054,
-          "away": 22.808,
-          "over15": 75.522,
-          "over25": 51.163,
-          "over35": 29.065,
-          "btts": 52.354
-        },
-        "modelExpectedGoals": {
-          "home": 1.697,
-          "away": 1.024
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.86,
-            "homeAgainst": 0.93,
-            "awayFor": 1.29,
-            "awayAgainst": 1.43
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562014",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "387",
-      "home": "Bristol City",
-      "awayId": "715",
-      "away": "Cardiff",
-      "score": {
-        "home": 1,
-        "away": 4
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T12:30:00Z",
-          "home": "Bristol City",
-          "away": "Cardiff",
-          "score": {
-            "home": 1,
-            "away": 4
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 40.591,
-          "draw": 22.851,
-          "away": 36.559,
-          "over15": 84.598,
-          "over25": 64.817,
-          "over35": 42.806,
-          "btts": 65.822
-        },
-        "modelExpectedGoals": {
-          "home": 1.717,
-          "away": 1.621
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.0,
-            "homeAgainst": 1.68,
-            "awayFor": 1.63,
-            "awayAgainst": 2.0
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562016",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "384",
-      "home": "Millwall",
-      "awayId": "348",
-      "away": "Charlton",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T12:30:00Z",
-          "home": "Millwall",
-          "away": "Charlton",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-01-24T12:30:00Z",
-          "home": "Millwall",
-          "away": "Charlton",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 46.308,
-          "draw": 25.418,
-          "away": 28.275,
-          "over15": 74.545,
-          "over25": 49.848,
-          "over35": 27.884,
-          "btts": 53.239
-        },
-        "modelExpectedGoals": {
-          "home": 1.53,
-          "away": 1.138
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.37,
-            "homeAgainst": 1.68,
-            "awayFor": 1.05,
-            "awayAgainst": 1.42
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562022",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "332",
-      "home": "Birmingham",
-      "awayId": "563",
-      "away": "West Ham",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T12:30:00Z",
-          "home": "Birmingham",
-          "away": "West Ham",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 45.871,
-          "draw": 22.841,
-          "away": 31.289,
-          "over15": 83.625,
-          "over25": 63.212,
-          "over35": 41.042,
-          "btts": 64.039
-        },
-        "modelExpectedGoals": {
-          "home": 1.802,
-          "away": 1.456
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.74,
-            "homeAgainst": 1.11,
-            "awayFor": 2.11,
-            "awayAgainst": 1.37
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562023",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "72",
-      "home": "Swansea",
-      "awayId": "1081",
-      "away": "Preston NE",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T12:30:00Z",
-          "home": "Swansea",
-          "away": "Preston NE",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-02-24T19:45:00Z",
-          "home": "Swansea",
-          "away": "Preston NE",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 54.738,
-          "draw": 22.585,
-          "away": 22.677,
-          "over15": 79.888,
-          "over25": 57.386,
-          "over35": 34.982,
-          "btts": 56.986
-        },
-        "modelExpectedGoals": {
-          "home": 1.865,
-          "away": 1.122
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.68,
-            "homeAgainst": 1.26,
-            "awayFor": 1.05,
-            "awayAgainst": 1.74
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562024",
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "346",
-      "home": "Watford",
-      "awayId": "60",
-      "away": "Bolton",
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T12:30:00Z",
-          "home": "Watford",
-          "away": "Bolton",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 34.518,
-          "draw": 25.186,
-          "away": 40.296,
-          "over15": 77.013,
-          "over25": 53.223,
-          "over35": 30.964,
-          "btts": 56.793
-        },
-        "modelExpectedGoals": {
-          "home": 1.34,
-          "away": 1.467
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 0.74,
-            "homeAgainst": 1.58,
-            "awayFor": 1.53,
-            "awayAgainst": 1.89
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564797",
-      "utcDate": "2026-12-19T13:00:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "559",
-      "home": "Sevilla FC",
-      "awayId": "5335",
-      "away": "Santander",
-      "score": {
-        "home": 4,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T13:00:00Z",
-          "home": "Sevilla FC",
-          "away": "Santander",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 50.618,
-          "draw": 21.845,
-          "away": 27.537,
-          "over15": 85.106,
-          "over25": 65.671,
-          "over35": 43.762,
-          "btts": 65.07
-        },
-        "modelExpectedGoals": {
-          "home": 1.971,
-          "away": 1.411
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.57,
-            "homeAgainst": 1.57,
-            "awayFor": 1.6,
-            "awayAgainst": 2.33
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558480",
-      "utcDate": "2026-12-19T14:00:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "471",
-      "home": "Sassuolo",
-      "awayId": "112",
-      "away": "Parma",
-      "score": {
-        "home": 4,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T14:00:00Z",
-          "home": "Sassuolo",
-          "away": "Parma",
-          "score": {
-            "home": 4,
-            "away": 1
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-05-24T13:00:00Z",
-          "home": "Parma",
-          "away": "Sassuolo",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-01-03T14:00:00Z",
-          "home": "Sassuolo",
-          "away": "Parma",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Serie A"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 39.752,
-          "draw": 24.246,
-          "away": 36.002,
-          "over15": 80.184,
-          "over25": 57.83,
-          "over35": 35.425,
-          "btts": 60.427
-        },
-        "modelExpectedGoals": {
-          "home": 1.546,
-          "away": 1.461
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.23,
-            "homeAgainst": 2.38,
-            "awayFor": 0.71,
-            "awayAgainst": 1.86
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "SA",
-            "minimumPlayed": 5,
-            "homePlayed": 13,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "565895",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "719",
-      "home": "Elversberg",
-      "awayId": "7",
-      "away": "HSV",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T14:30:00Z",
-          "home": "Elversberg",
-          "away": "HSV",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Bundesliga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 57.253,
-          "draw": 19.483,
-          "away": 23.264,
-          "over15": 89.266,
-          "over25": 73.117,
-          "over35": 52.658,
-          "btts": 69.367
-        },
-        "modelExpectedGoals": {
-          "home": 2.342,
-          "away": 1.459
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.83,
-            "homeAgainst": 2.17,
-            "awayFor": 1.0,
-            "awayAgainst": 2.08
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "BL1",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 12,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "565896",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "3",
-      "home": "Leverkusen",
-      "awayId": "19",
-      "away": "Frankfurt",
-      "score": {
-        "home": 4,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T14:30:00Z",
-          "home": "Leverkusen",
-          "away": "Frankfurt",
-          "score": {
-            "home": 4,
-            "away": 1
-          },
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2026-01-31T14:30:00Z",
-          "home": "Frankfurt",
-          "away": "Leverkusen",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "competition": "Bundesliga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 59.372,
-          "draw": 18.687,
-          "away": 21.941,
-          "over15": 90.452,
-          "over25": 75.413,
-          "over35": 55.621,
-          "btts": 70.632
-        },
-        "modelExpectedGoals": {
-          "home": 2.472,
-          "away": 1.476
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.42,
-            "homeAgainst": 1.58,
-            "awayFor": 1.67,
-            "awayAgainst": 1.92
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "BL1",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 12,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "565899",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "15",
-      "home": "Mainz",
-      "awayId": "1",
-      "away": "1. FC Köln",
-      "score": {
-        "home": 2,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T14:30:00Z",
-          "home": "Mainz",
-          "away": "1. FC Köln",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2026-01-17T14:30:00Z",
-          "home": "1. FC Köln",
-          "away": "Mainz",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Bundesliga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 44.912,
-          "draw": 22.679,
-          "away": 32.41,
-          "over15": 84.425,
-          "over25": 64.529,
-          "over35": 42.486,
-          "btts": 65.219
-        },
-        "modelExpectedGoals": {
-          "home": 1.811,
-          "away": 1.512
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.0,
-            "homeAgainst": 2.0,
-            "awayFor": 1.33,
-            "awayAgainst": 1.42
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "BL1",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 12,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "565901",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "16",
-      "home": "Augsburg",
-      "awayId": "29",
-      "away": "SC Paderborn",
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T14:30:00Z",
-          "home": "Augsburg",
-          "away": "SC Paderborn",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "competition": "Bundesliga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 57.164,
-          "draw": 21.036,
-          "away": 21.8,
-          "over15": 83.83,
-          "over25": 63.547,
-          "over35": 41.405,
-          "btts": 61.238
-        },
-        "modelExpectedGoals": {
-          "home": 2.067,
-          "away": 1.208
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.42,
-            "homeAgainst": 1.75,
-            "awayFor": 1.33,
-            "awayAgainst": 1.42
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "BL1",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 12,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "560692",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "341",
-      "home": "Leeds United",
-      "awayId": "63",
-      "away": "Fulham",
-      "score": {
-        "home": 3,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Leeds United",
-          "away": "Fulham",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "competition": "Premier League"
-        },
-        {
-          "date": "2026-01-17T15:00:00Z",
-          "home": "Leeds United",
-          "away": "Fulham",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Premier League"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 51.026,
-          "draw": 26.136,
-          "away": 22.838,
-          "over15": 69.29,
-          "over25": 43.19,
-          "over35": 22.257,
-          "btts": 46.323
-        },
-        "modelExpectedGoals": {
-          "home": 1.498,
-          "away": 0.908
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.36,
-            "homeAgainst": 0.86,
-            "awayFor": 1.07,
-            "awayAgainst": 1.29
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "560696",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "65",
-      "home": "Man City",
-      "awayId": "322",
-      "away": "Hull City",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Man City",
-          "away": "Hull City",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Premier League"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 44.823,
-          "draw": 25.305,
-          "away": 29.872,
-          "over15": 75.52,
-          "over25": 51.161,
-          "over35": 29.063,
-          "btts": 54.595
-        },
-        "modelExpectedGoals": {
-          "home": 1.524,
-          "away": 1.197
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.93,
-            "homeAgainst": 1.21,
-            "awayFor": 1.36,
-            "awayAgainst": 1.0
-          },
-          "recentVenueMatchesUsed": {
-            "home": 3,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "560698",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "1044",
-      "home": "Bournemouth",
-      "awayId": "1076",
-      "away": "Coventry City",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Bournemouth",
-          "away": "Coventry City",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Premier League"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 57.575,
-          "draw": 22.534,
-          "away": 19.891,
-          "over15": 77.638,
-          "over25": 54.107,
-          "over35": 31.796,
-          "btts": 53.031
-        },
-        "modelExpectedGoals": {
-          "home": 1.853,
-          "away": 0.991
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.43,
-            "homeAgainst": 1.21,
-            "awayFor": 1.14,
-            "awayAgainst": 1.93
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562013",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "343",
-      "home": "Middlesbrough",
-      "awayId": "325",
-      "away": "Portsmouth",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Middlesbrough",
-          "away": "Portsmouth",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-04-11T14:00:00Z",
-          "home": "Middlesbrough",
-          "away": "Portsmouth",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 50.691,
-          "draw": 25.584,
-          "away": 23.725,
-          "over15": 71.546,
-          "over25": 45.965,
-          "over35": 24.531,
-          "btts": 48.813
-        },
-        "modelExpectedGoals": {
-          "home": 1.544,
-          "away": 0.969
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.84,
-            "homeAgainst": 1.21,
-            "awayFor": 1.16,
-            "awayAgainst": 1.16
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562015",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "68",
-      "home": "Norwich",
-      "awayId": "76",
-      "away": "Wolverhampton",
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Norwich",
-          "away": "Wolverhampton",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 38.888,
-          "draw": 24.869,
-          "away": 36.243,
-          "over15": 78.196,
-          "over25": 54.906,
-          "over35": 32.558,
-          "btts": 58.181
-        },
-        "modelExpectedGoals": {
-          "home": 1.469,
-          "away": 1.41
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.95,
-            "homeAgainst": 1.47,
-            "awayFor": 1.84,
-            "awayAgainst": 1.05
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562017",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "328",
-      "home": "Burnley",
-      "awayId": "70",
-      "away": "Stoke",
-      "score": {
-        "home": 3,
-        "away": 3
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Burnley",
-          "away": "Stoke",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 29.924,
-          "draw": 25.503,
-          "away": 44.573,
-          "over15": 74.917,
-          "over25": 50.346,
-          "over35": 28.329,
-          "btts": 53.981
-        },
-        "modelExpectedGoals": {
-          "home": 1.185,
-          "away": 1.503
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.37,
-            "homeAgainst": 1.89,
-            "awayFor": 1.47,
-            "awayAgainst": 1.05
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562018",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "342",
-      "home": "Derby County",
-      "awayId": "1126",
-      "away": "Lincoln City",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Derby County",
-          "away": "Lincoln City",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 44.278,
-          "draw": 24.869,
-          "away": 30.853,
-          "over15": 77.212,
-          "over25": 53.504,
-          "over35": 31.227,
-          "btts": 56.569
-        },
-        "modelExpectedGoals": {
-          "home": 1.558,
-          "away": 1.26
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 0.79,
-            "homeAgainst": 1.89,
-            "awayFor": 0.89,
-            "awayAgainst": 1.79
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562019",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "404",
-      "home": "Wrexham",
-      "awayId": "69",
-      "away": "QPR",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Wrexham",
-          "away": "QPR",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-01-24T15:00:00Z",
-          "home": "QPR",
-          "away": "Wrexham",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 43.617,
-          "draw": 27.511,
-          "away": 28.873,
-          "over15": 68.349,
-          "over25": 42.068,
-          "over35": 21.365,
-          "btts": 47.351
-        },
-        "modelExpectedGoals": {
-          "home": 1.333,
-          "away": 1.03
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.16,
-            "homeAgainst": 1.16,
-            "awayFor": 1.42,
-            "awayAgainst": 1.11
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "562020",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 22,
-      "homeId": "340",
-      "home": "Southampton",
-      "awayId": "59",
-      "away": "Blackburn",
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "home": "Southampton",
-          "away": "Blackburn",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-04-14T19:00:00Z",
-          "home": "Southampton",
-          "away": "Blackburn",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "competition": "Championship"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 58.574,
-          "draw": 21.856,
-          "away": 19.571,
-          "over15": 79.379,
-          "over25": 56.63,
-          "over35": 34.233,
-          "btts": 54.733
-        },
-        "modelExpectedGoals": {
-          "home": 1.932,
-          "away": 1.022
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.84,
-            "homeAgainst": 1.05,
-            "awayFor": 1.42,
-            "awayAgainst": 1.47
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "ELC",
-            "minimumPlayed": 5,
-            "homePlayed": 19,
-            "awayPlayed": 19,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564791",
-      "utcDate": "2026-12-19T15:15:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "95",
-      "home": "Valencia",
-      "awayId": "80",
-      "away": "Espanyol",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:15:00Z",
-          "home": "Valencia",
-          "away": "Espanyol",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2026-01-24T15:15:00Z",
-          "home": "Valencia",
-          "away": "Espanyol",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 29.254,
-          "draw": 28.224,
-          "away": 42.522,
-          "over15": 66.33,
-          "over25": 39.728,
-          "over35": 19.556,
-          "btts": 45.575
-        },
-        "modelExpectedGoals": {
-          "home": 1.003,
-          "away": 1.272
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 0.87,
-            "homeAgainst": 1.4,
-            "awayFor": 1.07,
-            "awayAgainst": 1.07
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558800",
-      "utcDate": "2026-12-19T15:30:00Z",
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "competitionCode": "DED",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "670",
-      "home": "Excelsior",
-      "awayId": "682",
-      "away": "AZ",
-      "score": {
-        "home": 1,
-        "away": 3
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T15:30:00Z",
-          "home": "Excelsior",
-          "away": "AZ",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2026-02-14T17:45:00Z",
-          "home": "Excelsior",
-          "away": "AZ",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2026-01-21T17:45:00Z",
-          "home": "AZ",
-          "away": "Excelsior",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Eredivisie"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 23.397,
-          "draw": 20.732,
-          "away": 55.871,
-          "over15": 85.909,
-          "over25": 67.041,
-          "over35": 45.323,
-          "btts": 64.666
-        },
-        "modelExpectedGoals": {
-          "home": 1.324,
-          "away": 2.129
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.43,
-            "homeAgainst": 2.21,
-            "awayFor": 2.07,
-            "awayAgainst": 1.33
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "DED",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558479",
-      "utcDate": "2026-12-19T17:00:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "98",
-      "home": "Milan",
-      "awayId": "7397",
-      "away": "Como 1907",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T17:00:00Z",
-          "home": "Milan",
-          "away": "Como 1907",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-02-18T19:45:00Z",
-          "home": "Milan",
-          "away": "Como 1907",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-01-15T19:45:00Z",
-          "home": "Como 1907",
-          "away": "Milan",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "competition": "Serie A"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 51.99,
-          "draw": 22.941,
-          "away": 25.068,
-          "over15": 80.472,
-          "over25": 58.263,
-          "over35": 35.861,
-          "btts": 58.643
-        },
-        "modelExpectedGoals": {
-          "home": 1.825,
-          "away": 1.201
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.14,
-            "homeAgainst": 1.0,
-            "awayFor": 1.64,
-            "awayAgainst": 0.86
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 4
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "SA",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "560700",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "64",
-      "home": "Liverpool",
-      "awayId": "73",
-      "away": "Tottenham",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T17:30:00Z",
-          "home": "Liverpool",
-          "away": "Tottenham",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Premier League"
-        },
-        {
-          "date": "2026-03-15T16:30:00Z",
-          "home": "Liverpool",
-          "away": "Tottenham",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Premier League"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 43.515,
-          "draw": 27.727,
-          "away": 28.757,
-          "over15": 67.654,
-          "over25": 41.252,
-          "over35": 20.726,
-          "btts": 46.685
-        },
-        "modelExpectedGoals": {
-          "home": 1.317,
-          "away": 1.015
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.5,
-            "homeAgainst": 1.07,
-            "awayFor": 1.14,
-            "awayAgainst": 0.93
-          },
-          "recentVenueMatchesUsed": {
-            "home": 4,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564792",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "79",
-      "home": "Osasuna",
-      "awayId": "94",
-      "away": "Villarreal",
-      "score": {
-        "home": 1,
-        "away": 3
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T17:30:00Z",
-          "home": "Osasuna",
-          "away": "Villarreal",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2026-01-31T15:15:00Z",
-          "home": "Osasuna",
-          "away": "Villarreal",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 37.614,
-          "draw": 25.429,
-          "away": 36.957,
-          "over15": 76.403,
-          "over25": 52.373,
-          "over35": 30.174,
-          "btts": 56.229
-        },
-        "modelExpectedGoals": {
-          "home": 1.393,
-          "away": 1.379
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.07,
-            "homeAgainst": 1.6,
-            "awayFor": 1.6,
-            "awayAgainst": 1.33
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 3
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "565898",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "homeId": "721",
-      "home": "RB Leipzig",
-      "awayId": "4",
-      "away": "Dortmund",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T17:30:00Z",
-          "home": "RB Leipzig",
-          "away": "Dortmund",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2026-02-21T17:30:00Z",
-          "home": "RB Leipzig",
-          "away": "Dortmund",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "competition": "Bundesliga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 47.23,
-          "draw": 21.974,
-          "away": 30.796,
-          "over15": 86.032,
-          "over25": 67.255,
-          "over35": 45.57,
-          "btts": 67.04
-        },
-        "modelExpectedGoals": {
-          "home": 1.933,
-          "away": 1.532
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.92,
-            "homeAgainst": 1.58,
-            "awayFor": 1.58,
-            "awayAgainst": 0.75
-          },
-          "recentVenueMatchesUsed": {
-            "home": 3,
-            "away": 3
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "BL1",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 12,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558793",
-      "utcDate": "2026-12-19T17:45:00Z",
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "competitionCode": "DED",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "1920",
-      "home": "Sittard",
-      "awayId": "6806",
-      "away": "Sparta",
-      "score": {
-        "home": 1,
-        "away": 2
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T17:45:00Z",
-          "home": "Sittard",
-          "away": "Sparta",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2026-02-07T20:00:00Z",
-          "home": "Sittard",
-          "away": "Sparta",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "competition": "Eredivisie"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 52.028,
-          "draw": 21.087,
-          "away": 26.884,
-          "over15": 86.958,
-          "over25": 68.878,
-          "over35": 47.468,
-          "btts": 67.344
-        },
-        "modelExpectedGoals": {
-          "home": 2.089,
-          "away": 1.464
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.47,
-            "homeAgainst": 1.47,
-            "awayFor": 1.6,
-            "awayAgainst": 2.6
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "DED",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567388",
-      "utcDate": "2026-12-19T18:00:00Z",
-      "status": "FINISHED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 15,
-      "homeId": "7822",
-      "home": "Alverca",
-      "awayId": "5533",
-      "away": "Gil Vicente",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T18:00:00Z",
-          "home": "Alverca",
-          "away": "Gil Vicente",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-03-14T18:00:00Z",
-          "home": "Gil Vicente",
-          "away": "Alverca",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 34.537,
-          "draw": 29.27,
-          "away": 36.192,
-          "over15": 64.101,
-          "over25": 37.244,
-          "over35": 17.711,
-          "btts": 44.096
-        },
-        "modelExpectedGoals": {
-          "home": 1.075,
-          "away": 1.107
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.33,
-            "homeAgainst": 1.33,
-            "awayFor": 1.08,
-            "awayAgainst": 0.77
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 12,
-            "awayPlayed": 13,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558481",
-      "utcDate": "2026-12-19T19:45:00Z",
-      "status": "FINISHED",
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 16,
-      "homeId": "100",
-      "home": "Roma",
-      "awayId": "109",
-      "away": "Juventus",
-      "score": {
-        "home": 0,
-        "away": 3
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T19:45:00Z",
-          "home": "Roma",
-          "away": "Juventus",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-03-01T19:45:00Z",
-          "home": "Roma",
-          "away": "Juventus",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "competition": "Serie A"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 66.726,
-          "draw": 18.177,
-          "away": 15.097,
-          "over15": 85.216,
-          "over25": 65.855,
-          "over35": 43.968,
-          "btts": 58.384
-        },
-        "modelExpectedGoals": {
-          "home": 2.356,
-          "away": 1.036
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.86,
-            "homeAgainst": 0.86,
-            "awayFor": 1.64,
-            "awayAgainst": 1.07
-          },
-          "recentVenueMatchesUsed": {
-            "home": 4,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "SA",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 14,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "564793",
-      "utcDate": "2026-12-19T20:00:00Z",
-      "status": "FINISHED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "81",
-      "home": "Barça",
-      "awayId": "92",
-      "away": "Real Sociedad",
-      "score": {
-        "home": 3,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T20:00:00Z",
-          "home": "Barça",
-          "away": "Real Sociedad",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2026-01-18T20:00:00Z",
-          "home": "Real Sociedad",
-          "away": "Barça",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Primera Division"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 3,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 73.993,
-          "draw": 13.472,
-          "away": 12.535,
-          "over15": 94.475,
-          "over25": 83.969,
-          "over35": 67.772,
-          "btts": 71.696
-        },
-        "modelExpectedGoals": {
-          "home": 3.256,
-          "away": 1.37
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 3.88,
-            "homeAgainst": 1.12,
-            "awayFor": 1.62,
-            "awayAgainst": 2.12
-          },
-          "recentVenueMatchesUsed": {
-            "home": 4,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 16,
-            "awayPlayed": 16,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "558799",
-      "utcDate": "2026-12-19T20:00:00Z",
-      "status": "FINISHED",
-      "competition": "Eredivisie",
-      "competitionCode": "DED",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 17,
-      "homeId": "676",
-      "home": "Utrecht",
-      "awayId": "673",
-      "away": "Heerenveen",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T20:00:00Z",
-          "home": "Utrecht",
-          "away": "Heerenveen",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2026-02-01T15:45:00Z",
-          "home": "Heerenveen",
-          "away": "Utrecht",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Eredivisie"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 27.649,
-          "draw": 19.638,
-          "away": 52.714,
-          "over15": 91.141,
-          "over25": 76.79,
-          "over35": 57.455,
-          "btts": 73.779
-        },
-        "modelExpectedGoals": {
-          "home": 1.69,
-          "away": 2.352
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.8,
-            "homeAgainst": 2.93,
-            "awayFor": 2.07,
-            "awayAgainst": 1.27
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "DED",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567391",
-      "utcDate": "2026-12-19T20:30:00Z",
-      "status": "FINISHED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 15,
-      "homeId": "712",
-      "home": "Arouca",
-      "awayId": "6618",
-      "away": "Casa Pia",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-12-19T20:30:00Z",
-          "home": "Arouca",
-          "away": "Casa Pia",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-02-14T15:30:00Z",
-          "home": "Casa Pia",
-          "away": "Arouca",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-07T10:26:47.425503+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 51.117,
-          "draw": 27.494,
-          "away": 21.389,
-          "over15": 64.328,
-          "over25": 37.492,
-          "over35": 17.892,
-          "btts": 41.284
-        },
-        "modelExpectedGoals": {
-          "home": 1.395,
-          "away": 0.796
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.15,
-            "homeAgainst": 0.85,
-            "awayFor": 0.69,
-            "awayAgainst": 1.77
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 13,
-            "awayPlayed": 13,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
       "id": "558798",
       "utcDate": "2026-12-20T11:15:00Z",
       "status": "FINISHED",
@@ -84714,6 +81819,16 @@
       },
       "h2hRecent": [
         {
+          "date": "2026-12-22T20:45:00Z",
+          "home": "Sporting CP",
+          "away": "Estoril Praia",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        },
+        {
           "date": "2026-02-27T20:45:00Z",
           "home": "Sporting CP",
           "away": "Estoril Praia",
@@ -84773,9 +81888,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-23T03:04:34.007828+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560702",
@@ -90622,16 +87735,6 @@
             "away": 0
           },
           "competition": "Premier League"
-        },
-        {
-          "date": "2025-12-22T20:00:00Z",
-          "home": "Fulham",
-          "away": "Nottingham",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Premier League"
         }
       ],
       "dataCoverage": {
@@ -95820,74 +92923,6 @@
       }
     },
     {
-      "id": "564817",
-      "utcDate": "2027-01-09T17:30:00Z",
-      "status": "TIMED",
-      "competition": "Primera Division",
-      "competitionCode": "PD",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "95",
-      "home": "Valencia",
-      "awayId": "84",
-      "away": "Málaga",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [],
-      "dataCoverage": {
-        "h2h": false
-      },
-      "h2hStatus": "team_mapping_unavailable",
-      "prediction": {
-        "createdAt": "2026-12-10T00:59:17.684051+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 52.615,
-          "draw": 23.492,
-          "away": 23.893,
-          "over15": 78.019,
-          "over25": 54.65,
-          "over35": 32.313,
-          "btts": 55.456
-        },
-        "modelExpectedGoals": {
-          "home": 1.759,
-          "away": 1.108
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 0.87,
-            "homeAgainst": 1.4,
-            "awayFor": 0.87,
-            "awayAgainst": 2.27
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PD",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
       "id": "565907",
       "utcDate": "2027-01-09T17:30:00Z",
       "status": "TIMED",
@@ -97398,6 +94433,74 @@
           "recentVenueMatchesUsed": {
             "home": 5,
             "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PD",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "564817",
+      "utcDate": "2027-01-10T15:15:00Z",
+      "status": "TIMED",
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "95",
+      "home": "Valencia",
+      "awayId": "84",
+      "away": "Málaga",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-10T00:59:17.684051+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 52.615,
+          "draw": 23.492,
+          "away": 23.893,
+          "over15": 78.019,
+          "over25": 54.65,
+          "over35": 32.313,
+          "btts": 55.456
+        },
+        "modelExpectedGoals": {
+          "home": 1.759,
+          "away": 1.108
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.87,
+            "homeAgainst": 1.4,
+            "awayFor": 0.87,
+            "awayAgainst": 2.27
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
           },
           "recentFormWeight": 0.3,
           "dataQuality": {
@@ -99650,16 +96753,6 @@
           "score": {
             "home": 1,
             "away": 0
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-12-22T18:45:00Z",
-          "home": "Alverca",
-          "away": "Porto",
-          "score": {
-            "home": 0,
-            "away": 3
           },
           "competition": "Primeira Liga"
         }
@@ -107114,6 +104207,454 @@
             "minimumPlayed": 3,
             "homePlayed": 6,
             "awayPlayed": 6,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "558770",
+      "utcDate": "2027-01-22T19:00:00Z",
+      "status": "TIMED",
+      "competition": "Eredivisie",
+      "competitionCode": "DED",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 20,
+      "homeId": "670",
+      "home": "Excelsior",
+      "awayId": "1920",
+      "away": "Sittard",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-10-25T11:15:00Z",
+          "home": "Sittard",
+          "away": "Excelsior",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Eredivisie"
+        },
+        {
+          "date": "2026-02-20T19:00:00Z",
+          "home": "Sittard",
+          "away": "Excelsior",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "competition": "Eredivisie"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-23T03:43:16.061668+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 30.695,
+          "draw": 23.875,
+          "away": 45.43,
+          "over15": 80.268,
+          "over25": 57.955,
+          "over35": 35.552,
+          "btts": 59.934
+        },
+        "modelExpectedGoals": {
+          "home": 1.338,
+          "away": 1.675
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.44,
+            "homeAgainst": 2.12,
+            "awayFor": 1.35,
+            "awayAgainst": 1.47
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "DED",
+            "minimumPlayed": 5,
+            "homePlayed": 16,
+            "awayPlayed": 17,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "565929",
+      "utcDate": "2027-01-22T19:30:00Z",
+      "status": "TIMED",
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 18,
+      "homeId": "12",
+      "home": "Bremen",
+      "awayId": "17",
+      "away": "Freiburg",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-30T13:30:00Z",
+          "home": "Freiburg",
+          "away": "Bremen",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "competition": "Bundesliga"
+        },
+        {
+          "date": "2026-02-07T14:30:00Z",
+          "home": "Freiburg",
+          "away": "Bremen",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Bundesliga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-23T03:43:16.061668+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 31.46,
+          "draw": 21.982,
+          "away": 46.558,
+          "over15": 86.214,
+          "over25": 67.572,
+          "over35": 45.936,
+          "btts": 67.4
+        },
+        "modelExpectedGoals": {
+          "home": 1.556,
+          "away": 1.925
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.79,
+            "homeAgainst": 1.79,
+            "awayFor": 2.14,
+            "awayAgainst": 1.07
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "BL1",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "558435",
+      "utcDate": "2027-01-22T19:45:00Z",
+      "status": "TIMED",
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 21,
+      "homeId": "103",
+      "home": "Bologna",
+      "awayId": "102",
+      "away": "Atalanta",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-31T18:45:00Z",
+          "home": "Atalanta",
+          "away": "Bologna",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Serie A"
+        },
+        {
+          "date": "2026-05-17T16:00:00Z",
+          "home": "Atalanta",
+          "away": "Bologna",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "competition": "Serie A"
+        },
+        {
+          "date": "2026-01-07T17:30:00Z",
+          "home": "Bologna",
+          "away": "Atalanta",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "competition": "Serie A"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-23T03:43:16.061668+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 42.924,
+          "draw": 24.005,
+          "away": 33.071,
+          "over15": 80.508,
+          "over25": 58.319,
+          "over35": 35.917,
+          "btts": 60.566
+        },
+        "modelExpectedGoals": {
+          "home": 1.627,
+          "away": 1.402
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.38,
+            "homeAgainst": 1.12,
+            "awayFor": 1.88,
+            "awayAgainst": 1.81
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "SA",
+            "minimumPlayed": 5,
+            "homePlayed": 16,
+            "awayPlayed": 16,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "559572",
+      "utcDate": "2027-01-22T19:45:00Z",
+      "status": "TIMED",
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 17,
+      "homeId": "531",
+      "home": "Troyes",
+      "awayId": "548",
+      "away": "Monaco",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [],
+      "dataCoverage": {
+        "h2h": false
+      },
+      "h2hStatus": "team_mapping_unavailable",
+      "prediction": {
+        "createdAt": "2026-12-23T03:43:16.061668+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 36.326,
+          "draw": 24.167,
+          "away": 39.507,
+          "over15": 80.46,
+          "over25": 58.245,
+          "over35": 35.843,
+          "btts": 60.76
+        },
+        "modelExpectedGoals": {
+          "home": 1.476,
+          "away": 1.549
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.93,
+            "homeAgainst": 1.71,
+            "awayFor": 1.5,
+            "awayAgainst": 1.29
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "FL1",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "562074",
+      "utcDate": "2027-01-22T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 27,
+      "homeId": "1081",
+      "home": "Preston NE",
+      "awayId": "70",
+      "away": "Stoke",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-10-31T12:30:00Z",
+          "home": "Stoke",
+          "away": "Preston NE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "competition": "Championship"
+        },
+        {
+          "date": "2026-03-20T20:00:00Z",
+          "home": "Preston NE",
+          "away": "Stoke",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-12-26T15:00:00Z",
+          "home": "Stoke",
+          "away": "Preston NE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "competition": "Championship"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-23T03:43:16.061668+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 31.502,
+          "draw": 25.239,
+          "away": 43.259,
+          "over15": 76.234,
+          "over25": 52.139,
+          "over35": 29.957,
+          "btts": 55.627
+        },
+        "modelExpectedGoals": {
+          "home": 1.252,
+          "away": 1.51
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.0,
+            "homeAgainst": 1.73,
+            "awayFor": 1.45,
+            "awayAgainst": 1.14
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "ELC",
+            "minimumPlayed": 5,
+            "homePlayed": 22,
+            "awayPlayed": 22,
             "missingFields": [],
             "reason": null
           },
@@ -122855,12 +120396,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-23T03:04:34.007828+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 31,
-    "knownFixturesUpdated": 1,
-    "mode": "results_only"
-  }
+  ]
 }

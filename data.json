@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T22:55:58.100601+00:00",
+  "updatedAt": "2026-12-23T03:04:34.007828+00:00",
   "dateRange": {
     "historyFrom": "2025-12-22",
     "from": "2026-12-19",
@@ -84698,7 +84698,7 @@
     {
       "id": "567385",
       "utcDate": "2026-12-22T20:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -84774,7 +84774,7 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-22T22:55:58.100601+00:00",
+      "resultUpdatedAt": "2026-12-23T03:04:34.007828+00:00",
       "resultSource": "football-data.org"
     },
     {
@@ -107124,6 +107124,68 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "567385",
+      "utcDate": "2026-12-22T20:45:00Z",
+      "competition": "Primeira Liga",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 71.267,
+          "draw": 17.263,
+          "away": 11.47,
+          "over15": 82.351,
+          "over25": 61.167,
+          "over35": 38.851,
+          "btts": 50.644
+        },
+        "modelExpectedGoals": {
+          "home": 2.338,
+          "away": 0.822
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.08,
+            "homeAgainst": 1.15,
+            "awayFor": 0.5,
+            "awayAgainst": 1.92
+          },
+          "recentVenueMatchesUsed": {
+            "home": 3,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 12,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 3,
+        "away": 1
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-23T03:04:34.007828+00:00"
+    },
+    {
       "matchId": "567384",
       "utcDate": "2026-12-22T18:45:00Z",
       "competition": "Primeira Liga",
@@ -122795,9 +122857,9 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-22T22:55:58.100601+00:00",
+    "checkedAt": "2026-12-23T03:04:34.007828+00:00",
     "provider": "football-data.org",
-    "providerFixturesReturned": 64,
+    "providerFixturesReturned": 31,
     "knownFixturesUpdated": 1,
     "mode": "results_only"
   }

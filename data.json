@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-26T17:16:52.294978+00:00",
+  "updatedAt": "2026-12-26T18:28:26.872821+00:00",
   "dateRange": {
     "historyFrom": "2025-12-26",
     "from": "2026-12-23",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 23,
         "errors": 2
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -80638,7 +80643,7 @@
     {
       "id": "560710",
       "utcDate": "2026-12-26T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -80649,8 +80654,8 @@
       "awayId": "64",
       "away": "Liverpool",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80701,7 +80706,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-26T18:28:26.872821+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560707",
@@ -124965,5 +124972,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-26T18:28:26.872821+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 19,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

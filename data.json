@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-26T11:58:56.846974+00:00",
+  "updatedAt": "2026-12-26T13:47:01.324403+00:00",
   "dateRange": {
     "historyFrom": "2025-12-26",
     "from": "2026-12-23",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -79173,7 +79178,7 @@
     {
       "id": "560702",
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -79184,8 +79189,8 @@
       "awayId": "341",
       "away": "Leeds United",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -79248,12 +79253,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-26T13:47:01.324403+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562025",
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79264,8 +79271,8 @@
       "awayId": "328",
       "away": "Burnley",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -79316,12 +79323,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-26T13:47:01.324403+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562026",
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -79332,8 +79341,8 @@
       "awayId": "343",
       "away": "Middlesbrough",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -79396,7 +79405,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-26T13:47:01.324403+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560705",
@@ -123734,5 +123745,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-26T13:47:01.324403+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 19,
+    "knownFixturesUpdated": 3,
+    "mode": "results_only"
+  }
 }

@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 23,
         "errors": 2
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {

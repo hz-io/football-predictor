@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27T12:11:32.626419+00:00",
+  "updatedAt": "2026-12-27T14:53:10.755517+00:00",
   "dateRange": {
     "historyFrom": "2025-12-27",
     "from": "2026-12-24",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -80813,7 +80818,7 @@
     {
       "id": "560706",
       "utcDate": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -80824,8 +80829,8 @@
       "awayId": "61",
       "away": "Chelsea",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80876,7 +80881,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-27T14:53:10.755517+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567395",
@@ -125766,5 +125773,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-27T14:53:10.755517+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 23,
+    "knownFixturesUpdated": 1,
+    "mode": "results_only"
+  }
 }

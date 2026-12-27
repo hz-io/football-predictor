@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27T14:53:10.755517+00:00",
+  "updatedAt": "2026-12-27T19:23:56.543151+00:00",
   "dateRange": {
     "historyFrom": "2025-12-27",
     "from": "2026-12-24",
@@ -80818,7 +80818,7 @@
     {
       "id": "560706",
       "utcDate": "2026-12-27T14:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -80829,8 +80829,8 @@
       "awayId": "61",
       "away": "Chelsea",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 3
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -80882,13 +80882,13 @@
           "realXG": "unavailable"
         }
       },
-      "resultUpdatedAt": "2026-12-27T14:53:10.755517+00:00",
+      "resultUpdatedAt": "2026-12-27T19:23:56.543151+00:00",
       "resultSource": "football-data.org"
     },
     {
       "id": "567395",
       "utcDate": "2026-12-27T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -80899,8 +80899,8 @@
       "awayId": "9136",
       "away": "Amadora",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -80963,12 +80963,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-27T19:23:56.543151+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560703",
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -80979,8 +80981,8 @@
       "awayId": "351",
       "away": "Nottingham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -81043,12 +81045,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-27T19:23:56.543151+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560704",
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81059,8 +81063,8 @@
       "awayId": "57",
       "away": "Arsenal",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -81123,7 +81127,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-27T19:23:56.543151+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567399",
@@ -108864,6 +108870,192 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "560703",
+      "utcDate": "2026-12-27T16:30:00Z",
+      "competition": "Premier League",
+      "home": "Man United",
+      "away": "Nottingham",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 39.087,
+          "draw": 24.215,
+          "away": 36.698,
+          "over15": 80.329,
+          "over25": 58.048,
+          "over35": 35.644,
+          "btts": 60.62
+        },
+        "modelExpectedGoals": {
+          "home": 1.535,
+          "away": 1.481
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.29,
+            "homeAgainst": 2.14,
+            "awayFor": 0.93,
+            "awayAgainst": 1.29
+          },
+          "recentVenueMatchesUsed": {
+            "home": 4,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 2,
+        "away": 0
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-27T19:23:56.543151+00:00"
+    },
+    {
+      "matchId": "567395",
+      "utcDate": "2026-12-27T15:30:00Z",
+      "competition": "Primeira Liga",
+      "home": "Santa Clara",
+      "away": "Amadora",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 51.063,
+          "draw": 23.669,
+          "away": 25.268,
+          "over15": 78.375,
+          "over25": 55.163,
+          "over35": 32.805,
+          "btts": 56.372
+        },
+        "modelExpectedGoals": {
+          "home": 1.737,
+          "away": 1.152
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.54,
+            "homeAgainst": 0.77,
+            "awayFor": 1.46,
+            "awayAgainst": 1.77
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 13,
+            "awayPlayed": 13,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 4,
+        "away": 0
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-27T19:23:56.543151+00:00"
+    },
+    {
+      "matchId": "560706",
+      "utcDate": "2026-12-27T14:00:00Z",
+      "competition": "Premier League",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 41.789,
+          "draw": 22.799,
+          "away": 35.412,
+          "over15": 84.637,
+          "over25": 64.882,
+          "over35": 42.879,
+          "btts": 65.807
+        },
+        "modelExpectedGoals": {
+          "home": 1.747,
+          "away": 1.595
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.14,
+            "homeAgainst": 1.93,
+            "awayFor": 1.93,
+            "awayAgainst": 1.71
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 1,
+        "away": 3
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-27T19:23:56.543151+00:00"
+    },
+    {
       "matchId": "560707",
       "utcDate": "2026-12-26T20:00:00Z",
       "competition": "Premier League",
@@ -125775,10 +125967,10 @@
     }
   ],
   "resultRefresh": {
-    "checkedAt": "2026-12-27T14:53:10.755517+00:00",
+    "checkedAt": "2026-12-27T19:23:56.543151+00:00",
     "provider": "football-data.org",
     "providerFixturesReturned": 23,
-    "knownFixturesUpdated": 1,
+    "knownFixturesUpdated": 4,
     "mode": "results_only"
   }
 }

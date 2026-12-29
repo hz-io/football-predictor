@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T14:02:11.176552+00:00",
+  "updatedAt": "2026-12-29T19:04:51.019487+00:00",
   "dateRange": {
     "historyFrom": "2025-12-29",
     "from": "2026-12-26",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -81423,7 +81428,7 @@
     {
       "id": "562044",
       "utcDate": "2026-12-29T18:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -81434,8 +81439,8 @@
       "awayId": "59",
       "away": "Blackburn",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -81508,12 +81513,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-29T19:04:51.019487+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567393",
       "utcDate": "2026-12-29T18:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -81524,8 +81531,8 @@
       "awayId": "5531",
       "away": "Famalicão",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -81588,7 +81595,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-29T19:04:51.019487+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560716",
@@ -127788,5 +127797,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-29T19:04:51.019487+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 43,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }

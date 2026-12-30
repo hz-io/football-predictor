@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-30T21:16:05.773071+00:00",
+  "updatedAt": "2026-12-30T23:00:02.213281+00:00",
   "dateRange": {
     "historyFrom": "2025-12-30",
     "from": "2026-12-27",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -185,7 +180,7 @@
     "teamsWithHomeAwayForm": 251,
     "teamsWithInjuryData": 0,
     "teamsWithInjuryChecks": 0,
-    "matchesWithH2H": 294,
+    "matchesWithH2H": 296,
     "matchesWithH2HChecked": 0,
     "matchesWithH2HAttempts": 0,
     "matchesWithH2HLocalChecked": 367
@@ -214,16 +209,16 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 1,
-      "leaguePoints": 38,
-      "played": 17,
-      "gfAvg": 1.71,
-      "gaAvg": 0.88,
+      "leaguePoints": 41,
+      "played": 18,
+      "gfAvg": 1.72,
+      "gaAvg": 0.89,
       "last5": [
-        "D",
         "L",
         "W",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "homeLast5": [
         "D",
@@ -233,17 +228,17 @@
         "W"
       ],
       "awayLast5": [
-        "W",
         "D",
         "D",
         "D",
-        "D"
+        "D",
+        "W"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Fulham",
+        "date": "2027-01-02",
+        "opponent": "Ipswich Town",
         "comp": "Premier League",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -262,10 +257,10 @@
           "competitionCode": "PL",
           "competitionName": "Premier League",
           "rank": 1,
-          "points": 38,
-          "played": 17,
-          "gfAvg": 1.71,
-          "gaAvg": 0.88
+          "points": 41,
+          "played": 18,
+          "gfAvg": 1.72,
+          "gaAvg": 0.89
         },
         "CL": {
           "competitionCode": "CL",
@@ -278,22 +273,6 @@
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-06",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Tottenham",
-          "opponentId": "73",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560672"
-        },
         {
           "date": "2026-12-09",
           "result": "L",
@@ -357,6 +336,22 @@
           "goalsFor": 1,
           "goalsAgainst": 1,
           "matchId": "560704"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Fulham",
+          "opponentId": "63",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560712"
         }
       ],
       "homeLast5Details": [
@@ -443,22 +438,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-11-04",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Slavia Praha",
-          "opponentId": "930",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "575389"
-        },
-        {
           "date": "2026-11-21",
           "result": "D",
           "venue": "Away",
@@ -521,15 +500,31 @@
           "goalsFor": 1,
           "goalsAgainst": 1,
           "matchId": "560704"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Fulham",
+          "opponentId": "63",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560712"
         }
       ],
       "last5ByCompetition": {
         "PL": [
           "D",
+          "W",
+          "W",
           "D",
-          "W",
-          "W",
-          "D"
+          "W"
         ],
         "CL": [
           "W",
@@ -557,11 +552,11 @@
       },
       "awayLast5ByCompetition": {
         "PL": [
-          "W",
           "D",
           "D",
           "D",
-          "D"
+          "D",
+          "W"
         ],
         "CL": [
           "D",
@@ -1270,12 +1265,376 @@
         ]
       }
     },
+    "64": {
+      "id": "64",
+      "name": "Liverpool",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 4,
+      "leaguePoints": 33,
+      "played": 18,
+      "gfAvg": 1.61,
+      "gaAvg": 1.06,
+      "last5": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "W"
+      ],
+      "homeLast5": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "W"
+      ],
+      "awayLast5": [
+        "W",
+        "D",
+        "L",
+        "D",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2027-01-02",
+        "opponent": "Coventry City",
+        "comp": "Premier League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": true,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "PL": {
+          "competitionCode": "PL",
+          "competitionName": "Premier League",
+          "rank": 4,
+          "points": 33,
+          "played": 18,
+          "gfAvg": 1.61,
+          "gaAvg": 1.06
+        },
+        "CL": {
+          "competitionCode": "CL",
+          "competitionName": "UEFA Champions League",
+          "rank": 7,
+          "points": 12,
+          "played": 6,
+          "gfAvg": 3.0,
+          "gaAvg": 2.0
+        }
+      },
+      "last5Details": [
+        {
+          "date": "2026-12-09",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Porto",
+          "opponentId": "503",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "575295"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "560690"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Tottenham",
+          "opponentId": "73",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560700"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Hull City",
+          "opponentId": "322",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560710"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "goalsFor": 5,
+          "goalsAgainst": 2,
+          "matchId": "560714"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-11-22",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 4,
+            "away": 0
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "matchId": "560645"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Sunderland",
+          "opponentId": "71",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560663"
+        },
+        {
+          "date": "2026-12-09",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Porto",
+          "opponentId": "503",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "575295"
+        },
+        {
+          "date": "2026-12-12",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "560690"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Tottenham",
+          "opponentId": "73",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560700"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-11-25",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Club Brugge",
+          "opponentId": "851",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "matchId": "575409"
+        },
+        {
+          "date": "2026-11-29",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Everton",
+          "opponentId": "62",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560656"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "560676"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Hull City",
+          "opponentId": "322",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560710"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "goalsFor": 5,
+          "goalsAgainst": 2,
+          "matchId": "560714"
+        }
+      ],
+      "last5ByCompetition": {
+        "PL": [
+          "L",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "CL": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "PL": [
+          "L",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "CL": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "L"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "PL": [
+          "W",
+          "D",
+          "L",
+          "D",
+          "W"
+        ],
+        "CL": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      }
+    },
     "341": {
       "id": "341",
       "name": "Leeds United",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 4,
+      "leagueRank": 5,
       "leaguePoints": 30,
       "played": 18,
       "gfAvg": 1.5,
@@ -1323,7 +1682,7 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 4,
+          "rank": 5,
           "points": 30,
           "played": 18,
           "gfAvg": 1.5,
@@ -1604,404 +1963,40 @@
         ]
       }
     },
-    "64": {
-      "id": "64",
-      "name": "Liverpool",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 5,
-      "leaguePoints": 30,
-      "played": 17,
-      "gfAvg": 1.41,
-      "gaAvg": 1.0,
-      "last5": [
-        "L",
-        "L",
-        "D",
-        "W",
-        "D"
-      ],
-      "homeLast5": [
-        "W",
-        "W",
-        "L",
-        "D",
-        "W"
-      ],
-      "awayLast5": [
-        "W",
-        "W",
-        "D",
-        "L",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Aston Villa",
-        "comp": "Premier League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": true,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "PL": {
-          "competitionCode": "PL",
-          "competitionName": "Premier League",
-          "rank": 5,
-          "points": 30,
-          "played": 17,
-          "gfAvg": 1.41,
-          "gaAvg": 1.0
-        },
-        "CL": {
-          "competitionCode": "CL",
-          "competitionName": "UEFA Champions League",
-          "rank": 7,
-          "points": 12,
-          "played": 6,
-          "gfAvg": 3.0,
-          "gaAvg": 2.0
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-12-05",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 3,
-          "matchId": "560676"
-        },
-        {
-          "date": "2026-12-09",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Porto",
-          "opponentId": "503",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "575295"
-        },
-        {
-          "date": "2026-12-12",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Leeds United",
-          "opponentId": "341",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560690"
-        },
-        {
-          "date": "2026-12-19",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Tottenham",
-          "opponentId": "73",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560700"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560710"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-11-22",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 0,
-          "matchId": "560645"
-        },
-        {
-          "date": "2026-12-02",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Sunderland",
-          "opponentId": "71",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560663"
-        },
-        {
-          "date": "2026-12-09",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Porto",
-          "opponentId": "503",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "575295"
-        },
-        {
-          "date": "2026-12-12",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Leeds United",
-          "opponentId": "341",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560690"
-        },
-        {
-          "date": "2026-12-19",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Tottenham",
-          "opponentId": "73",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560700"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-11-08",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "560635"
-        },
-        {
-          "date": "2026-11-25",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Club Brugge",
-          "opponentId": "851",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 0,
-          "matchId": "575409"
-        },
-        {
-          "date": "2026-11-29",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560656"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 3,
-          "matchId": "560676"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560710"
-        }
-      ],
-      "last5ByCompetition": {
-        "PL": [
-          "W",
-          "L",
-          "D",
-          "W",
-          "D"
-        ],
-        "CL": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "L"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PL": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "W"
-        ],
-        "CL": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PL": [
-          "W",
-          "W",
-          "D",
-          "L",
-          "D"
-        ],
-        "CL": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "W"
-        ]
-      }
-    },
-    "58": {
-      "id": "58",
-      "name": "Aston Villa",
+    "402": {
+      "id": "402",
+      "name": "Brentford",
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 6,
-      "leaguePoints": 28,
-      "played": 17,
-      "gfAvg": 1.82,
-      "gaAvg": 1.35,
+      "leaguePoints": 29,
+      "played": 18,
+      "gfAvg": 1.78,
+      "gaAvg": 1.0,
       "last5": [
         "D",
+        "W",
+        "L",
         "D",
-        "W",
-        "W",
         "W"
       ],
       "homeLast5": [
-        "D",
+        "W",
         "W",
         "D",
         "D",
-        "W"
+        "L"
       ],
       "awayLast5": [
-        "D",
         "L",
-        "D",
         "W",
+        "W",
+        "D",
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Liverpool",
+        "date": "2027-01-02",
+        "opponent": "Crystal Palace",
         "comp": "Premier League",
         "venue": "Home"
       },
@@ -2022,389 +2017,13 @@
           "competitionCode": "PL",
           "competitionName": "Premier League",
           "rank": 6,
-          "points": 28,
-          "played": 17,
-          "gfAvg": 1.82,
-          "gaAvg": 1.35
-        },
-        "CL": {
-          "competitionCode": "CL",
-          "competitionName": "UEFA Champions League",
-          "rank": 10,
-          "points": 10,
-          "played": 6,
-          "gfAvg": 2.17,
-          "gaAvg": 1.33
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-12-05",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 3,
-          "matchId": "560679"
-        },
-        {
-          "date": "2026-12-08",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "PSG",
-          "opponentId": "524",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "575416"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 6
-          },
-          "goalsFor": 6,
-          "goalsAgainst": 0,
-          "matchId": "560687"
-        },
-        {
-          "date": "2026-12-21",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560701"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Leeds United",
-          "opponentId": "341",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560702"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-11-21",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Sunderland",
-          "opponentId": "71",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560644"
-        },
-        {
-          "date": "2026-12-02",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560666"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 3,
-          "matchId": "560679"
-        },
-        {
-          "date": "2026-12-08",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "PSG",
-          "opponentId": "524",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "575416"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Leeds United",
-          "opponentId": "341",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560702"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-11-08",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 4,
-            "away": 4
-          },
-          "goalsFor": 4,
-          "goalsAgainst": 4,
-          "matchId": "560639"
-        },
-        {
-          "date": "2026-11-24",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Galatasaray",
-          "opponentId": "610",
-          "competition": "UEFA Champions League",
-          "competitionCode": "CL",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "575395"
-        },
-        {
-          "date": "2026-11-28",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Ipswich Town",
-          "opponentId": "349",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560653"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 6
-          },
-          "goalsFor": 6,
-          "goalsAgainst": 0,
-          "matchId": "560687"
-        },
-        {
-          "date": "2026-12-21",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560701"
-        }
-      ],
-      "last5ByCompetition": {
-        "PL": [
-          "W",
-          "D",
-          "W",
-          "W",
-          "W"
-        ],
-        "CL": [
-          "W",
-          "W",
-          "L",
-          "L",
-          "D"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PL": [
-          "D",
-          "D",
-          "W",
-          "D",
-          "W"
-        ],
-        "CL": [
-          "W",
-          "W",
-          "D"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PL": [
-          "W",
-          "D",
-          "D",
-          "W",
-          "W"
-        ],
-        "CL": [
-          "W",
-          "L",
-          "L"
-        ]
-      }
-    },
-    "402": {
-      "id": "402",
-      "name": "Brentford",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 7,
-      "leaguePoints": 26,
-      "played": 17,
-      "gfAvg": 1.71,
-      "gaAvg": 1.0,
-      "last5": [
-        "D",
-        "D",
-        "W",
-        "L",
-        "D"
-      ],
-      "homeLast5": [
-        "W",
-        "W",
-        "D",
-        "D",
-        "L"
-      ],
-      "awayLast5": [
-        "D",
-        "L",
-        "W",
-        "W",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Coventry City",
-        "comp": "Premier League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": true,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "PL": {
-          "competitionCode": "PL",
-          "competitionName": "Premier League",
-          "rank": 7,
-          "points": 26,
-          "played": 17,
-          "gfAvg": 1.71,
+          "points": 29,
+          "played": 18,
+          "gfAvg": 1.78,
           "gaAvg": 1.0
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-02",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Arsenal",
-          "opponentId": "57",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560667"
-        },
         {
           "date": "2026-12-05",
           "result": "D",
@@ -2468,6 +2087,22 @@
           "goalsFor": 0,
           "goalsAgainst": 0,
           "matchId": "560711"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Coventry City",
+          "opponentId": "1076",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "matchId": "560713"
         }
       ],
       "homeLast5Details": [
@@ -2554,22 +2189,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-10-25",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560619"
-        },
-        {
           "date": "2026-11-08",
           "result": "L",
           "venue": "Away",
@@ -2632,15 +2251,31 @@
           "goalsFor": 0,
           "goalsAgainst": 0,
           "matchId": "560711"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Coventry City",
+          "opponentId": "1076",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "matchId": "560713"
         }
       ],
       "last5ByCompetition": {
         "PL": [
           "D",
-          "D",
           "W",
           "L",
-          "D"
+          "D",
+          "W"
         ]
       },
       "homeLast5ByCompetition": {
@@ -2654,11 +2289,11 @@
       },
       "awayLast5ByCompetition": {
         "PL": [
-          "D",
           "L",
           "W",
           "W",
-          "D"
+          "D",
+          "W"
         ]
       }
     },
@@ -2667,16 +2302,16 @@
       "name": "Chelsea",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 8,
-      "leaguePoints": 26,
-      "played": 17,
-      "gfAvg": 1.94,
-      "gaAvg": 1.76,
+      "leagueRank": 7,
+      "leaguePoints": 29,
+      "played": 18,
+      "gfAvg": 2.06,
+      "gaAvg": 1.67,
       "last5": [
-        "W",
         "W",
         "D",
         "L",
+        "W",
         "W"
       ],
       "homeLast5": [
@@ -2687,17 +2322,17 @@
         "L"
       ],
       "awayLast5": [
-        "W",
         "L",
         "L",
         "D",
+        "W",
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Ipswich Town",
+        "date": "2027-01-03",
+        "opponent": "Newcastle",
         "comp": "Premier League",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -2715,30 +2350,14 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 8,
-          "points": 26,
-          "played": 17,
-          "gfAvg": 1.94,
-          "gaAvg": 1.76
+          "rank": 7,
+          "points": 29,
+          "played": 18,
+          "gfAvg": 2.06,
+          "gaAvg": 1.67
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-02",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560665"
-        },
         {
           "date": "2026-12-05",
           "result": "W",
@@ -2802,6 +2421,22 @@
           "goalsFor": 3,
           "goalsAgainst": 1,
           "matchId": "560706"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Ipswich Town",
+          "opponentId": "349",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "matchId": "560718"
         }
       ],
       "homeLast5Details": [
@@ -2888,22 +2523,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-10-17",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560603"
-        },
-        {
           "date": "2026-11-08",
           "result": "L",
           "venue": "Away",
@@ -2966,14 +2585,30 @@
           "goalsFor": 3,
           "goalsAgainst": 1,
           "matchId": "560706"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Ipswich Town",
+          "opponentId": "349",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "matchId": "560718"
         }
       ],
       "last5ByCompetition": {
         "PL": [
           "W",
-          "W",
           "D",
           "L",
+          "W",
           "W"
         ],
         "CL": [
@@ -2998,14 +2633,374 @@
       },
       "awayLast5ByCompetition": {
         "PL": [
-          "W",
           "L",
           "L",
           "D",
+          "W",
           "W"
         ],
         "CL": [
           "W",
+          "L"
+        ]
+      }
+    },
+    "58": {
+      "id": "58",
+      "name": "Aston Villa",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 8,
+      "leaguePoints": 28,
+      "played": 18,
+      "gfAvg": 1.83,
+      "gaAvg": 1.56,
+      "last5": [
+        "D",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "homeLast5": [
+        "W",
+        "D",
+        "D",
+        "W",
+        "L"
+      ],
+      "awayLast5": [
+        "D",
+        "L",
+        "D",
+        "W",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2027-01-02",
+        "opponent": "Bournemouth",
+        "comp": "Premier League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": true,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "PL": {
+          "competitionCode": "PL",
+          "competitionName": "Premier League",
+          "rank": 8,
+          "points": 28,
+          "played": 18,
+          "gfAvg": 1.83,
+          "gaAvg": 1.56
+        },
+        "CL": {
+          "competitionCode": "CL",
+          "competitionName": "UEFA Champions League",
+          "rank": 10,
+          "points": 10,
+          "played": 6,
+          "gfAvg": 2.17,
+          "gaAvg": 1.33
+        }
+      },
+      "last5Details": [
+        {
+          "date": "2026-12-08",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "PSG",
+          "opponentId": "524",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "575416"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Coventry City",
+          "opponentId": "1076",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 6
+          },
+          "goalsFor": 6,
+          "goalsAgainst": 0,
+          "matchId": "560687"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560701"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560702"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Liverpool",
+          "opponentId": "64",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 5,
+          "matchId": "560714"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-12-02",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Everton",
+          "opponentId": "62",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560666"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Crystal Palace",
+          "opponentId": "354",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 3
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 3,
+          "matchId": "560679"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "PSG",
+          "opponentId": "524",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "575416"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560702"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Liverpool",
+          "opponentId": "64",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 5,
+          "matchId": "560714"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-11-08",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 4,
+            "away": 4
+          },
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "matchId": "560639"
+        },
+        {
+          "date": "2026-11-24",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Galatasaray",
+          "opponentId": "610",
+          "competition": "UEFA Champions League",
+          "competitionCode": "CL",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "575395"
+        },
+        {
+          "date": "2026-11-28",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Ipswich Town",
+          "opponentId": "349",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560653"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Coventry City",
+          "opponentId": "1076",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 6
+          },
+          "goalsFor": 6,
+          "goalsAgainst": 0,
+          "matchId": "560687"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560701"
+        }
+      ],
+      "last5ByCompetition": {
+        "PL": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "CL": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "D"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "PL": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "CL": [
+          "W",
+          "W",
+          "D"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "PL": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "W"
+        ],
+        "CL": [
+          "W",
+          "L",
           "L"
         ]
       }
@@ -3016,23 +3011,23 @@
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 9,
-      "leaguePoints": 25,
-      "played": 17,
-      "gfAvg": 1.53,
-      "gaAvg": 1.35,
+      "leaguePoints": 26,
+      "played": 18,
+      "gfAvg": 1.56,
+      "gaAvg": 1.39,
       "last5": [
-        "W",
         "L",
         "W",
         "W",
-        "L"
+        "L",
+        "D"
       ],
       "homeLast5": [
-        "L",
         "D",
         "W",
         "L",
-        "L"
+        "L",
+        "D"
       ],
       "awayLast5": [
         "W",
@@ -3042,10 +3037,10 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Nottingham",
+        "date": "2027-01-03",
+        "opponent": "Chelsea",
         "comp": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": [],
@@ -3064,29 +3059,13 @@
           "competitionCode": "PL",
           "competitionName": "Premier League",
           "rank": 9,
-          "points": 25,
-          "played": 17,
-          "gfAvg": 1.53,
-          "gaAvg": 1.35
+          "points": 26,
+          "played": 18,
+          "gfAvg": 1.56,
+          "gaAvg": 1.39
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-02",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560670"
-        },
         {
           "date": "2026-12-06",
           "result": "L",
@@ -3150,25 +3129,25 @@
           "goalsFor": 1,
           "goalsAgainst": 2,
           "matchId": "560707"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-11-02",
-          "result": "L",
+          "date": "2026-12-30",
+          "result": "D",
           "venue": "Home",
-          "opponent": "Everton",
-          "opponentId": "62",
+          "opponent": "Nottingham",
+          "opponentId": "351",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 0,
-            "away": 1
+            "home": 2,
+            "away": 2
           },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "560622"
-        },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560715"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-11-21",
           "result": "D",
@@ -3232,6 +3211,22 @@
           "goalsFor": 1,
           "goalsAgainst": 2,
           "matchId": "560707"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Nottingham",
+          "opponentId": "351",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560715"
         }
       ],
       "awayLast5Details": [
@@ -3318,11 +3313,11 @@
       ],
       "last5ByCompetition": {
         "PL": [
-          "W",
           "L",
           "W",
           "W",
-          "L"
+          "L",
+          "D"
         ],
         "CL": [
           "D",
@@ -3334,11 +3329,11 @@
       },
       "homeLast5ByCompetition": {
         "PL": [
-          "L",
           "D",
           "W",
           "L",
-          "L"
+          "L",
+          "D"
         ],
         "CL": [
           "W",
@@ -3361,12 +3356,346 @@
         ]
       }
     },
+    "1044": {
+      "id": "1044",
+      "name": "Bournemouth",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 10,
+      "leaguePoints": 26,
+      "played": 18,
+      "gfAvg": 1.33,
+      "gaAvg": 1.28,
+      "last5": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "homeLast5": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "D"
+      ],
+      "awayLast5": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "nextMatch": {
+        "date": "2027-01-02",
+        "opponent": "Aston Villa",
+        "comp": "Premier League",
+        "venue": "Home"
+      },
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": true,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "PL": {
+          "competitionCode": "PL",
+          "competitionName": "Premier League",
+          "rank": 10,
+          "points": 26,
+          "played": 18,
+          "gfAvg": 1.33,
+          "gaAvg": 1.28
+        }
+      },
+      "last5Details": [
+        {
+          "date": "2026-12-05",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Hull City",
+          "opponentId": "322",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560678"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Arsenal",
+          "opponentId": "57",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4,
+          "matchId": "560688"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Coventry City",
+          "opponentId": "1076",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560698"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Tottenham",
+          "opponentId": "73",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "560709"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Crystal Palace",
+          "opponentId": "354",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560721"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-10-31",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560624"
+        },
+        {
+          "date": "2026-11-21",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Nottingham",
+          "opponentId": "351",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560647"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Brighton Hove",
+          "opponentId": "397",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "560671"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Hull City",
+          "opponentId": "322",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560678"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Coventry City",
+          "opponentId": "1076",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560698"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-11-08",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Ipswich Town",
+          "opponentId": "349",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560637"
+        },
+        {
+          "date": "2026-11-29",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Fulham",
+          "opponentId": "63",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560657"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Arsenal",
+          "opponentId": "57",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 4,
+          "matchId": "560688"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Tottenham",
+          "opponentId": "73",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "560709"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Crystal Palace",
+          "opponentId": "354",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560721"
+        }
+      ],
+      "last5ByCompetition": {
+        "PL": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "W"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "PL": [
+          "W",
+          "W",
+          "D",
+          "L",
+          "D"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "PL": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ]
+      }
+    },
     "322": {
       "id": "322",
       "name": "Hull City",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 10,
+      "leagueRank": 11,
       "leaguePoints": 25,
       "played": 18,
       "gfAvg": 1.28,
@@ -3414,7 +3743,7 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 10,
+          "rank": 11,
           "points": 25,
           "played": 18,
           "gfAvg": 1.28,
@@ -3721,7 +4050,7 @@
       "name": "Tottenham",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 11,
+      "leagueRank": 12,
       "leaguePoints": 24,
       "played": 18,
       "gfAvg": 1.06,
@@ -3769,7 +4098,7 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 11,
+          "rank": 12,
           "points": 24,
           "played": 18,
           "gfAvg": 1.06,
@@ -4064,42 +4393,42 @@
         ]
       }
     },
-    "1044": {
-      "id": "1044",
-      "name": "Bournemouth",
+    "351": {
+      "id": "351",
+      "name": "Nottingham",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 12,
-      "leaguePoints": 23,
-      "played": 17,
-      "gfAvg": 1.29,
-      "gaAvg": 1.35,
+      "leagueRank": 13,
+      "leaguePoints": 19,
+      "played": 18,
+      "gfAvg": 1.06,
+      "gaAvg": 1.39,
       "last5": [
         "D",
-        "L",
-        "L",
         "D",
-        "L"
+        "W",
+        "L",
+        "D"
       ],
       "homeLast5": [
+        "L",
         "W",
         "W",
+        "D",
+        "W"
+      ],
+      "awayLast5": [
+        "L",
+        "D",
         "D",
         "L",
         "D"
       ],
-      "awayLast5": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Crystal Palace",
+        "date": "2027-01-02",
+        "opponent": "Fulham",
         "comp": "Premier League",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -4117,16 +4446,16 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 12,
-          "points": 23,
-          "played": 17,
-          "gfAvg": 1.29,
-          "gaAvg": 1.35
+          "rank": 13,
+          "points": 19,
+          "played": 18,
+          "gfAvg": 1.06,
+          "gaAvg": 1.39
         }
       },
       "last5Details": [
         {
-          "date": "2026-12-02",
+          "date": "2026-12-05",
           "result": "D",
           "venue": "Home",
           "opponent": "Brighton Hove",
@@ -4139,262 +4468,262 @@
           },
           "goalsFor": 0,
           "goalsAgainst": 0,
-          "matchId": "560671"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560678"
+          "matchId": "560680"
         },
         {
           "date": "2026-12-13",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Arsenal",
-          "opponentId": "57",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 4,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 4,
-          "matchId": "560688"
-        },
-        {
-          "date": "2026-12-19",
           "result": "D",
-          "venue": "Home",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560698"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "L",
           "venue": "Away",
-          "opponent": "Tottenham",
-          "opponentId": "73",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "560709"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-10-31",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Leeds United",
-          "opponentId": "341",
+          "opponent": "Sunderland",
+          "opponentId": "71",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
             "home": 2,
-            "away": 0
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560624"
-        },
-        {
-          "date": "2026-11-21",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Nottingham",
-          "opponentId": "351",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560647"
-        },
-        {
-          "date": "2026-12-02",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Brighton Hove",
-          "opponentId": "397",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560671"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
             "away": 2
           },
-          "goalsFor": 0,
+          "goalsFor": 2,
           "goalsAgainst": 2,
-          "matchId": "560678"
+          "matchId": "560682"
         },
         {
-          "date": "2026-12-19",
-          "result": "D",
+          "date": "2026-12-20",
+          "result": "W",
           "venue": "Home",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
+          "opponent": "Everton",
+          "opponentId": "62",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 1
           },
-          "goalsFor": 1,
+          "goalsFor": 2,
           "goalsAgainst": 1,
-          "matchId": "560698"
-        }
-      ],
-      "awayLast5Details": [
+          "matchId": "560694"
+        },
         {
-          "date": "2026-10-25",
-          "result": "W",
+          "date": "2026-12-27",
+          "result": "L",
           "venue": "Away",
           "opponent": "Man United",
           "opponentId": "66",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 0,
-            "away": 3
+            "home": 2,
+            "away": 0
           },
-          "goalsFor": 3,
-          "goalsAgainst": 0,
-          "matchId": "560615"
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560703"
         },
         {
-          "date": "2026-11-08",
-          "result": "W",
+          "date": "2026-12-30",
+          "result": "D",
           "venue": "Away",
-          "opponent": "Ipswich Town",
-          "opponentId": "349",
+          "opponent": "Newcastle",
+          "opponentId": "67",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 2
           },
           "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560637"
-        },
+          "goalsAgainst": 2,
+          "matchId": "560715"
+        }
+      ],
+      "homeLast5Details": [
         {
-          "date": "2026-11-29",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Fulham",
-          "opponentId": "63",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560657"
-        },
-        {
-          "date": "2026-12-13",
+          "date": "2026-10-18",
           "result": "L",
-          "venue": "Away",
+          "venue": "Home",
           "opponent": "Arsenal",
           "opponentId": "57",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 4,
+            "home": 0,
             "away": 1
           },
-          "goalsFor": 1,
-          "goalsAgainst": 4,
-          "matchId": "560688"
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "matchId": "560608"
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-11-07",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Man City",
+          "opponentId": "65",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "matchId": "560641"
+        },
+        {
+          "date": "2026-11-27",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2,
+          "matchId": "560658"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Brighton Hove",
+          "opponentId": "397",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "560680"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Everton",
+          "opponentId": "62",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "matchId": "560694"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-11-21",
           "result": "L",
           "venue": "Away",
-          "opponent": "Tottenham",
-          "opponentId": "73",
+          "opponent": "Bournemouth",
+          "opponentId": "1044",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560647"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Hull City",
+          "opponentId": "322",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
             "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560664"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Sunderland",
+          "opponentId": "71",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560682"
+        },
+        {
+          "date": "2026-12-27",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
             "away": 0
           },
           "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "560709"
+          "goalsAgainst": 2,
+          "matchId": "560703"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Newcastle",
+          "opponentId": "67",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560715"
         }
       ],
       "last5ByCompetition": {
         "PL": [
           "D",
-          "L",
-          "L",
           "D",
-          "L"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PL": [
           "W",
-          "W",
-          "D",
           "L",
           "D"
         ]
       },
+      "homeLast5ByCompetition": {
+        "PL": [
+          "L",
+          "W",
+          "W",
+          "D",
+          "W"
+        ]
+      },
       "awayLast5ByCompetition": {
         "PL": [
-          "W",
-          "W",
-          "W",
           "L",
-          "L"
+          "D",
+          "D",
+          "L",
+          "D"
         ]
       }
     },
@@ -4403,7 +4732,7 @@
       "name": "Everton",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 13,
+      "leagueRank": 14,
       "leaguePoints": 19,
       "played": 18,
       "gfAvg": 1.0,
@@ -4451,7 +4780,7 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 13,
+          "rank": 14,
           "points": 19,
           "played": 18,
           "gfAvg": 1.0,
@@ -4732,374 +5061,40 @@
         ]
       }
     },
-    "351": {
-      "id": "351",
-      "name": "Nottingham",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 14,
-      "leaguePoints": 18,
-      "played": 17,
-      "gfAvg": 1.0,
-      "gaAvg": 1.35,
-      "last5": [
-        "D",
-        "D",
-        "D",
-        "W",
-        "L"
-      ],
-      "homeLast5": [
-        "L",
-        "W",
-        "W",
-        "D",
-        "W"
-      ],
-      "awayLast5": [
-        "L",
-        "L",
-        "D",
-        "D",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Newcastle",
-        "comp": "Premier League",
-        "venue": "Away"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": true,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "PL": {
-          "competitionCode": "PL",
-          "competitionName": "Premier League",
-          "rank": 14,
-          "points": 18,
-          "played": 17,
-          "gfAvg": 1.0,
-          "gaAvg": 1.35
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-12-02",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560664"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Brighton Hove",
-          "opponentId": "397",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560680"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Sunderland",
-          "opponentId": "71",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560682"
-        },
-        {
-          "date": "2026-12-20",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560694"
-        },
-        {
-          "date": "2026-12-27",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560703"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-10-18",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Arsenal",
-          "opponentId": "57",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 1,
-          "matchId": "560608"
-        },
-        {
-          "date": "2026-11-07",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Man City",
-          "opponentId": "65",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "560641"
-        },
-        {
-          "date": "2026-11-27",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 2,
-          "matchId": "560658"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Brighton Hove",
-          "opponentId": "397",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560680"
-        },
-        {
-          "date": "2026-12-20",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 1,
-          "matchId": "560694"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-10-31",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Brentford",
-          "opponentId": "402",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560630"
-        },
-        {
-          "date": "2026-11-21",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Bournemouth",
-          "opponentId": "1044",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560647"
-        },
-        {
-          "date": "2026-12-02",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Hull City",
-          "opponentId": "322",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560664"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Sunderland",
-          "opponentId": "71",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560682"
-        },
-        {
-          "date": "2026-12-27",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560703"
-        }
-      ],
-      "last5ByCompetition": {
-        "PL": [
-          "D",
-          "D",
-          "D",
-          "W",
-          "L"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PL": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "W"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PL": [
-          "L",
-          "L",
-          "D",
-          "D",
-          "L"
-        ]
-      }
-    },
-    "71": {
-      "id": "71",
-      "name": "Sunderland",
+    "66": {
+      "id": "66",
+      "name": "Man United",
       "leagueCode": "PL",
       "leagueName": "Premier League",
       "leagueRank": 15,
       "leaguePoints": 17,
-      "played": 17,
-      "gfAvg": 0.94,
-      "gaAvg": 1.47,
+      "played": 18,
+      "gfAvg": 1.39,
+      "gaAvg": 1.94,
       "last5": [
+        "D",
+        "L",
         "L",
         "W",
-        "D",
-        "D",
         "W"
       ],
       "homeLast5": [
+        "L",
+        "W",
         "D",
         "W",
-        "L",
-        "D",
-        "D"
+        "W"
       ],
       "awayLast5": [
         "L",
         "D",
         "L",
-        "W",
-        "W"
+        "L",
+        "L"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Man United",
+        "date": "2027-01-02",
+        "opponent": "Brighton Hove",
         "comp": "Premier League",
         "venue": "Away"
       },
@@ -5121,698 +5116,9 @@
           "competitionName": "Premier League",
           "rank": 15,
           "points": 17,
-          "played": 17,
-          "gfAvg": 0.94,
-          "gaAvg": 1.47
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-12-02",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Liverpool",
-          "opponentId": "64",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "560663"
-        },
-        {
-          "date": "2026-12-06",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Newcastle",
-          "opponentId": "67",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "560675"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Nottingham",
-          "opponentId": "351",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560682"
-        },
-        {
-          "date": "2026-12-20",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560697"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560705"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-10-25",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Leeds United",
-          "opponentId": "341",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560621"
-        },
-        {
-          "date": "2026-11-08",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "560636"
-        },
-        {
-          "date": "2026-11-29",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Tottenham",
-          "opponentId": "73",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560660"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Nottingham",
-          "opponentId": "351",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560682"
-        },
-        {
-          "date": "2026-12-20",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 2,
-          "matchId": "560697"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-10-31",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560625"
-        },
-        {
-          "date": "2026-11-21",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "560644"
-        },
-        {
-          "date": "2026-12-02",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Liverpool",
-          "opponentId": "64",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "560663"
-        },
-        {
-          "date": "2026-12-06",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Newcastle",
-          "opponentId": "67",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "560675"
-        },
-        {
-          "date": "2026-12-26",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560705"
-        }
-      ],
-      "last5ByCompetition": {
-        "PL": [
-          "L",
-          "W",
-          "D",
-          "D",
-          "W"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PL": [
-          "D",
-          "W",
-          "L",
-          "D",
-          "D"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PL": [
-          "L",
-          "D",
-          "L",
-          "W",
-          "W"
-        ]
-      }
-    },
-    "1076": {
-      "id": "1076",
-      "name": "Coventry City",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 16,
-      "leaguePoints": 16,
-      "played": 17,
-      "gfAvg": 1.06,
-      "gaAvg": 2.18,
-      "last5": [
-        "W",
-        "L",
-        "L",
-        "D",
-        "L"
-      ],
-      "homeLast5": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
-      "awayLast5": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "D"
-      ],
-      "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Brentford",
-        "comp": "Premier League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": true,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "PL": {
-          "competitionCode": "PL",
-          "competitionName": "Premier League",
-          "rank": 16,
-          "points": 16,
-          "played": 17,
-          "gfAvg": 1.06,
-          "gaAvg": 2.18
-        }
-      },
-      "last5Details": [
-        {
-          "date": "2026-12-01",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Ipswich Town",
-          "opponentId": "349",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560668"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560673"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 6
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 6,
-          "matchId": "560687"
-        },
-        {
-          "date": "2026-12-19",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Bournemouth",
-          "opponentId": "1044",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560698"
-        },
-        {
-          "date": "2026-12-27",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560706"
-        }
-      ],
-      "homeLast5Details": [
-        {
-          "date": "2026-10-31",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Sunderland",
-          "opponentId": "71",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "560625"
-        },
-        {
-          "date": "2026-11-21",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Crystal Palace",
-          "opponentId": "354",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 2,
-          "matchId": "560650"
-        },
-        {
-          "date": "2026-12-01",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Ipswich Town",
-          "opponentId": "349",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 2,
-          "goalsAgainst": 0,
-          "matchId": "560668"
-        },
-        {
-          "date": "2026-12-13",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 0,
-            "away": 6
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 6,
-          "matchId": "560687"
-        },
-        {
-          "date": "2026-12-27",
-          "result": "L",
-          "venue": "Home",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560706"
-        }
-      ],
-      "awayLast5Details": [
-        {
-          "date": "2026-10-19",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Tottenham",
-          "opponentId": "73",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560606"
-        },
-        {
-          "date": "2026-11-06",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Everton",
-          "opponentId": "62",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560634"
-        },
-        {
-          "date": "2026-11-28",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Leeds United",
-          "opponentId": "341",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 3,
-          "matchId": "560652"
-        },
-        {
-          "date": "2026-12-05",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Man United",
-          "opponentId": "66",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 3,
-          "matchId": "560673"
-        },
-        {
-          "date": "2026-12-19",
-          "result": "D",
-          "venue": "Away",
-          "opponent": "Bournemouth",
-          "opponentId": "1044",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560698"
-        }
-      ],
-      "last5ByCompetition": {
-        "PL": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "L"
-        ],
-        "ELC": [
-          "D",
-          "D",
-          "W",
-          "W",
-          "W"
-        ]
-      },
-      "homeLast5ByCompetition": {
-        "PL": [
-          "W",
-          "W",
-          "W",
-          "L",
-          "L"
-        ],
-        "ELC": [
-          "L",
-          "W",
-          "D",
-          "W",
-          "W"
-        ]
-      },
-      "awayLast5ByCompetition": {
-        "PL": [
-          "L",
-          "L",
-          "L",
-          "L",
-          "D"
-        ],
-        "ELC": [
-          "W",
-          "W",
-          "D",
-          "D",
-          "W"
-        ]
-      }
-    },
-    "66": {
-      "id": "66",
-      "name": "Man United",
-      "leagueCode": "PL",
-      "leagueName": "Premier League",
-      "leagueRank": 17,
-      "leaguePoints": 14,
-      "played": 17,
-      "gfAvg": 1.35,
-      "gaAvg": 2.06,
-      "last5": [
-        "W",
-        "D",
-        "L",
-        "L",
-        "W"
-      ],
-      "homeLast5": [
-        "D",
-        "L",
-        "W",
-        "D",
-        "W"
-      ],
-      "awayLast5": [
-        "L",
-        "D",
-        "L",
-        "L",
-        "L"
-      ],
-      "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Sunderland",
-        "comp": "Premier League",
-        "venue": "Home"
-      },
-      "injuries": [],
-      "suspensions": [],
-      "injuryLookup": "not_checked",
-      "injuryCheckedAt": null,
-      "dataCoverage": {
-        "standings": true,
-        "recentResults": true,
-        "homeAwayForm": true,
-        "injuries": false,
-        "injuriesChecked": false,
-        "h2h": false
-      },
-      "standingsByCompetition": {
-        "PL": {
-          "competitionCode": "PL",
-          "competitionName": "Premier League",
-          "rank": 17,
-          "points": 14,
-          "played": 17,
-          "gfAvg": 1.35,
-          "gaAvg": 2.06
+          "played": 18,
+          "gfAvg": 1.39,
+          "gaAvg": 1.94
         },
         "CL": {
           "competitionCode": "CL",
@@ -5825,22 +5131,6 @@
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-05",
-          "result": "W",
-          "venue": "Home",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "560673"
-        },
         {
           "date": "2026-12-08",
           "result": "D",
@@ -5904,25 +5194,25 @@
           "goalsFor": 2,
           "goalsAgainst": 0,
           "matchId": "560703"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-11-08",
-          "result": "D",
+          "date": "2026-12-30",
+          "result": "W",
           "venue": "Home",
-          "opponent": "Aston Villa",
-          "opponentId": "58",
+          "opponent": "Sunderland",
+          "opponentId": "71",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 4,
-            "away": 4
+            "home": 2,
+            "away": 0
           },
-          "goalsFor": 4,
-          "goalsAgainst": 4,
-          "matchId": "560639"
-        },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560717"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-11-28",
           "result": "L",
@@ -5986,6 +5276,22 @@
           "goalsFor": 2,
           "goalsAgainst": 0,
           "matchId": "560703"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Sunderland",
+          "opponentId": "71",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560717"
         }
       ],
       "awayLast5Details": [
@@ -6072,10 +5378,10 @@
       ],
       "last5ByCompetition": {
         "PL": [
-          "L",
           "W",
           "L",
           "L",
+          "W",
           "W"
         ],
         "CL": [
@@ -6088,9 +5394,9 @@
       },
       "homeLast5ByCompetition": {
         "PL": [
-          "L",
           "D",
           "L",
+          "W",
           "W",
           "W"
         ],
@@ -6115,40 +5421,40 @@
         ]
       }
     },
-    "63": {
-      "id": "63",
-      "name": "Fulham",
+    "71": {
+      "id": "71",
+      "name": "Sunderland",
       "leagueCode": "PL",
       "leagueName": "Premier League",
-      "leagueRank": 18,
-      "leaguePoints": 13,
-      "played": 17,
-      "gfAvg": 0.88,
-      "gaAvg": 1.59,
+      "leagueRank": 16,
+      "leaguePoints": 17,
+      "played": 18,
+      "gfAvg": 0.89,
+      "gaAvg": 1.5,
       "last5": [
+        "W",
         "D",
         "D",
-        "L",
-        "L",
+        "W",
         "L"
       ],
       "homeLast5": [
-        "W",
         "D",
+        "W",
         "L",
-        "L",
-        "L"
+        "D",
+        "D"
       ],
       "awayLast5": [
         "D",
-        "D",
-        "D",
-        "D",
+        "L",
+        "W",
+        "W",
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Arsenal",
+        "date": "2027-01-02",
+        "opponent": "Hull City",
         "comp": "Premier League",
         "venue": "Home"
       },
@@ -6168,20 +5474,386 @@
         "PL": {
           "competitionCode": "PL",
           "competitionName": "Premier League",
-          "rank": 18,
-          "points": 13,
-          "played": 17,
-          "gfAvg": 0.88,
-          "gaAvg": 1.59
+          "rank": 16,
+          "points": 17,
+          "played": 18,
+          "gfAvg": 0.89,
+          "gaAvg": 1.5
         }
       },
       "last5Details": [
         {
-          "date": "2026-12-03",
-          "result": "D",
+          "date": "2026-12-06",
+          "result": "W",
           "venue": "Away",
+          "opponent": "Newcastle",
+          "opponentId": "67",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "560675"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Nottingham",
+          "opponentId": "351",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560682"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Crystal Palace",
+          "opponentId": "354",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560697"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Everton",
+          "opponentId": "62",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560705"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560717"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-10-25",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "560621"
+        },
+        {
+          "date": "2026-11-08",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "560636"
+        },
+        {
+          "date": "2026-11-29",
+          "result": "L",
+          "venue": "Home",
           "opponent": "Tottenham",
           "opponentId": "73",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560660"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Nottingham",
+          "opponentId": "351",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560682"
+        },
+        {
+          "date": "2026-12-20",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Crystal Palace",
+          "opponentId": "354",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "matchId": "560697"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-11-21",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "matchId": "560644"
+        },
+        {
+          "date": "2026-12-02",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Liverpool",
+          "opponentId": "64",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "560663"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Newcastle",
+          "opponentId": "67",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "matchId": "560675"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "W",
+          "venue": "Away",
+          "opponent": "Everton",
+          "opponentId": "62",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560705"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560717"
+        }
+      ],
+      "last5ByCompetition": {
+        "PL": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "L"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "PL": [
+          "D",
+          "W",
+          "L",
+          "D",
+          "D"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "PL": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "L"
+        ]
+      }
+    },
+    "1076": {
+      "id": "1076",
+      "name": "Coventry City",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 17,
+      "leaguePoints": 16,
+      "played": 18,
+      "gfAvg": 1.06,
+      "gaAvg": 2.22,
+      "last5": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "homeLast5": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "awayLast5": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "nextMatch": {
+        "date": "2027-01-02",
+        "opponent": "Liverpool",
+        "comp": "Premier League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": true,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "PL": {
+          "competitionCode": "PL",
+          "competitionName": "Premier League",
+          "rank": 17,
+          "points": 16,
+          "played": 18,
+          "gfAvg": 1.06,
+          "gaAvg": 2.22
+        }
+      },
+      "last5Details": [
+        {
+          "date": "2026-12-05",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560673"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 6
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 6,
+          "matchId": "560687"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Bournemouth",
+          "opponentId": "1044",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
@@ -6190,8 +5862,315 @@
           },
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "matchId": "560662"
+          "matchId": "560698"
         },
+        {
+          "date": "2026-12-27",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560706"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Brentford",
+          "opponentId": "402",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560713"
+        }
+      ],
+      "homeLast5Details": [
+        {
+          "date": "2026-11-21",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Crystal Palace",
+          "opponentId": "354",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "goalsFor": 3,
+          "goalsAgainst": 2,
+          "matchId": "560650"
+        },
+        {
+          "date": "2026-12-01",
+          "result": "W",
+          "venue": "Home",
+          "opponent": "Ipswich Town",
+          "opponentId": "349",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "matchId": "560668"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Aston Villa",
+          "opponentId": "58",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 6
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 6,
+          "matchId": "560687"
+        },
+        {
+          "date": "2026-12-27",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560706"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Brentford",
+          "opponentId": "402",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560713"
+        }
+      ],
+      "awayLast5Details": [
+        {
+          "date": "2026-10-19",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Tottenham",
+          "opponentId": "73",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560606"
+        },
+        {
+          "date": "2026-11-06",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Everton",
+          "opponentId": "62",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560634"
+        },
+        {
+          "date": "2026-11-28",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Leeds United",
+          "opponentId": "341",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "matchId": "560652"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "L",
+          "venue": "Away",
+          "opponent": "Man United",
+          "opponentId": "66",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "matchId": "560673"
+        },
+        {
+          "date": "2026-12-19",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Bournemouth",
+          "opponentId": "1044",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "560698"
+        }
+      ],
+      "last5ByCompetition": {
+        "PL": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "ELC": [
+          "D",
+          "D",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "homeLast5ByCompetition": {
+        "PL": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "ELC": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "W"
+        ]
+      },
+      "awayLast5ByCompetition": {
+        "PL": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "ELC": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
+        ]
+      }
+    },
+    "63": {
+      "id": "63",
+      "name": "Fulham",
+      "leagueCode": "PL",
+      "leagueName": "Premier League",
+      "leagueRank": 18,
+      "leaguePoints": 13,
+      "played": 18,
+      "gfAvg": 0.89,
+      "gaAvg": 1.61,
+      "last5": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "homeLast5": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "awayLast5": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "L"
+      ],
+      "nextMatch": {
+        "date": "2027-01-02",
+        "opponent": "Nottingham",
+        "comp": "Premier League",
+        "venue": "Away"
+      },
+      "injuries": [],
+      "suspensions": [],
+      "injuryLookup": "not_checked",
+      "injuryCheckedAt": null,
+      "dataCoverage": {
+        "standings": true,
+        "recentResults": true,
+        "homeAwayForm": true,
+        "injuries": false,
+        "injuriesChecked": false,
+        "h2h": false
+      },
+      "standingsByCompetition": {
+        "PL": {
+          "competitionCode": "PL",
+          "competitionName": "Premier League",
+          "rank": 18,
+          "points": 13,
+          "played": 18,
+          "gfAvg": 0.89,
+          "gaAvg": 1.61
+        }
+      },
+      "last5Details": [
         {
           "date": "2026-12-06",
           "result": "D",
@@ -6255,25 +6234,25 @@
           "goalsFor": 0,
           "goalsAgainst": 4,
           "matchId": "560708"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-10-17",
-          "result": "W",
+          "date": "2026-12-30",
+          "result": "L",
           "venue": "Home",
-          "opponent": "Hull City",
-          "opponentId": "322",
+          "opponent": "Arsenal",
+          "opponentId": "57",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
             "home": 1,
-            "away": 0
+            "away": 2
           },
           "goalsFor": 1,
-          "goalsAgainst": 0,
-          "matchId": "560602"
-        },
+          "goalsAgainst": 2,
+          "matchId": "560712"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-11-07",
           "result": "D",
@@ -6337,6 +6316,22 @@
           "goalsFor": 0,
           "goalsAgainst": 4,
           "matchId": "560708"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Arsenal",
+          "opponentId": "57",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "matchId": "560712"
         }
       ],
       "awayLast5Details": [
@@ -6424,7 +6419,7 @@
       "last5ByCompetition": {
         "PL": [
           "D",
-          "D",
+          "L",
           "L",
           "L",
           "L"
@@ -6432,8 +6427,8 @@
       },
       "homeLast5ByCompetition": {
         "PL": [
-          "W",
           "D",
+          "L",
           "L",
           "L",
           "L"
@@ -6456,22 +6451,22 @@
       "leagueName": "Premier League",
       "leagueRank": 19,
       "leaguePoints": 13,
-      "played": 17,
-      "gfAvg": 1.35,
-      "gaAvg": 2.29,
+      "played": 18,
+      "gfAvg": 1.28,
+      "gaAvg": 2.28,
       "last5": [
-        "L",
         "D",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "homeLast5": [
         "L",
         "L",
-        "L",
         "W",
-        "D"
+        "D",
+        "L"
       ],
       "awayLast5": [
         "L",
@@ -6481,10 +6476,10 @@
         "D"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Bournemouth",
+        "date": "2027-01-02",
+        "opponent": "Brentford",
         "comp": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": [],
@@ -6504,28 +6499,12 @@
           "competitionName": "Premier League",
           "rank": 19,
           "points": 13,
-          "played": 17,
-          "gfAvg": 1.35,
-          "gaAvg": 2.29
+          "played": 18,
+          "gfAvg": 1.28,
+          "gaAvg": 2.28
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-02",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Chelsea",
-          "opponentId": "61",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 2,
-          "matchId": "560665"
-        },
         {
           "date": "2026-12-05",
           "result": "D",
@@ -6589,15 +6568,13 @@
           "goalsFor": 1,
           "goalsAgainst": 1,
           "matchId": "560704"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-10-25",
+          "date": "2026-12-30",
           "result": "L",
           "venue": "Home",
-          "opponent": "Newcastle",
-          "opponentId": "67",
+          "opponent": "Bournemouth",
+          "opponentId": "1044",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
@@ -6606,8 +6583,10 @@
           },
           "goalsFor": 0,
           "goalsAgainst": 2,
-          "matchId": "560613"
-        },
+          "matchId": "560721"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-11-08",
           "result": "L",
@@ -6671,6 +6650,22 @@
           "goalsFor": 1,
           "goalsAgainst": 1,
           "matchId": "560704"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Bournemouth",
+          "opponentId": "1044",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "matchId": "560721"
         }
       ],
       "awayLast5Details": [
@@ -6757,20 +6752,20 @@
       ],
       "last5ByCompetition": {
         "PL": [
-          "L",
           "D",
           "W",
           "D",
-          "D"
+          "D",
+          "L"
         ]
       },
       "homeLast5ByCompetition": {
         "PL": [
           "L",
           "L",
-          "L",
           "W",
-          "D"
+          "D",
+          "L"
         ]
       },
       "awayLast5ByCompetition": {
@@ -6790,22 +6785,22 @@
       "leagueName": "Premier League",
       "leagueRank": 20,
       "leaguePoints": 13,
-      "played": 17,
-      "gfAvg": 1.06,
-      "gaAvg": 2.06,
+      "played": 18,
+      "gfAvg": 1.0,
+      "gaAvg": 2.17,
       "last5": [
         "L",
         "L",
         "L",
-        "L",
-        "D"
+        "D",
+        "L"
       ],
       "homeLast5": [
-        "D",
         "L",
         "D",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "awayLast5": [
         "D",
@@ -6815,10 +6810,10 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Chelsea",
+        "date": "2027-01-02",
+        "opponent": "Arsenal",
         "comp": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": [],
@@ -6838,28 +6833,12 @@
           "competitionName": "Premier League",
           "rank": 20,
           "points": 13,
-          "played": 17,
-          "gfAvg": 1.06,
-          "gaAvg": 2.06
+          "played": 18,
+          "gfAvg": 1.0,
+          "gaAvg": 2.17
         }
       },
       "last5Details": [
-        {
-          "date": "2026-12-01",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Coventry City",
-          "opponentId": "1076",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 2,
-          "matchId": "560668"
-        },
         {
           "date": "2026-12-05",
           "result": "L",
@@ -6923,25 +6902,25 @@
           "goalsFor": 0,
           "goalsAgainst": 0,
           "matchId": "560711"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-10-23",
-          "result": "D",
+          "date": "2026-12-30",
+          "result": "L",
           "venue": "Home",
-          "opponent": "Nottingham",
-          "opponentId": "351",
+          "opponent": "Chelsea",
+          "opponentId": "61",
           "competition": "Premier League",
           "competitionCode": "PL",
           "score": {
-            "home": 1,
-            "away": 1
+            "home": 0,
+            "away": 4
           },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "560620"
-        },
+          "goalsFor": 0,
+          "goalsAgainst": 4,
+          "matchId": "560718"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-11-08",
           "result": "L",
@@ -7005,6 +6984,22 @@
           "goalsFor": 0,
           "goalsAgainst": 0,
           "matchId": "560711"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "L",
+          "venue": "Home",
+          "opponent": "Chelsea",
+          "opponentId": "61",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "goalsFor": 0,
+          "goalsAgainst": 4,
+          "matchId": "560718"
         }
       ],
       "awayLast5Details": [
@@ -7094,8 +7089,8 @@
           "L",
           "L",
           "L",
-          "L",
-          "D"
+          "D",
+          "L"
         ],
         "ELC": [
           "D",
@@ -7107,11 +7102,11 @@
       },
       "homeLast5ByCompetition": {
         "PL": [
-          "D",
           "L",
           "D",
           "L",
-          "D"
+          "D",
+          "L"
         ],
         "ELC": [
           "D",
@@ -59825,16 +59820,16 @@
       "leagueCode": "PPL",
       "leagueName": "Primeira Liga",
       "leagueRank": 9,
-      "leaguePoints": 18,
-      "played": 15,
-      "gfAvg": 1.4,
-      "gaAvg": 1.4,
+      "leaguePoints": 19,
+      "played": 16,
+      "gfAvg": 1.38,
+      "gaAvg": 1.38,
       "last5": [
-        "D",
         "W",
         "W",
         "L",
-        "L"
+        "L",
+        "D"
       ],
       "homeLast5": [
         "W",
@@ -59845,16 +59840,16 @@
       ],
       "awayLast5": [
         "W",
-        "W",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Estoril Praia",
+        "date": "2027-01-10",
+        "opponent": "Marítimo",
         "comp": "Primeira Liga",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -59873,29 +59868,13 @@
           "competitionCode": "PPL",
           "competitionName": "Primeira Liga",
           "rank": 9,
-          "points": 18,
-          "played": 15,
-          "gfAvg": 1.4,
-          "gaAvg": 1.4
+          "points": 19,
+          "played": 16,
+          "gfAvg": 1.38,
+          "gaAvg": 1.38
         }
       },
       "last5Details": [
-        {
-          "date": "2026-11-07",
-          "result": "D",
-          "venue": "Home",
-          "opponent": "Casa Pia",
-          "opponentId": "6618",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "goalsFor": 1,
-          "goalsAgainst": 1,
-          "matchId": "567347"
-        },
         {
           "date": "2026-11-28",
           "result": "W",
@@ -59959,6 +59938,22 @@
           "goalsFor": 0,
           "goalsAgainst": 1,
           "matchId": "567388"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Estoril Praia",
+          "opponentId": "582",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567400"
         }
       ],
       "homeLast5Details": [
@@ -60045,22 +60040,6 @@
       ],
       "awayLast5Details": [
         {
-          "date": "2026-09-12",
-          "result": "W",
-          "venue": "Away",
-          "opponent": "CD Nacional",
-          "opponentId": "5529",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "goalsFor": 3,
-          "goalsAgainst": 1,
-          "matchId": "567306"
-        },
-        {
           "date": "2026-10-12",
           "result": "W",
           "venue": "Away",
@@ -60123,15 +60102,31 @@
           "goalsFor": 1,
           "goalsAgainst": 2,
           "matchId": "567378"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "D",
+          "venue": "Away",
+          "opponent": "Estoril Praia",
+          "opponentId": "582",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567400"
         }
       ],
       "last5ByCompetition": {
         "PPL": [
-          "D",
           "W",
           "W",
           "L",
-          "L"
+          "L",
+          "D"
         ]
       },
       "homeLast5ByCompetition": {
@@ -60146,10 +60141,10 @@
       "awayLast5ByCompetition": {
         "PPL": [
           "W",
-          "W",
           "L",
           "W",
-          "L"
+          "L",
+          "D"
         ]
       }
     },
@@ -62831,23 +62826,23 @@
       "leagueCode": "PPL",
       "leagueName": "Primeira Liga",
       "leagueRank": 18,
-      "leaguePoints": 6,
-      "played": 14,
-      "gfAvg": 0.64,
-      "gaAvg": 1.86,
+      "leaguePoints": 7,
+      "played": 15,
+      "gfAvg": 0.67,
+      "gaAvg": 1.8,
       "last5": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "D"
+      ],
+      "homeLast5": [
         "L",
         "L",
         "D",
         "W",
-        "L"
-      ],
-      "homeLast5": [
-        "D",
-        "L",
-        "L",
-        "D",
-        "W"
+        "D"
       ],
       "awayLast5": [
         "L",
@@ -62857,8 +62852,8 @@
         "L"
       ],
       "nextMatch": {
-        "date": "2026-12-30",
-        "opponent": "Alverca",
+        "date": "2027-01-04",
+        "opponent": "Marítimo",
         "comp": "Primeira Liga",
         "venue": "Home"
       },
@@ -62879,29 +62874,13 @@
           "competitionCode": "PPL",
           "competitionName": "Primeira Liga",
           "rank": 18,
-          "points": 6,
-          "played": 14,
-          "gfAvg": 0.64,
-          "gaAvg": 1.86
+          "points": 7,
+          "played": 15,
+          "gfAvg": 0.67,
+          "gaAvg": 1.8
         }
       },
       "last5Details": [
-        {
-          "date": "2026-10-31",
-          "result": "L",
-          "venue": "Away",
-          "opponent": "Porto",
-          "opponentId": "503",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "goalsFor": 0,
-          "goalsAgainst": 4,
-          "matchId": "567338"
-        },
         {
           "date": "2026-11-29",
           "result": "L",
@@ -62965,25 +62944,25 @@
           "goalsFor": 1,
           "goalsAgainst": 3,
           "matchId": "567385"
-        }
-      ],
-      "homeLast5Details": [
+        },
         {
-          "date": "2026-09-07",
+          "date": "2026-12-30",
           "result": "D",
           "venue": "Home",
-          "opponent": "Arouca",
-          "opponentId": "712",
+          "opponent": "Alverca",
+          "opponentId": "7822",
           "competition": "Primeira Liga",
           "competitionCode": "PPL",
           "score": {
-            "home": 0,
-            "away": 0
+            "home": 1,
+            "away": 1
           },
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "matchId": "567295"
-        },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567400"
+        }
+      ],
+      "homeLast5Details": [
         {
           "date": "2026-09-20",
           "result": "L",
@@ -63047,6 +63026,22 @@
           "goalsFor": 2,
           "goalsAgainst": 0,
           "matchId": "567380"
+        },
+        {
+          "date": "2026-12-30",
+          "result": "D",
+          "venue": "Home",
+          "opponent": "Alverca",
+          "opponentId": "7822",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "matchId": "567400"
         }
       ],
       "awayLast5Details": [
@@ -63134,19 +63129,19 @@
       "last5ByCompetition": {
         "PPL": [
           "L",
-          "L",
           "D",
           "W",
-          "L"
+          "L",
+          "D"
         ]
       },
       "homeLast5ByCompetition": {
         "PPL": [
-          "D",
           "L",
           "L",
           "D",
-          "W"
+          "W",
+          "D"
         ]
       },
       "awayLast5ByCompetition": {
@@ -81378,7 +81373,7 @@
     {
       "id": "560712",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81393,6 +81388,16 @@
         "away": 2
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-30T19:30:00Z",
+          "home": "Fulham",
+          "away": "Arsenal",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "competition": "Premier League"
+        },
         {
           "date": "2026-05-02T16:30:00Z",
           "home": "Arsenal",
@@ -81453,14 +81458,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560713",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81472,13 +81475,25 @@
       "away": "Brentford",
       "score": {
         "home": 1,
-        "away": 2
+        "away": 3
       },
-      "h2hRecent": [],
+      "h2hRecent": [
+        {
+          "date": "2026-12-30T19:30:00Z",
+          "home": "Coventry City",
+          "away": "Brentford",
+          "score": {
+            "home": 1,
+            "away": 3
+          },
+          "competition": "Premier League"
+        }
+      ],
       "dataCoverage": {
-        "h2h": false
+        "h2h": true
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -81523,14 +81538,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560715",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81545,6 +81558,16 @@
         "away": 2
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-30T19:30:00Z",
+          "home": "Newcastle",
+          "away": "Nottingham",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "competition": "Premier League"
+        },
         {
           "date": "2026-05-10T13:00:00Z",
           "home": "Nottingham",
@@ -81605,14 +81628,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560717",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81627,6 +81648,16 @@
         "away": 0
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-30T19:30:00Z",
+          "home": "Man United",
+          "away": "Sunderland",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "competition": "Premier League"
+        },
         {
           "date": "2026-05-09T14:00:00Z",
           "home": "Sunderland",
@@ -81687,14 +81718,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560721",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81706,9 +81735,19 @@
       "away": "Bournemouth",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-30T19:30:00Z",
+          "home": "Crystal Palace",
+          "away": "Bournemouth",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "competition": "Premier League"
+        },
         {
           "date": "2026-05-03T13:00:00Z",
           "home": "Bournemouth",
@@ -81769,14 +81808,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560714",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81788,9 +81825,19 @@
       "away": "Liverpool",
       "score": {
         "home": 2,
-        "away": 1
+        "away": 5
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-30T20:15:00Z",
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "competition": "Premier League"
+        },
         {
           "date": "2026-05-15T19:00:00Z",
           "home": "Aston Villa",
@@ -81851,14 +81898,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "560718",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81870,13 +81915,25 @@
       "away": "Chelsea",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 4
       },
-      "h2hRecent": [],
+      "h2hRecent": [
+        {
+          "date": "2026-12-30T20:15:00Z",
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "competition": "Premier League"
+        }
+      ],
       "dataCoverage": {
-        "h2h": false
+        "h2h": true
       },
-      "h2hStatus": "team_mapping_unavailable",
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
       "prediction": {
         "createdAt": "2026-12-07T10:26:47.425503+00:00",
         "model": "competition-gated-poisson-v4-1x2",
@@ -81921,14 +81978,12 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "567400",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -81940,9 +81995,19 @@
       "away": "Alverca",
       "score": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "h2hRecent": [
+        {
+          "date": "2026-12-30T20:15:00Z",
+          "home": "Estoril Praia",
+          "away": "Alverca",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        },
         {
           "date": "2026-05-10T19:30:00Z",
           "home": "Alverca",
@@ -82003,9 +82068,7 @@
           },
           "realXG": "unavailable"
         }
-      },
-      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
-      "resultSource": "football-data.org"
+      }
     },
     {
       "id": "562059",
@@ -109318,6 +109381,502 @@
   ],
   "predictionHistory": [
     {
+      "matchId": "560714",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "competition": "Premier League",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 40.016,
+          "draw": 24.493,
+          "away": 35.492,
+          "over15": 79.348,
+          "over25": 56.584,
+          "over35": 34.188,
+          "btts": 59.444
+        },
+        "modelExpectedGoals": {
+          "home": 1.527,
+          "away": 1.425
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.5,
+            "homeAgainst": 1.64,
+            "awayFor": 1.5,
+            "awayAgainst": 1.07
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 2,
+        "away": 5
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "560718",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "competition": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 37.155,
+          "draw": 22.719,
+          "away": 40.126,
+          "over15": 85.042,
+          "over25": 65.562,
+          "over35": 43.639,
+          "btts": 66.418
+        },
+        "modelExpectedGoals": {
+          "home": 1.652,
+          "away": 1.724
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.29,
+            "homeAgainst": 2.0,
+            "awayFor": 1.93,
+            "awayAgainst": 1.71
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 4
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "567400",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "competition": "Primeira Liga",
+      "home": "Estoril Praia",
+      "away": "Alverca",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 22.988,
+          "draw": 25.415,
+          "away": 51.597,
+          "over15": 71.543,
+          "over25": 45.96,
+          "over35": 24.527,
+          "btts": 48.499
+        },
+        "modelExpectedGoals": {
+          "home": 0.951,
+          "away": 1.562
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.5,
+            "homeAgainst": 1.92,
+            "awayFor": 1.33,
+            "awayAgainst": 1.33
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 12,
+            "awayPlayed": 12,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 1,
+        "away": 1
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "560712",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 29.843,
+          "draw": 27.748,
+          "away": 42.409,
+          "over15": 67.946,
+          "over25": 41.594,
+          "over35": 20.993,
+          "btts": 47.16
+        },
+        "modelExpectedGoals": {
+          "home": 1.044,
+          "away": 1.301
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.07,
+            "homeAgainst": 1.29,
+            "awayFor": 1.5,
+            "awayAgainst": 0.79
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 4
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 1,
+        "away": 2
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "560713",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 30.651,
+          "draw": 23.785,
+          "away": 45.565,
+          "over15": 80.533,
+          "over25": 58.356,
+          "over35": 35.955,
+          "btts": 60.23
+        },
+        "modelExpectedGoals": {
+          "home": 1.344,
+          "away": 1.686
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.14,
+            "homeAgainst": 1.93,
+            "awayFor": 1.86,
+            "awayAgainst": 0.93
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 1,
+        "away": 3
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "560715",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Newcastle",
+      "away": "Nottingham",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 44.751,
+          "draw": 26.971,
+          "away": 28.278,
+          "over15": 69.765,
+          "over25": 43.764,
+          "over35": 22.719,
+          "btts": 48.548
+        },
+        "modelExpectedGoals": {
+          "home": 1.386,
+          "away": 1.043
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.29,
+            "homeAgainst": 1.43,
+            "awayFor": 0.93,
+            "awayAgainst": 1.29
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "D",
+      "actualScore": {
+        "home": 2,
+        "away": 2
+      },
+      "predictorScore": 0,
+      "exactScore": false,
+      "resultCorrect": false,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "560717",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Man United",
+      "away": "Sunderland",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 39.826,
+          "draw": 24.438,
+          "away": 35.736,
+          "over15": 79.545,
+          "over25": 56.876,
+          "over35": 34.476,
+          "btts": 59.681
+        },
+        "modelExpectedGoals": {
+          "home": 1.528,
+          "away": 1.436
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.29,
+            "homeAgainst": 2.14,
+            "awayFor": 0.71,
+            "awayAgainst": 1.5
+          },
+          "recentVenueMatchesUsed": {
+            "home": 4,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "H",
+      "actualResult": "H",
+      "actualScore": {
+        "home": 2,
+        "away": 0
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
+      "matchId": "560721",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "prediction": {
+        "createdAt": "2026-12-07T10:26:47.425503+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 27.326,
+          "draw": 21.768,
+          "away": 50.905,
+          "over15": 85.227,
+          "over25": 65.875,
+          "over35": 43.993,
+          "btts": 65.166
+        },
+        "modelExpectedGoals": {
+          "home": 1.409,
+          "away": 1.983
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.29,
+            "homeAgainst": 2.5,
+            "awayFor": 1.43,
+            "awayAgainst": 1.21
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      },
+      "predictedResult": "A",
+      "actualResult": "A",
+      "actualScore": {
+        "home": 0,
+        "away": 2
+      },
+      "predictorScore": 100,
+      "exactScore": false,
+      "resultCorrect": true,
+      "gradedAt": "2026-12-30T23:00:02.213281+00:00"
+    },
+    {
       "matchId": "567397",
       "utcDate": "2026-12-29T20:45:00Z",
       "competition": "Primeira Liga",
@@ -127715,12 +128274,5 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ],
-  "resultRefresh": {
-    "checkedAt": "2026-12-30T21:16:05.773071+00:00",
-    "provider": "football-data.org",
-    "providerFixturesReturned": 32,
-    "knownFixturesUpdated": 8,
-    "mode": "results_only"
-  }
+  ]
 }

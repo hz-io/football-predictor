@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-30T13:14:32.871699+00:00",
+  "updatedAt": "2026-12-30T21:16:05.773071+00:00",
   "dateRange": {
     "historyFrom": "2025-12-30",
     "from": "2026-12-27",
@@ -81378,7 +81378,7 @@
     {
       "id": "560712",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81389,8 +81389,8 @@
       "awayId": "57",
       "away": "Arsenal",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "h2hRecent": [
         {
@@ -81453,12 +81453,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560713",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81469,8 +81471,8 @@
       "awayId": "402",
       "away": "Brentford",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81521,12 +81523,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560715",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81537,8 +81541,8 @@
       "awayId": "351",
       "away": "Nottingham",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "h2hRecent": [
         {
@@ -81601,12 +81605,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560717",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81617,8 +81623,8 @@
       "awayId": "71",
       "away": "Sunderland",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -81681,12 +81687,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560721",
       "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81697,8 +81705,8 @@
       "awayId": "1044",
       "away": "Bournemouth",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -81761,12 +81769,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560714",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81777,8 +81787,8 @@
       "awayId": "64",
       "away": "Liverpool",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "h2hRecent": [
         {
@@ -81841,12 +81851,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "560718",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Premier League",
       "competitionCode": "PL",
       "type": "League",
@@ -81857,8 +81869,8 @@
       "awayId": "61",
       "away": "Chelsea",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "h2hRecent": [],
       "dataCoverage": {
@@ -81909,12 +81921,14 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "567400",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -81925,8 +81939,8 @@
       "awayId": "7822",
       "away": "Alverca",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "h2hRecent": [
         {
@@ -81989,7 +82003,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2026-12-30T21:16:05.773071+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562059",
@@ -127699,5 +127715,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2026-12-30T21:16:05.773071+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 32,
+    "knownFixturesUpdated": 8,
+    "mode": "results_only"
+  }
 }

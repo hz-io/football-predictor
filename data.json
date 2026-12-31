@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-31T13:32:02.567694+00:00",
+  "updatedAt": "2026-12-31T22:53:01.992074+00:00",
   "dateRange": {
     "historyFrom": "2025-12-31",
     "from": "2026-12-28",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -102042,6 +102037,86 @@
       }
     },
     {
+      "id": "567424",
+      "utcDate": "2027-01-23T15:30:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "5530",
+      "home": "Santa Clara",
+      "awayId": "5527",
+      "away": "Acad. Viseu",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-15T17:00:00Z",
+          "home": "Acad. Viseu",
+          "away": "Santa Clara",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 48.364,
+          "draw": 24.601,
+          "away": 27.035,
+          "over15": 76.495,
+          "over25": 52.501,
+          "over35": 30.291,
+          "btts": 54.929
+        },
+        "modelExpectedGoals": {
+          "home": 1.625,
+          "away": 1.152
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.4,
+            "homeAgainst": 0.87,
+            "awayFor": 1.33,
+            "awayAgainst": 1.47
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "559569",
       "utcDate": "2027-01-23T16:15:00Z",
       "status": "TIMED",
@@ -102374,6 +102449,96 @@
             "minimumPlayed": 5,
             "homePlayed": 14,
             "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "567426",
+      "utcDate": "2027-01-23T18:00:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "5533",
+      "home": "Gil Vicente",
+      "awayId": "5613",
+      "away": "Braga",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-10-19T19:15:00Z",
+          "home": "Braga",
+          "away": "Gil Vicente",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2026-02-14T20:30:00Z",
+          "home": "Gil Vicente",
+          "away": "Braga",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 37.438,
+          "draw": 27.016,
+          "away": 35.547,
+          "over15": 71.214,
+          "over25": 45.548,
+          "over35": 24.184,
+          "btts": 50.84
+        },
+        "modelExpectedGoals": {
+          "home": 1.268,
+          "away": 1.229
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.0,
+            "homeAgainst": 0.93,
+            "awayFor": 1.47,
+            "awayAgainst": 1.27
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },
@@ -102952,6 +103117,96 @@
             "minimumPlayed": 5,
             "homePlayed": 16,
             "awayPlayed": 16,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "567422",
+      "utcDate": "2027-01-23T20:30:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "503",
+      "home": "Porto",
+      "awayId": "496",
+      "away": "Rio Ave",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-15T19:30:00Z",
+          "home": "Rio Ave",
+          "away": "Porto",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2026-02-22T20:30:00Z",
+          "home": "Porto",
+          "away": "Rio Ave",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "H",
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "probabilities": {
+          "home": 71.152,
+          "draw": 17.073,
+          "away": 11.776,
+          "over15": 83.474,
+          "over25": 62.965,
+          "over35": 40.77,
+          "btts": 52.447
+        },
+        "modelExpectedGoals": {
+          "home": 2.384,
+          "away": 0.862
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 2.53,
+            "homeAgainst": 0.8,
+            "awayFor": 1.0,
+            "awayAgainst": 2.13
+          },
+          "recentVenueMatchesUsed": {
+            "home": 3,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },
@@ -103840,366 +104095,6 @@
       }
     },
     {
-      "id": "567419",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "9136",
-      "home": "Amadora",
-      "awayId": "7822",
-      "away": "Alverca",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-15T14:30:00Z",
-          "home": "Alverca",
-          "away": "Amadora",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-01-31T20:30:00Z",
-          "home": "Alverca",
-          "away": "Amadora",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 36.991,
-          "draw": 24.481,
-          "away": 38.528,
-          "over15": 79.487,
-          "over25": 56.789,
-          "over35": 34.391,
-          "btts": 59.655
-        },
-        "modelExpectedGoals": {
-          "home": 1.463,
-          "away": 1.498
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.47,
-            "homeAgainst": 1.8,
-            "awayFor": 1.4,
-            "awayAgainst": 1.4
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567420",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "583",
-      "home": "Moreirense",
-      "awayId": "712",
-      "away": "Arouca",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-16T17:00:00Z",
-          "home": "Arouca",
-          "away": "Moreirense",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-03-21T15:30:00Z",
-          "home": "Moreirense",
-          "away": "Arouca",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 33.285,
-          "draw": 26.28,
-          "away": 40.435,
-          "over15": 73.326,
-          "over25": 48.241,
-          "over35": 26.472,
-          "btts": 52.828
-        },
-        "modelExpectedGoals": {
-          "home": 1.225,
-          "away": 1.378
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.2,
-            "homeAgainst": 1.8,
-            "awayFor": 1.13,
-            "awayAgainst": 0.87
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567421",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "582",
-      "home": "Estoril Praia",
-      "awayId": "5529",
-      "away": "CD Nacional",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-16T14:30:00Z",
-          "home": "CD Nacional",
-          "away": "Estoril Praia",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-03-15T15:30:00Z",
-          "home": "CD Nacional",
-          "away": "Estoril Praia",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 35.084,
-          "draw": 27.342,
-          "away": 37.575,
-          "over15": 70.147,
-          "over25": 44.23,
-          "over35": 23.097,
-          "btts": 49.778
-        },
-        "modelExpectedGoals": {
-          "home": 1.197,
-          "away": 1.249
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 0.64,
-            "homeAgainst": 1.86,
-            "awayFor": 1.0,
-            "awayAgainst": 1.67
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567422",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "503",
-      "home": "Porto",
-      "awayId": "496",
-      "away": "Rio Ave",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-15T19:30:00Z",
-          "home": "Rio Ave",
-          "away": "Porto",
-          "score": {
-            "home": 0,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-02-22T20:30:00Z",
-          "home": "Porto",
-          "away": "Rio Ave",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 2,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 71.152,
-          "draw": 17.073,
-          "away": 11.776,
-          "over15": 83.474,
-          "over25": 62.965,
-          "over35": 40.77,
-          "btts": 52.447
-        },
-        "modelExpectedGoals": {
-          "home": 2.384,
-          "away": 0.862
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 2.53,
-            "homeAgainst": 0.8,
-            "awayFor": 1.0,
-            "awayAgainst": 2.13
-          },
-          "recentVenueMatchesUsed": {
-            "home": 3,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
       "id": "567423",
       "utcDate": "2027-01-24T00:00:00Z",
       "status": "SCHEDULED",
@@ -104274,346 +104169,6 @@
           "recentVenueMatchesUsed": {
             "home": 5,
             "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567424",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "5530",
-      "home": "Santa Clara",
-      "awayId": "5527",
-      "away": "Acad. Viseu",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-15T17:00:00Z",
-          "home": "Acad. Viseu",
-          "away": "Santa Clara",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 48.364,
-          "draw": 24.601,
-          "away": 27.035,
-          "over15": 76.495,
-          "over25": 52.501,
-          "over35": 30.291,
-          "btts": 54.929
-        },
-        "modelExpectedGoals": {
-          "home": 1.625,
-          "away": 1.152
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.4,
-            "homeAgainst": 0.87,
-            "awayFor": 1.33,
-            "awayAgainst": 1.47
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567425",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "5575",
-      "home": "Marítimo",
-      "awayId": "5531",
-      "away": "Famalicão",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-16T19:30:00Z",
-          "home": "Famalicão",
-          "away": "Marítimo",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 1,
-          "away": 2
-        },
-        "probabilities": {
-          "home": 33.891,
-          "draw": 23.193,
-          "away": 42.916,
-          "over15": 83.196,
-          "over25": 62.517,
-          "over35": 40.291,
-          "btts": 63.864
-        },
-        "modelExpectedGoals": {
-          "home": 1.506,
-          "away": 1.718
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.0,
-            "homeAgainst": 2.07,
-            "awayFor": 1.53,
-            "awayAgainst": 1.67
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 14,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567426",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "5533",
-      "home": "Gil Vicente",
-      "awayId": "5613",
-      "away": "Braga",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-10-19T19:15:00Z",
-          "home": "Braga",
-          "away": "Gil Vicente",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-02-14T20:30:00Z",
-          "home": "Gil Vicente",
-          "away": "Braga",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "H",
-        "score": {
-          "home": 1,
-          "away": 0
-        },
-        "probabilities": {
-          "home": 37.438,
-          "draw": 27.016,
-          "away": 35.547,
-          "over15": 71.214,
-          "over25": 45.548,
-          "over35": 24.184,
-          "btts": 50.84
-        },
-        "modelExpectedGoals": {
-          "home": 1.268,
-          "away": 1.229
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.0,
-            "homeAgainst": 0.93,
-            "awayFor": 1.47,
-            "awayAgainst": 1.27
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 5
-          },
-          "recentFormWeight": 0.3,
-          "dataQuality": {
-            "status": "verified",
-            "competitionCode": "PPL",
-            "minimumPlayed": 5,
-            "homePlayed": 15,
-            "awayPlayed": 15,
-            "missingFields": [],
-            "reason": null
-          },
-          "realXG": "unavailable"
-        }
-      }
-    },
-    {
-      "id": "567427",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "competition": "Primeira Liga",
-      "competitionCode": "PPL",
-      "type": "League",
-      "stage": "REGULAR_SEASON",
-      "matchday": 19,
-      "homeId": "5543",
-      "home": "Vitória SC",
-      "awayId": "498",
-      "away": "Sporting CP",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "h2hRecent": [
-        {
-          "date": "2026-08-14T19:15:00Z",
-          "home": "Sporting CP",
-          "away": "Vitória SC",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2026-05-04T19:15:00Z",
-          "home": "Sporting CP",
-          "away": "Vitória SC",
-          "score": {
-            "home": 5,
-            "away": 1
-          },
-          "competition": "Primeira Liga"
-        }
-      ],
-      "dataCoverage": {
-        "h2h": true
-      },
-      "h2hSource": "football-data.org-history",
-      "h2hStatus": "found_local_history",
-      "prediction": {
-        "createdAt": "2026-12-24T03:46:17.078283+00:00",
-        "model": "competition-gated-poisson-v4-1x2",
-        "predictedResult": "A",
-        "score": {
-          "home": 0,
-          "away": 1
-        },
-        "probabilities": {
-          "home": 29.364,
-          "draw": 24.786,
-          "away": 45.849,
-          "over15": 76.954,
-          "over25": 53.142,
-          "over35": 30.887,
-          "btts": 56.004
-        },
-        "modelExpectedGoals": {
-          "home": 1.219,
-          "away": 1.585
-        },
-        "modelInputs": {
-          "seasonGoalsPerMatch": {
-            "homeFor": 1.0,
-            "homeAgainst": 1.0,
-            "awayFor": 2.27,
-            "awayAgainst": 1.07
-          },
-          "recentVenueMatchesUsed": {
-            "home": 5,
-            "away": 3
           },
           "recentFormWeight": 0.3,
           "dataQuality": {
@@ -105590,6 +105145,266 @@
       }
     },
     {
+      "id": "567420",
+      "utcDate": "2027-01-24T15:30:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "583",
+      "home": "Moreirense",
+      "awayId": "712",
+      "away": "Arouca",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-16T17:00:00Z",
+          "home": "Arouca",
+          "away": "Moreirense",
+          "score": {
+            "home": 4,
+            "away": 0
+          },
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2026-03-21T15:30:00Z",
+          "home": "Moreirense",
+          "away": "Arouca",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 33.285,
+          "draw": 26.28,
+          "away": 40.435,
+          "over15": 73.326,
+          "over25": 48.241,
+          "over35": 26.472,
+          "btts": 52.828
+        },
+        "modelExpectedGoals": {
+          "home": 1.225,
+          "away": 1.378
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.2,
+            "homeAgainst": 1.8,
+            "awayFor": 1.13,
+            "awayAgainst": 0.87
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "567421",
+      "utcDate": "2027-01-24T15:30:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "582",
+      "home": "Estoril Praia",
+      "awayId": "5529",
+      "away": "CD Nacional",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-16T14:30:00Z",
+          "home": "CD Nacional",
+          "away": "Estoril Praia",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2026-03-15T15:30:00Z",
+          "home": "CD Nacional",
+          "away": "Estoril Praia",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 35.084,
+          "draw": 27.342,
+          "away": 37.575,
+          "over15": 70.147,
+          "over25": 44.23,
+          "over35": 23.097,
+          "btts": 49.778
+        },
+        "modelExpectedGoals": {
+          "home": 1.197,
+          "away": 1.249
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 0.64,
+            "homeAgainst": 1.86,
+            "awayFor": 1.0,
+            "awayAgainst": 1.67
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "567425",
+      "utcDate": "2027-01-24T15:30:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "5575",
+      "home": "Marítimo",
+      "awayId": "5531",
+      "away": "Famalicão",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-16T19:30:00Z",
+          "home": "Famalicão",
+          "away": "Marítimo",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 33.891,
+          "draw": 23.193,
+          "away": 42.916,
+          "over15": 83.196,
+          "over25": 62.517,
+          "over35": 40.291,
+          "btts": 63.864
+        },
+        "modelExpectedGoals": {
+          "home": 1.506,
+          "away": 1.718
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.0,
+            "homeAgainst": 2.07,
+            "awayFor": 1.53,
+            "awayAgainst": 1.67
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 14,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "558765",
       "utcDate": "2027-01-24T15:45:00Z",
       "status": "TIMED",
@@ -106000,6 +105815,96 @@
       }
     },
     {
+      "id": "567427",
+      "utcDate": "2027-01-24T18:00:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "5543",
+      "home": "Vitória SC",
+      "awayId": "498",
+      "away": "Sporting CP",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-14T19:15:00Z",
+          "home": "Sporting CP",
+          "away": "Vitória SC",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2026-05-04T19:15:00Z",
+          "home": "Sporting CP",
+          "away": "Vitória SC",
+          "score": {
+            "home": 5,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "probabilities": {
+          "home": 29.364,
+          "draw": 24.786,
+          "away": 45.849,
+          "over15": 76.954,
+          "over25": 53.142,
+          "over35": 30.887,
+          "btts": 56.004
+        },
+        "modelExpectedGoals": {
+          "home": 1.219,
+          "away": 1.585
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.0,
+            "homeAgainst": 1.0,
+            "awayFor": 2.27,
+            "awayAgainst": 1.07
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 3
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
       "id": "565933",
       "utcDate": "2027-01-24T18:30:00Z",
       "status": "TIMED",
@@ -106252,6 +106157,96 @@
             "minimumPlayed": 5,
             "homePlayed": 14,
             "awayPlayed": 14,
+            "missingFields": [],
+            "reason": null
+          },
+          "realXG": "unavailable"
+        }
+      }
+    },
+    {
+      "id": "567419",
+      "utcDate": "2027-01-24T20:30:00Z",
+      "status": "TIMED",
+      "competition": "Primeira Liga",
+      "competitionCode": "PPL",
+      "type": "League",
+      "stage": "REGULAR_SEASON",
+      "matchday": 19,
+      "homeId": "9136",
+      "home": "Amadora",
+      "awayId": "7822",
+      "away": "Alverca",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "h2hRecent": [
+        {
+          "date": "2026-08-15T14:30:00Z",
+          "home": "Alverca",
+          "away": "Amadora",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2026-01-31T20:30:00Z",
+          "home": "Alverca",
+          "away": "Amadora",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "competition": "Primeira Liga"
+        }
+      ],
+      "dataCoverage": {
+        "h2h": true
+      },
+      "h2hSource": "football-data.org-history",
+      "h2hStatus": "found_local_history",
+      "prediction": {
+        "createdAt": "2026-12-24T03:46:17.078283+00:00",
+        "model": "competition-gated-poisson-v4-1x2",
+        "predictedResult": "A",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "probabilities": {
+          "home": 36.991,
+          "draw": 24.481,
+          "away": 38.528,
+          "over15": 79.487,
+          "over25": 56.789,
+          "over35": 34.391,
+          "btts": 59.655
+        },
+        "modelExpectedGoals": {
+          "home": 1.463,
+          "away": 1.498
+        },
+        "modelInputs": {
+          "seasonGoalsPerMatch": {
+            "homeFor": 1.47,
+            "homeAgainst": 1.8,
+            "awayFor": 1.4,
+            "awayAgainst": 1.4
+          },
+          "recentVenueMatchesUsed": {
+            "home": 5,
+            "away": 5
+          },
+          "recentFormWeight": 0.3,
+          "dataQuality": {
+            "status": "verified",
+            "competitionCode": "PPL",
+            "minimumPlayed": 5,
+            "homePlayed": 15,
+            "awayPlayed": 15,
             "missingFields": [],
             "reason": null
           },

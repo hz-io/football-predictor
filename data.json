@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2027-01-01T04:10:31.964946+00:00",
+  "updatedAt": "2027-01-01T13:59:41.353512+00:00",
   "dateRange": {
     "historyFrom": "2026-01-01",
     "from": "2026-12-29",
@@ -13,11 +13,6 @@
         "calls": 25,
         "success": 22,
         "errors": 3
-      },
-      "lastResultRefreshRequests": {
-        "calls": 1,
-        "success": 1,
-        "errors": 0
       }
     },
     "apiFootball": {
@@ -45068,10 +45063,10 @@
         "D"
       ],
       "nextMatch": {
-        "date": "2027-01-01",
-        "opponent": "Millwall",
+        "date": "2027-01-16",
+        "opponent": "Burnley",
         "comp": "Championship",
-        "venue": "Away"
+        "venue": "Home"
       },
       "injuries": [],
       "suspensions": [],
@@ -49452,10 +49447,10 @@
         "W"
       ],
       "nextMatch": {
-        "date": "2027-01-01",
-        "opponent": "Wolverhampton",
+        "date": "2027-01-16",
+        "opponent": "Lincoln City",
         "comp": "Championship",
-        "venue": "Home"
+        "venue": "Away"
       },
       "injuries": [],
       "suspensions": [],
@@ -81468,7 +81463,7 @@
     {
       "id": "562059",
       "utcDate": "2027-01-01T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": "Championship",
       "competitionCode": "ELC",
       "type": "League",
@@ -81479,8 +81474,8 @@
       "awayId": "76",
       "away": "Wolverhampton",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "h2hRecent": [
         {

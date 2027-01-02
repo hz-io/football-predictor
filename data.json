@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2027-01-02T12:41:48.103951+00:00",
+  "updatedAt": "2027-01-02T12:59:10.727436+00:00",
   "dateRange": {
     "historyFrom": "2026-01-02",
     "from": "2026-12-30",
@@ -13,6 +13,11 @@
         "calls": 25,
         "success": 22,
         "errors": 3
+      },
+      "lastResultRefreshRequests": {
+        "calls": 1,
+        "success": 1,
+        "errors": 0
       }
     },
     "apiFootball": {
@@ -80015,7 +80020,7 @@
     {
       "id": "567400",
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
+      "status": "POSTPONED",
       "competition": "Primeira Liga",
       "competitionCode": "PPL",
       "type": "League",
@@ -80100,7 +80105,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2027-01-02T12:59:10.727436+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "562059",
@@ -81426,7 +81433,7 @@
       "awayId": "66",
       "away": "Man United",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "h2hRecent": [
@@ -81490,7 +81497,9 @@
           },
           "realXG": "unavailable"
         }
-      }
+      },
+      "resultUpdatedAt": "2027-01-02T12:59:10.727436+00:00",
+      "resultSource": "football-data.org"
     },
     {
       "id": "564807",
@@ -134428,5 +134437,12 @@
       "predictedResult": "D",
       "actualResult": "H"
     }
-  ]
+  ],
+  "resultRefresh": {
+    "checkedAt": "2027-01-02T12:59:10.727436+00:00",
+    "provider": "football-data.org",
+    "providerFixturesReturned": 43,
+    "knownFixturesUpdated": 2,
+    "mode": "results_only"
+  }
 }
